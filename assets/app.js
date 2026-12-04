@@ -533,9 +533,9 @@ function buildSummary() {
     <aside class="side"><div class="side-head"><h3 id="pano-rank-title"></h3>${dlButton('rank', 'CSV', 'Descargar el ranking de territorios (CSV)')}</div><div id="pano-ranking" class="ranking compact one-col"></div></aside>
   </div>
 </section>
-${ANALYSIS_PANEL('pano-analysis-desc', 'pano-analysis')}
 <div class="section-label"><h2>Cinco preguntas</h2><span>Cada producto se calcula de forma independiente: sus cifras no se suman entre sí.</span></div>
-<div id="cards" class="cards"></div>`;
+<div id="cards" class="cards"></div>
+${ANALYSIS_PANEL('pano-analysis-desc', 'pano-analysis')}`;
 }
 
 function segBar(parts) {
