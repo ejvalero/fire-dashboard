@@ -106,10 +106,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 .masthead-inner { display: flex; align-items: stretch; gap: 40px; min-height: 58px; }
 .brand { display: flex; align-items: center; gap: 11px; color: #fff; white-space: nowrap; }
 .brand:hover { text-decoration: none; }
-.brand b { display: block; font-size: 15px; font-weight: 650; letter-spacing: -.2px; line-height: 1.2; }
-.brand small { display: block; font-size: 11px; color: var(--on-char); letter-spacing: .2px; }
-.brand-mark { width: 26px; height: 26px; fill: var(--ember); flex-shrink: 0; }
-.brand-mark .inner { fill: #f6b37e; }
+.brand-logo { display: block; height: 40px; width: auto; max-width: none; }
 .tabs { display: flex; gap: 2px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
 .tabs::-webkit-scrollbar { display: none; }
 .tabs a { display: flex; align-items: center; color: var(--on-char); font-size: 13px; font-weight: 550; padding: 0 13px; white-space: nowrap; position: relative; }
@@ -369,7 +366,6 @@ td b { font-weight: 600; }
 @media (max-width: 600px) {
     .wrap { padding: 0 16px; }
     .sticky { position: static; }
-    .brand small { display: none; }
     .tabs a { padding-left: 16px; padding-right: 16px; }
     .toolbar-inner { gap: 12px; padding-top: 16px; padding-bottom: 16px; }
     .tgroup { width: 100%; }
