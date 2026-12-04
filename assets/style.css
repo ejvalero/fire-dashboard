@@ -427,10 +427,28 @@ td b { font-weight: 600; }
 .side-head .dl-btn svg { width: 13px; height: 13px; }
 
 /* ---------- Análisis ---------- */
-.analysis-text { margin-top: 20px; max-width: 680px; }
-.analysis-text p { font-size: 15.5px; line-height: 1.75; color: var(--answer); break-inside: avoid; margin-bottom: 16px; text-wrap: pretty; }
+/* Texto en una columna de lectura cómoda (680 px); a su lado, «En cifras» y la nota de lectura.
+   Si el panel es angosto, la columna lateral pasa debajo del texto. */
+.analysis-body { container-type: inline-size; }
+.analysis-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 20px; }
+.analysis-text { max-width: 680px; }
+.analysis-text p { font-size: 15.5px; line-height: 1.75; color: var(--answer); margin-bottom: 16px; text-wrap: pretty; }
 .analysis-text strong { font-weight: 650; color: var(--ink); }
-.analysis-note { margin-top: 4px; max-width: 680px; padding-top: 16px; border-top: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.6; color: var(--muted); }
+.analysis-side { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+.analysis-side h3 { font-size: 11px; font-weight: 650; letter-spacing: 1.1px; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
+.analysis-keys { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px 28px; }
+.akey-fig { display: block; font-size: 26px; font-weight: 650; letter-spacing: -.025em; line-height: 1.1; color: var(--ember-ink); font-variant-numeric: tabular-nums; }
+.akey-label { display: block; margin-top: 5px; font-size: 13px; line-height: 1.45; color: var(--muted); text-wrap: pretty; }
+.akey-meter { display: block; height: 4px; margin-top: 9px; border-radius: 2px; background: var(--line-soft); overflow: hidden; }
+.akey-meter span { display: block; height: 100%; border-radius: 2px; background: var(--ember); }
+.analysis-note { padding-top: 16px; border-top: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.6; color: var(--muted); }
+.analysis-note h3 { margin-bottom: 8px; }
+@container (min-width: 820px) {
+    .analysis-grid { grid-template-columns: minmax(0, 1fr) minmax(200px, 250px); gap: 40px; }
+    .analysis-side { border-left: 1px solid var(--line-soft); padding-left: 32px; }
+    .analysis-keys { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+    .analysis-note { margin-top: auto; }
+}
 @media (max-width: 600px) {
     .analysis-text p { font-size: 14.5px; }
 }

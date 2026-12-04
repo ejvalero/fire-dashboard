@@ -362,7 +362,8 @@ function figures(sec, rows) {
         let acc = 0; out.months90 = 0;
         for (const [, v] of [...byClass].sort((a, b) => b[1] - a[1])) { if (acc >= .9 * total) break; acc += v; out.months90++; }
     }
-    if (p.key === 'last') { out.recent = share(byClass.get(LAST) || 0); out.old = share(rows.filter(r => r._c <= LAST - 5).reduce((a, r) => a + r._a, 0)); }
+    // «Fuego reciente»: última quema en los dos últimos años. Same figure in the highlight, the card, the text and «En cifras».
+    if (p.key === 'last') { out.recent = share(rows.filter(r => r._c >= LAST - 1).reduce((a, r) => a + r._a, 0)); out.old = share(rows.filter(r => r._c <= LAST - 5).reduce((a, r) => a + r._a, 0)); }
     if (sec.highFrom) {
         out.high = share(rows.filter(r => r._c >= sec.highFrom).reduce((a, r) => a + r._a, 0));
         out.veryHigh = share(rows.filter(r => r._c >= 5).reduce((a, r) => a + r._a, 0));
@@ -395,7 +396,7 @@ function answerSentence(sec, f, selected) {
             : `${W}, el intervalo con más superficie ${P} es ${b(lower(f.top.label))} (${pct(f.top.share)}); las cicatrices de menos de 250 ha suman el ${b(pct(f.small))}.`;
         case 'last': return sel
             ? `${W}, ${b(ha(selArea))} se quemaron por última vez en ${b(sel.label)}.`
-            : `${W}, el ${b(pct(f.old))} de la superficie con registro de quema no se quema desde ${b(`${LAST - 5} o antes`)}.`;
+            : `${W}, el ${b(pct(f.old))} de la superficie con alguna quema lleva ${b('cinco años o más')} sin quemarse: su última quema fue en ${LAST - 5} o antes.`;
         default: return `${W}, se registraron ${b(ha(f.total))} ${P}.`;
     }
 }
@@ -404,7 +405,7 @@ function answerSentence(sec, f, selected) {
 function heroHighlight(sec, f, selected) {
     const p = sec.product, snap = p.snapshot, icon = sec.icon;
     if (!f.total) return null;
-    const of = snap ? `de ${ha(f.total)} con registro de quema` : `de ${ha(f.total)} quemadas ${periodPhrase(false)}`;
+    const of = snap ? `de ${ha(f.total)} con alguna quema entre ${FIRST} y ${LAST}` : `de ${ha(f.total)} quemadas ${periodPhrase(false)}`;
     if (selected !== null) {
         const sel = classInfo(sec, selected), area = f.byClass.get(selected) || 0, share = f.share(area);
         return {icon, label: p.key === 'last' ? `Última quema en ${sel.label}` : sel.label, fig: pct(share), share, note: `${ha(area)} ${of}`};
@@ -415,7 +416,7 @@ function heroHighlight(sec, f, selected) {
             note: `${pct(f.season.share)} de la superficie quemada, de ${lower(f.season.months[0])} a ${lower(f.season.months[2])}`};
         case 'severity': return {icon, label: 'Severidad alta o superior', fig: pct(f.high), share: f.high, note: of};
         case 'scar': return {icon, label: 'Cicatrices de 5.000 ha o más', fig: pct(f.high), share: f.high, note: of};
-        case 'last': return {icon, label: `Última quema en ${LAST}`, fig: pct(f.recent), share: f.recent, note: of};
+        case 'last': return {icon, label: `Fuego reciente: última quema en ${LAST - 1} o ${LAST}`, fig: pct(f.recent), share: f.recent, note: of};
         default: return {icon, label: 'Superficie quemada', fig: ha(f.total), note: periodPhrase(snap)};
     }
 }
@@ -559,7 +560,7 @@ function cardContent(sec, rows) {
             viz: miniBars(parts(p.legend).map(x => ({...x, color: DATA}))), vizLabel: 'Superficie por mes, de enero a diciembre'};
         case 'severity': return {fig: pct(f.high), detail: 'de la superficie quemada alcanzó severidad alta o superior', viz: segBar(parts(p.legend)), vizLabel: 'De muy baja a extrema'};
         case 'scar': return {fig: pct(f.high), detail: 'de la superficie quemada está en cicatrices de 5.000 ha o más', viz: segBar(parts(p.legend)), vizLabel: 'De menos de 10 ha a más de 100.000 ha'};
-        case 'last': return {fig: pct(f.recent), detail: `de la superficie con registro se quemó por última vez en ${LAST}`, viz: miniBars(parts(p.legend)), vizLabel: `Por año de última quema, ${FIRST}–${LAST}`};
+        case 'last': return {fig: pct(f.recent), detail: `de la superficie con alguna quema se quemó por última vez en ${LAST - 1} o ${LAST}`, viz: miniBars(parts(p.legend)), vizLabel: `Por año de última quema, ${FIRST}–${LAST}`};
         default: return {fig: ha(f.total), detail: 'Superficie acumulada', viz: ''};
     }
 }
@@ -943,6 +944,41 @@ function annualText(rows, years, W, P, allRows) {
 const ANNUAL_NOTE = 'Al sumar varios años, un lugar que se quemó en más de un año se cuenta una vez por cada año en que se quemó.';
 const BASIN_NOTE = () => state.region === 'cuencas' && !state.unit ? ' Las cuencas pueden solaparse o no cubrir todo el país, así que su suma no debe leerse como el total de Venezuela.' : '';
 
+/* «En cifras»: up to four key figures beside the text, taken from the same calculations as the paragraphs.
+   Each one is {fig, label, share?}; `share` (0–100) draws a small bar. */
+const keyFig = (fig, label, share) => ({fig, label, share});
+/** Hectares as a key figure: «2,6 millones» + «de hectáreas …», or «894.000» + «hectáreas …». */
+function haKey(v, rest) {
+    const r = haR(v), m = r.match(/^(.+?[\s\u00a0](?:millón|millones)) de hectáreas$/);
+    return m ? keyFig(m[1], `de hectáreas ${rest}`) : keyFig(r.replace(/[\s\u00a0]hectáreas$/, ''), `hectáreas ${rest}`);
+}
+/** Average per year (or the single year's total) and the change between the first and last windows. */
+function annualKeys(rows, years) {
+    const byYear = grouped(rows, r => r._y), total = sum(rows);
+    if (years.length < 2) return [haKey(total, `quemadas en ${years[0]}`)];
+    const out = [haKey(total / years.length, 'quemadas por año, en promedio')], w = windows(years);
+    if (w && years.length >= 6) {
+        const avg = ys => ys.reduce((a, y) => a + (byYear.get(y) || 0), 0) / ys.length, a = avg(w[0]), b = avg(w[1]), d = a ? 100 * (b / a - 1) : 0;
+        if (Math.abs(d) >= 3) out.push(keyFig(`${d > 0 ? '+' : '−'}${pct(Math.abs(d))}`, `de superficie quemada por año en ${span(w[1])} frente a ${span(w[0])}`));
+    }
+    return out;
+}
+/** Concentration among territories, or the selected territory's share of the total. */
+function territoryKey(regionRows) {
+    const region = regionInfo(state.region), art = REGION_FEM.has(state.region) ? 'las' : 'los', plural = region.label.toLowerCase();
+    const all = sum(regionRows), totals = [...grouped(regionRows, r => r._u)].sort((a, b) => b[1] - a[1]);
+    if (!all) return null;
+    if (state.unit) {
+        const own = totals.find(([k]) => k === state.unit);
+        if (!own) return null;
+        const share = 100 * own[1] / all;
+        return keyFig(share < .05 ? `< ${pct(.1)}` : pct(share), `de toda la superficie quemada en ${art} ${totals.length} ${plural}`, share);
+    }
+    if (totals.length <= 3) return null;
+    const top = totals.slice(0, 3), share = 100 * top.reduce((a, [, v]) => a + v, 0) / all;
+    return keyFig(pct(share), `de la superficie quemada está en ${listJoin(top.map(([k]) => unitLabel(k)))}`, share);
+}
+
 function analysisFor(sec, {periodRows, unitRows, regionRows}) {
     const p = sec.product, W = wherePhrase(), P = periodPhrase(p.snapshot), years = periodYears(), w = windows(years);
     const total = sum(periodRows);
@@ -977,7 +1013,10 @@ function analysisFor(sec, {periodRows, unitRows, regionRows}) {
             }
             const metric = {fn: rows => shareOf(rows, r => r._p === 1), subj: 'las formaciones boscosas', tail: v => `representan el ${v} de la superficie quemada`,
                 lead: 'Donde más pesan las formaciones boscosas'};
-            return {paras: [annualText(periodRows, years, W, P, unitRows), p2, territoryText(regionRows, metric)],
+            const keys = [...annualKeys(periodRows, years)];
+            if (groups.length > 1) keys.push(keyFig(pct(groups[0].share + groups[1].share), `de la superficie quemada era ${lower(groups[0].label)} o ${lower(groups[1].label)}`, groups[0].share + groups[1].share));
+            keys.push(territoryKey(regionRows));
+            return {keys, paras: [annualText(periodRows, years, W, P, unitRows), p2, territoryText(regionRows, metric)],
                 note: annualNote + (state.group === 'parent' ? ' Cada tipo de cobertura es la suma de sus clases detalladas.' : '') + BASIN_NOTE()};
         }
         case 'monthly': {
@@ -986,6 +1025,7 @@ function analysisFor(sec, {periodRows, unitRows, regionRows}) {
             const p1 = `${cap(P)}, la quema ${lower(W)} ${how}: de ${strong('enero a abril')} se quemó el ${strong(pct(early))} de la superficie${aw(early)}.`
                 + ` De mayo a octubre se quemó ${early >= 70 ? 'apenas ' : ''}el ${pct(s(5, 10))}, y en noviembre y diciembre, el ${pct(s(11, 12))}.`;
             let p2;
+            const keys = [keyFig(pct(early), 'de la superficie se quemó entre enero y abril', early)];
             const peakOf = rows => { const m = [...grouped(rows, r => r._c)].sort((a, b) => b[1] - a[1])[0]; return m && m[0]; };
             const mName = m => lower(classInfo(sec, m).label);
             if (years.length > 1) {
@@ -1007,13 +1047,17 @@ function analysisFor(sec, {periodRows, unitRows, regionRows}) {
                 const cells = [...grouped(periodRows, r => `${r._y}-${r._c}`)].sort((a, b) => b[1] - a[1]);
                 const [cy, cm] = cells[0][0].split('-').map(Number);
                 p2 += ` El mes con más superficie quemada de todo el período fue ${mName(cm)} de ${cy}: ${strong(haR(cells[0][1]))} en un solo mes.`;
+                if (n >= peaks.length / 2) keys.push(keyFig(cap(mName(dom)), `mes de mayor quema en ${n} de los ${peaks.length} años`));
+                keys.push(haKey(cells[0][1], `quemadas en ${mName(cm)} de ${cy}, el mes récord del período`));
             } else {
                 const m = peakOf(periodRows);
+                keys.push(keyFig(cap(mName(m)), `mes de mayor quema en ${years[0]}`, f.share(f.byClass.get(m))));
                 p2 = `En ${years[0]}, el mes de mayor quema fue ${strong(mName(m))}, con ${haR(f.byClass.get(m))}, el ${pct(f.share(f.byClass.get(m)))} de lo quemado ese año.`;
             }
             const metric = {fn: rows => shareOf(rows, r => r._c <= 4), tail: v => `entre enero y abril se concentró el ${v} de la superficie quemada`,
                 lead: 'Donde más pesa la temporada de enero a abril'};
-            return {paras: [p1, p2, territoryText(regionRows, metric)], note: annualNote + BASIN_NOTE()};
+            keys.push(territoryKey(regionRows));
+            return {keys, paras: [p1, p2, territoryText(regionRows, metric)], note: annualNote + BASIN_NOTE()};
         }
         case 'severity': {
             const high = f.high, mod = shareOf(periodRows, r => r._c === 3), low = shareOf(periodRows, r => r._c <= 2);
@@ -1021,21 +1065,25 @@ function analysisFor(sec, {periodRows, unitRows, regionRows}) {
                 + ` Otro ${pct(mod)} fue de severidad moderada, y ${low < 20 ? 'solo ' : ''}el ${pct(low)}, de severidad baja o muy baja.`
                 + ` Los casos más intensos —severidad muy alta o extrema— suman el ${pct(f.veryHigh)} de la superficie quemada.`;
             let p2 = '';
+            const keys = [keyFig(pct(high), 'de la superficie quemada tuvo severidad alta o superior', high)];
             if (years.length > 1) {
                 const hs = rows => shareOf(rows, r => r._c >= 4);
                 const byY = years.map(y => [y, hs(periodRows.filter(r => r._y === y))]).filter(([y]) => periodRows.some(r => r._y === y));
                 const max = byY.reduce((a, b) => b[1] > a[1] ? b : a), min = byY.reduce((a, b) => b[1] < a[1] ? b : a);
                 if (w) {
                     const a = hs(inYears(periodRows, w[0])), b = hs(inYears(periodRows, w[1])), d = b - a;
+                    keys.push(keyFig(`${pct(a)} → ${pct(b)}`, `con severidad alta o superior en ${span(w[0])} y en ${span(w[1])}`));
                     p2 = Math.abs(d) < 3
                         ? `Con los años, esa proporción se mantuvo estable: fue del ${pct(a)} en ${winName(w[0])} y del ${pct(b)} en ${winName(w[1], true, true)}.`
                         : `Con los años, las quemas se volvieron ${d > 0 ? 'más' : 'menos'} severas: la parte con severidad alta o superior ${d > 0 ? 'subió' : 'bajó'} del ${pct(a)} en ${winName(w[0])} al ${strong(pct(b))} en ${winName(w[1], true, true)}.`;
                 }
+                keys.push(keyFig(String(max[0]), `año con quemas más severas: ${pct(max[1])} de severidad alta o superior`));
                 p2 += ` El año con quemas más severas fue ${strong(String(max[0]))}, cuando el ${pct(max[1])} de lo quemado tuvo severidad alta o superior; el de quemas menos severas fue ${min[0]} (${pct(min[1])}).`;
             }
             const metric = {fn: rows => shareOf(rows, r => r._c >= 4), tail: v => `el ${v} de la superficie quemada tuvo severidad alta o superior`,
                 lead: 'Donde más pesan las quemas de severidad alta'};
-            return {paras: [p1, p2.trim(), territoryText(regionRows, metric)].filter(Boolean),
+            keys.push(territoryKey(regionRows));
+            return {keys, paras: [p1, p2.trim(), territoryText(regionRows, metric)].filter(Boolean),
                 note: 'Los porcentajes se refieren a la superficie quemada del territorio y el período elegidos, no a la superficie total del territorio. ' + annualNote + BASIN_NOTE()};
         }
         case 'scar': {
@@ -1046,10 +1094,13 @@ function analysisFor(sec, {periodRows, unitRows, regionRows}) {
             p1 += small >= 2 * large ? ' Es decir, en superficie pesan más las quemas pequeñas y medianas que los grandes incendios.'
                 : large > small ? ' Es decir, en superficie pesan más los grandes incendios que las quemas pequeñas.' : '';
             let p2 = '';
+            const keys = [keyFig(pct(small), 'de la superficie quemada estaba en cicatrices de menos de 250 ha', small),
+                keyFig(pct(large), 'formó parte de grandes cicatrices, de 5.000 ha o más', large)];
             if (years.length > 2) {
                 const ls = rows => shareOf(rows, r => r._c >= 5), totals = grouped(periodRows, r => r._y);
                 const byY = years.filter(y => totals.has(y)).map(y => [y, ls(periodRows.filter(r => r._y === y)), totals.get(y)]);
                 const max = byY.reduce((a, b) => b[1] > a[1] ? b : a), min = byY.reduce((a, b) => b[1] < a[1] ? b : a);
+                keys.push(keyFig(String(max[0]), `año en que más pesaron las grandes cicatrices: ${pct(max[1])}`));
                 p2 = `El peso de las grandes cicatrices cambia de un año a otro: fue mínimo en ${min[0]}, con el ${pct(min[1])} de la superficie quemada, y máximo en ${strong(String(max[0]))}, con el ${strong(pct(max[1]))}.`;
                 const n = byY.length, mx = byY.reduce((a, b) => a + b[2], 0) / n, my = byY.reduce((a, b) => a + b[1], 0) / n;
                 const cov = byY.reduce((a, b) => a + (b[2] - mx) * (b[1] - my), 0);
@@ -1062,11 +1113,12 @@ function analysisFor(sec, {periodRows, unitRows, regionRows}) {
             }
             const metric = {fn: rows => shareOf(rows, r => r._c >= 5), tail: v => `el ${v} de la superficie quemada formó parte de cicatrices de 5.000 ha o más`,
                 lead: 'Donde más pesan los grandes incendios'};
-            return {paras: [p1, p2, territoryText(regionRows, metric)].filter(Boolean),
+            keys.push(territoryKey(regionRows));
+            return {keys, paras: [p1, p2, territoryText(regionRows, metric)].filter(Boolean),
                 note: 'Los porcentajes miden superficie, no cantidad de cicatrices: unas pocas cicatrices grandes pueden sumar más hectáreas que muchas pequeñas. ' + annualNote + BASIN_NOTE()};
         }
         case 'last': {
-            const recent = shareOf(periodRows, r => r._c >= LAST - 1), first = Math.min(...f.byClass.keys());
+            const recent = f.recent, first = Math.min(...f.byClass.keys());
             const p1 = `Esta sección muestra, para cada lugar que se quemó al menos una vez entre ${first} y ${LAST}, el último año en que se quemó. ${W}, esa superficie suma ${strong(haR(total))}.`
                 + ` De ella, el ${strong(pct(recent))}${ap(recent)} se quemó por última vez en ${LAST - 1} o ${LAST}: son áreas con fuego reciente.`;
             const byY = [...f.byClass].sort((a, b) => a[0] - b[0]);
@@ -1076,11 +1128,14 @@ function analysisFor(sec, {periodRows, unitRows, regionRows}) {
                 + ` En el otro extremo, el ${pct(f.old)} lleva al menos cinco años sin quemarse: su última quema fue en ${LAST - 5} o antes.`;
             const metric = {fn: rows => shareOf(rows, r => r._c >= LAST - 1), tail: v => `el ${v} de la superficie con alguna quema registrada se quemó por última vez en ${LAST - 1} o ${LAST}`,
                 lead: 'Donde más abunda el fuego reciente'};
-            return {paras: [p1, p2, territoryText(regionRows, metric)].filter(Boolean),
+            const keys = [haKey(total, `con alguna quema entre ${first} y ${LAST}`), keyFig(pct(recent), `se quemó por última vez en ${LAST - 1} o ${LAST}`, recent),
+                keyFig(pct(f.old), `lleva cinco años o más sin quemarse`, f.old), territoryKey(regionRows)];
+            return {keys, paras: [p1, p2, territoryText(regionRows, metric)].filter(Boolean),
                 note: `Cada lugar se cuenta una sola vez, según el último año en que se quemó hasta ${LAST}. Por eso estas hectáreas no se suman ni se comparan con las de las otras secciones, que cuentan cada año por separado.` + BASIN_NOTE()};
         }
         default:
-            return {paras: [annualText(periodRows, years, W, P, unitRows), territoryText(regionRows, null)].filter(Boolean), note: annualNote};
+            return {keys: [...annualKeys(periodRows, years), territoryKey(regionRows)],
+                paras: [annualText(periodRows, years, W, P, unitRows), territoryText(regionRows, null)].filter(Boolean), note: annualNote};
     }
 }
 
@@ -1112,17 +1167,25 @@ function summaryAnalysis(datasets) {
     if (se?.total) parts.push(`El ${pct(se.high)} de la superficie quemada${ap(se.high)} tuvo severidad alta o superior.`);
     if (sc?.total) parts.push(`El ${pct(sc.high)} formó parte de grandes cicatrices, de 5.000 ha o más.`);
     if (la?.total) {
-        const lr = datasets[idx('last')].rows.filter(unitFilter), recent = shareOf(lr, r => r._c >= LAST - 1);
+        const recent = la.recent;
         parts.push(`${parts.length ? 'Y al' : 'Al'} cierre de ${LAST}, el ${strong(pct(recent))} de la superficie con alguna quema registrada${ap(recent)} se quemó por última vez en ${LAST - 1} o ${LAST}: es fuego reciente.`);
     }
+    const keys = [haKey(max[1], `quemadas en ${max[0]}, el año de mayor quema`), ...annualKeys(rows, YEARS).slice(1), territoryKey(cov.rows)];
+    if (la?.total) keys.push(keyFig(pct(la.recent), `de la superficie con alguna quema se quemó por última vez en ${LAST - 1} o ${LAST}`, la.recent));
     const p3 = parts.length ? `Las demás secciones completan el cuadro${state.unit ? ` de ${esc(unitLabel(state.unit))}` : ''}. ${parts.join(' ')}` : '';
     // No note here: «Sobre los datos», at the end of this tab, already explains how to read the figures.
-    return {paras: [p1, p2, p3].filter(Boolean), note: BASIN_NOTE().trim()};
+    return {keys, paras: [p1, p2, p3].filter(Boolean), note: BASIN_NOTE().trim()};
 }
 
 function analysisHtml(a) {
     if (!a) return '<p class="empty">No hay registros para esta selección.</p>';
-    return `<div class="analysis-text">${a.paras.map(p => `<p>${p}</p>`).join('')}</div>${a.note ? `<p class="analysis-note">${esc(a.note)}</p>` : ''}`;
+    const keys = (a.keys || []).filter(Boolean).slice(0, 4);
+    const keyHtml = k => `<li><span class="akey-fig">${esc(k.fig)}</span><span class="akey-label">${esc(k.label)}</span>`
+        + (k.share != null ? `<span class="akey-meter" aria-hidden="true"><span style="width:${Math.min(100, Math.max(0, k.share)).toFixed(1)}%"></span></span>` : '') + '</li>';
+    const side = keys.length || a.note ? `<aside class="analysis-side">`
+        + (keys.length ? `<div><h3>En cifras</h3><ul class="analysis-keys">${keys.map(keyHtml).join('')}</ul></div>` : '')
+        + (a.note ? `<div class="analysis-note"><h3>Cómo leer estas cifras</h3><p>${esc(a.note.trim())}</p></div>` : '') + '</aside>' : '';
+    return `<div class="analysis-grid"><div class="analysis-text">${a.paras.map(p => `<p>${p}</p>`).join('')}</div>${side}</div>`;
 }
 const ANALYSIS_PANEL = (idDesc, idBody) => `
 <section class="panel analysis">
