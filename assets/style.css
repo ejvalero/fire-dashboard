@@ -216,7 +216,9 @@ h1 { font-weight: 650; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1; le
 .panel-head p { font-size: 13.5px; line-height: 1.45; color: var(--muted); margin-top: 4px; }
 .chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--blue-wash); color: var(--blue-ink); border-radius: 999px; padding: 4px 11px; font-size: 12px; font-weight: 600; white-space: nowrap; }
 .chip:hover { border-color: var(--accent-line); }
-.main-grid { display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: 40px; margin-top: 24px; }
+/* Ancho de la columna lateral (lista de clases, ranking, «En cifras»): compartido para que todo quede alineado. */
+:root { --side-w: 310px; --side-gap: 40px; }
+.main-grid { display: grid; grid-template-columns: minmax(0, 1fr) var(--side-w); gap: var(--side-gap); margin-top: 24px; }
 .main-grid.single { grid-template-columns: minmax(0, 1fr); }
 .main-grid:first-child { margin-top: 0; }
 .side { border-left: 1px solid var(--line-soft); padding-left: 28px; min-width: 0; }
@@ -429,25 +431,24 @@ td b { font-weight: 600; }
 /* ---------- Análisis ---------- */
 /* Texto en una columna de lectura cómoda (680 px); a su lado, «En cifras» y la nota de lectura.
    Si el panel es angosto, la columna lateral pasa debajo del texto. */
-.analysis-body { container-type: inline-size; }
-.analysis-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 20px; }
+.analysis-grid { display: grid; grid-template-columns: minmax(0, 1fr) var(--side-w); gap: var(--side-gap); margin-top: 20px; }
 .analysis-text { max-width: 680px; }
 .analysis-text p { font-size: 15.5px; line-height: 1.75; color: var(--answer); margin-bottom: 16px; text-wrap: pretty; }
 .analysis-text strong { font-weight: 650; color: var(--ink); }
-.analysis-side { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+.analysis-side { display: flex; flex-direction: column; gap: 24px; min-width: 0; border-left: 1px solid var(--line-soft); padding-left: 28px; }
 .analysis-side h3 { font-size: 11px; font-weight: 650; letter-spacing: 1.1px; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
-.analysis-keys { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px 28px; }
+.analysis-keys { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; }
 .akey-fig { display: block; font-size: 26px; font-weight: 650; letter-spacing: -.025em; line-height: 1.1; color: var(--ember-ink); font-variant-numeric: tabular-nums; }
 .akey-label { display: block; margin-top: 5px; font-size: 13px; line-height: 1.45; color: var(--muted); text-wrap: pretty; }
 .akey-meter { display: block; height: 4px; margin-top: 9px; border-radius: 2px; background: var(--line-soft); overflow: hidden; }
 .akey-meter span { display: block; height: 100%; border-radius: 2px; background: var(--ember); }
-.analysis-note { padding-top: 16px; border-top: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.6; color: var(--muted); }
+.analysis-note { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.6; color: var(--muted); }
 .analysis-note h3 { margin-bottom: 8px; }
-@container (min-width: 820px) {
-    .analysis-grid { grid-template-columns: minmax(0, 1fr) minmax(200px, 250px); gap: 40px; }
-    .analysis-side { border-left: 1px solid var(--line-soft); padding-left: 32px; }
-    .analysis-keys { grid-template-columns: minmax(0, 1fr); gap: 22px; }
-    .analysis-note { margin-top: auto; }
+/* Igual que la lista de arriba: en tablet y móvil la columna lateral pasa debajo del texto. */
+@media (max-width: 960px) {
+    .analysis-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .analysis-side { border-left: 0; padding-left: 0; }
+    .analysis-keys { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px 28px; }
 }
 @media (max-width: 600px) {
     .analysis-text p { font-size: 14.5px; }
@@ -460,7 +461,7 @@ td b { font-weight: 600; }
 /* ---------- Barra lateral en pantallas medianas y pequeñas ---------- */
 /* Con la barra fija, el contenido es ~270 px más angosto: lista y tarjeta destacada algo más estrechas. */
 @media (min-width: 1200px) and (max-width: 1360px) {
-    .main-grid { grid-template-columns: minmax(0, 1fr) 280px; gap: 32px; }
+    :root { --side-w: 280px; --side-gap: 32px; }
     .hero { grid-template-columns: minmax(0, 1fr) 300px; gap: 40px; }
 }
 @media (min-width: 1200px) {
