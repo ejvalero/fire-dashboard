@@ -1,0 +1,31 @@
+﻿value,label,color,parent
+1,Formaciones boscosas,#1F8D49,
+3,Bosque,#1F8D49,1
+4,Sabana arbolada,#7DC975,1
+5,Manglar,#04381D,1
+6,Bosque inundable,#026975,1
+10,Herbazales y arbustales,#D6BC74,
+12,Sabana/Herbazal,#D6BC74,10
+11,Herbazal/Arbustal inundable,#519799,10
+32,Planicie de marea hipersalina,#FC8114,10
+66,Arbustal,#A89358,10
+50,Herbazal/Arbustal xerófilo,#AD5100,10
+77,Herbazal/Arbustal tepuyano,#86B074,10
+81,Herbazal/Arbustal andino,#DFEB62,10
+82,Herbazal/Arbustal andino inundable,#6FC179,10
+14,Áreas agrícolas,#FFEFC3,
+15,Uso pecuario/Tierras en descanso,#EDDE8E,14
+18,Uso agrícola/Tierras en descanso,#E974ED,14
+21,Uso agropecuario/Tierras en descanso,#FFEFC3,14
+9,Plantación forestal,#7A6C00,14
+22,Áreas sin vegetación,#D4271E,
+23,"Playa, duna o banco de arena",#FFA07A,22
+68,Otras áreas naturales sin vegetación,#E97A7A,22
+92,Roca expuesta,#D98A45,22
+24,Uso urbano,#D4271E,22
+30,Uso minero,#9C0027,22
+25,Otras áreas antrópicas sin vegetación,#DB4D4F,22
+26,Cuerpos de agua,#2532E4,
+33,"Río, lago u océano",#2532E4,26
+34,Glaciar,#93DFE6,26
+31,Acuicultura,#091077,26

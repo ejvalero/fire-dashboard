@@ -1,0 +1,805 @@
+year,unit_id,unit_name,class,class_label,area_ha
+2015,Amazonía,Amazonía,1,Enero,94595.93959168057
+2015,Amazonía,Amazonía,2,Febrero,127301.8754390289
+2015,Amazonía,Amazonía,3,Marzo,47903.7804667053
+2015,Amazonía,Amazonía,4,Abril,75510.74518795834
+2015,Amazonía,Amazonía,5,Mayo,51034.518964767216
+2015,Amazonía,Amazonía,6,Junio,4873.029194592298
+2015,Amazonía,Amazonía,7,Julio,322.92515362548846
+2015,Amazonía,Amazonía,8,Agosto,1144.2306229022852
+2015,Amazonía,Amazonía,9,Septiembre,7570.628871826157
+2015,Amazonía,Amazonía,10,Octubre,54062.143605548015
+2015,Amazonía,Amazonía,11,Noviembre,18070.600079135504
+2015,Amazonía,Amazonía,12,Diciembre,25615.414741645818
+2015,Andes,Andes,1,Enero,874.3916442135802
+2015,Andes,Andes,2,Febrero,976.2095791073544
+2015,Andes,Andes,3,Marzo,4175.973497751705
+2015,Andes,Andes,4,Abril,1103.3199458382876
+2015,Andes,Andes,5,Mayo,499.52993991620224
+2015,Andes,Andes,6,Junio,43.35888865966797
+2015,Andes,Andes,7,Julio,124.23763551461003
+2015,Andes,Andes,8,Agosto,331.42825474886996
+2015,Andes,Andes,9,Septiembre,539.6380112469126
+2015,Andes,Andes,10,Octubre,727.6792261427703
+2015,Andes,Andes,11,Noviembre,48.91923946006619
+2015,Andes,Andes,12,Diciembre,246.96808987630206
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),1,Enero,248078.2800726461
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),2,Febrero,397890.3801933511
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Marzo,205527.91270715784
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Abril,329534.98917064257
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),5,Mayo,99380.5426209336
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Junio,10689.988020178236
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),7,Julio,363.10635347290025
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),8,Agosto,1402.4151706848154
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Septiembre,4643.733194897455
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),10,Octubre,9689.016094366458
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Noviembre,9127.386319866939
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Diciembre,90133.39315728194
+2015,Planicie deltaica,Planicie deltaica,1,Enero,8.00287844848633
+2015,Planicie deltaica,Planicie deltaica,2,Febrero,63.50962247924803
+2015,Planicie deltaica,Planicie deltaica,3,Marzo,918.5944714410033
+2015,Planicie deltaica,Planicie deltaica,4,Abril,885.9284754042696
+2015,Planicie deltaica,Planicie deltaica,5,Mayo,9858.161894255714
+2015,Planicie deltaica,Planicie deltaica,6,Junio,2126.151706811953
+2015,Planicie deltaica,Planicie deltaica,7,Julio,124.37699163416264
+2015,Planicie deltaica,Planicie deltaica,8,Agosto,622.1119446215578
+2015,Planicie deltaica,Planicie deltaica,9,Septiembre,153.6455028580732
+2015,Planicie deltaica,Planicie deltaica,10,Octubre,98.33479517652339
+2015,Planicie deltaica,Planicie deltaica,11,Noviembre,42.87652731265803
+2015,Planicie deltaica,Planicie deltaica,12,Diciembre,7.1330076142195145
+2015,Lago de Maracaibo,Lago de Maracaibo,9,Septiembre,0.021428835808249082
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,1,Enero,1104.0292654286588
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,2,Febrero,8138.214870398696
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Marzo,12343.561500727768
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Abril,13713.940260191446
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Mayo,12849.447788573858
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Junio,2327.44088558625
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,7,Julio,1056.731845717844
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,8,Agosto,1158.0700327004092
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Septiembre,1919.7826909283565
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,10,Octubre,1057.7884011978679
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Noviembre,217.05544977103455
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Diciembre,1070.4125771412098
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,1,Enero,67.19513366371298
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,2,Febrero,205.44382386938938
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Marzo,679.6792718314381
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,4,Abril,235.24040751890865
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Mayo,269.6264261523194
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Junio,530.1518388495477
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,7,Julio,67.85352787576115
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,8,Agosto,1096.5980404344732
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,9,Septiembre,846.4883145852964
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,10,Octubre,1138.2827756086515
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Noviembre,512.142792061554
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Diciembre,788.4502384853008
+2016,Amazonía,Amazonía,1,Enero,210302.77066935037
+2016,Amazonía,Amazonía,2,Febrero,70228.56790678584
+2016,Amazonía,Amazonía,3,Marzo,151991.18714017217
+2016,Amazonía,Amazonía,4,Abril,117627.45036243001
+2016,Amazonía,Amazonía,5,Mayo,50184.36594210476
+2016,Amazonía,Amazonía,6,Junio,1755.551124058478
+2016,Amazonía,Amazonía,7,Julio,1278.1720390686037
+2016,Amazonía,Amazonía,8,Agosto,1695.251287689209
+2016,Amazonía,Amazonía,9,Septiembre,5298.3627559578
+2016,Amazonía,Amazonía,10,Octubre,19232.329357188704
+2016,Amazonía,Amazonía,11,Noviembre,3551.858747912597
+2016,Amazonía,Amazonía,12,Diciembre,13032.702561132817
+2016,Andes,Andes,1,Enero,813.3193845808207
+2016,Andes,Andes,2,Febrero,3050.699091226645
+2016,Andes,Andes,3,Marzo,16203.147405114067
+2016,Andes,Andes,4,Abril,8404.484753201321
+2016,Andes,Andes,5,Mayo,3157.2127204003446
+2016,Andes,Andes,6,Junio,437.98182542114245
+2016,Andes,Andes,7,Julio,719.7069545723472
+2016,Andes,Andes,8,Agosto,253.8716448946605
+2016,Andes,Andes,9,Septiembre,349.73548704917744
+2016,Andes,Andes,10,Octubre,110.59076281013044
+2016,Andes,Andes,11,Noviembre,64.64728870239259
+2016,Andes,Andes,12,Diciembre,79.04236340942387
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),1,Enero,397225.5424433496
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),2,Febrero,503071.47156204405
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Marzo,419365.4309172678
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Abril,130120.07344575413
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),5,Mayo,41140.92473024108
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Junio,1027.835208745429
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),7,Julio,1462.3005176632867
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),8,Agosto,2308.271270013434
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Septiembre,1223.7176063324819
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),10,Octubre,4416.654317315669
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Noviembre,14366.434669207754
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Diciembre,51298.25790943539
+2016,Planicie deltaica,Planicie deltaica,1,Enero,12.819722064687692
+2016,Planicie deltaica,Planicie deltaica,2,Febrero,8.353423467658548
+2016,Planicie deltaica,Planicie deltaica,3,Marzo,443.1912401332243
+2016,Planicie deltaica,Planicie deltaica,4,Abril,3109.1394586368056
+2016,Planicie deltaica,Planicie deltaica,5,Mayo,1223.2716089578291
+2016,Planicie deltaica,Planicie deltaica,6,Junio,36.58802466263116
+2016,Planicie deltaica,Planicie deltaica,7,Julio,11.250424240363628
+2016,Planicie deltaica,Planicie deltaica,8,Agosto,208.83750408935634
+2016,Planicie deltaica,Planicie deltaica,9,Septiembre,1.760709539794922
+2016,Planicie deltaica,Planicie deltaica,10,Octubre,575.0560351995019
+2016,Planicie deltaica,Planicie deltaica,11,Noviembre,47.677608297023326
+2016,Planicie deltaica,Planicie deltaica,12,Diciembre,10.64268258343865
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,1,Enero,6134.107163573835
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,2,Febrero,24706.09344444669
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Marzo,37549.86317772276
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Abril,31568.850662974157
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Mayo,3346.580602977894
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Junio,1070.337475818014
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,7,Julio,605.099691766357
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,8,Agosto,759.8387178372736
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Septiembre,348.51158928421296
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,10,Octubre,366.9263270158117
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Noviembre,101.05421449182847
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Diciembre,328.9260173235964
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,1,Enero,796.0665235965265
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,2,Febrero,1850.61163877221
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Marzo,675.7380677400952
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,4,Abril,305.7351637873389
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Mayo,91.39510424299642
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Junio,440.93450574482006
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,7,Julio,325.57218786111304
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,8,Agosto,85.9130392611156
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,9,Septiembre,29.770786108398436
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,10,Octubre,45.156487136972466
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Noviembre,33.25026058565029
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Diciembre,10.55861530761719
+2017,Amazonía,Amazonía,1,Enero,27425.403110318934
+2017,Amazonía,Amazonía,2,Febrero,76704.15949734108
+2017,Amazonía,Amazonía,3,Marzo,62721.184109173155
+2017,Amazonía,Amazonía,4,Abril,114205.56988959886
+2017,Amazonía,Amazonía,5,Mayo,6760.140646885993
+2017,Amazonía,Amazonía,6,Junio,2974.1264276306224
+2017,Amazonía,Amazonía,7,Julio,1029.6706884460455
+2017,Amazonía,Amazonía,8,Agosto,8368.575028359728
+2017,Amazonía,Amazonía,9,Septiembre,8221.875015069585
+2017,Amazonía,Amazonía,10,Octubre,16436.91875314955
+2017,Amazonía,Amazonía,11,Noviembre,21945.39710309123
+2017,Amazonía,Amazonía,12,Diciembre,60521.7051582555
+2017,Andes,Andes,1,Enero,403.2482433323284
+2017,Andes,Andes,2,Febrero,2042.7538061803716
+2017,Andes,Andes,3,Marzo,2783.191027987657
+2017,Andes,Andes,4,Abril,195.7674682789996
+2017,Andes,Andes,5,Mayo,28.47426969604492
+2017,Andes,Andes,6,Junio,66.82400670776367
+2017,Andes,Andes,7,Julio,47.133929041293285
+2017,Andes,Andes,8,Agosto,182.61248489248226
+2017,Andes,Andes,9,Septiembre,21.509086224365237
+2017,Andes,Andes,10,Octubre,111.22970496215822
+2017,Andes,Andes,11,Noviembre,21.010384128824867
+2017,Andes,Andes,12,Diciembre,435.9562371454698
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),1,Enero,161598.2186865273
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),2,Febrero,224458.26904180725
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Marzo,317119.05415409367
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Abril,184470.65746108964
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),5,Mayo,10189.666306727731
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Junio,186.42056231983855
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),7,Julio,263.6768524130666
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),8,Agosto,903.3177159179692
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Septiembre,3426.608629315184
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),10,Octubre,2906.39156983211
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Noviembre,43983.85035899103
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Diciembre,148907.11109659044
+2017,Planicie deltaica,Planicie deltaica,1,Enero,31.039314595181306
+2017,Planicie deltaica,Planicie deltaica,2,Febrero,27.110751428031172
+2017,Planicie deltaica,Planicie deltaica,3,Marzo,17.6973476691751
+2017,Planicie deltaica,Planicie deltaica,4,Abril,847.5530073497754
+2017,Planicie deltaica,Planicie deltaica,5,Mayo,400.64956249126305
+2017,Planicie deltaica,Planicie deltaica,6,Junio,63.285809336176776
+2017,Planicie deltaica,Planicie deltaica,7,Julio,1.935559130859375
+2017,Planicie deltaica,Planicie deltaica,8,Agosto,6.779648071289062
+2017,Planicie deltaica,Planicie deltaica,9,Septiembre,6.995336459027461
+2017,Planicie deltaica,Planicie deltaica,10,Octubre,0.3518835693359375
+2017,Planicie deltaica,Planicie deltaica,11,Noviembre,1.2319083801269533
+2017,Planicie deltaica,Planicie deltaica,12,Diciembre,13.013904986572271
+2017,Lago de Maracaibo,Lago de Maracaibo,8,Agosto,0.006543138188380822
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,1,Enero,1816.8579116130056
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,2,Febrero,14019.540397916046
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Marzo,15159.532857722581
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Abril,9621.226691362508
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Mayo,972.7196453112796
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Junio,52.52157192382813
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,7,Julio,994.6621783129881
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,8,Agosto,1223.2633095460653
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Septiembre,228.13572827703734
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,10,Octubre,316.29461936399014
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Noviembre,629.5728411482506
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Diciembre,7009.252662353781
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,1,Enero,83.38995481325635
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,2,Febrero,381.66288673691713
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Marzo,247.27925934910198
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,4,Abril,471.30549397542273
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Mayo,451.0156351612496
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Junio,136.63103839721668
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,7,Julio,281.06732754339475
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,8,Agosto,339.014752546985
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,9,Septiembre,267.4437090553673
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,10,Octubre,386.1649321672269
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Noviembre,480.7179153496958
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Diciembre,390.1909156264838
+2018,Amazonía,Amazonía,1,Enero,61727.22369166373
+2018,Amazonía,Amazonía,2,Febrero,150748.84435417023
+2018,Amazonía,Amazonía,3,Marzo,169741.51324968322
+2018,Amazonía,Amazonía,4,Abril,111078.93822886459
+2018,Amazonía,Amazonía,5,Mayo,15633.936882523289
+2018,Amazonía,Amazonía,6,Junio,1428.6546207580575
+2018,Amazonía,Amazonía,7,Julio,568.4691538757329
+2018,Amazonía,Amazonía,8,Agosto,2274.417459518255
+2018,Amazonía,Amazonía,9,Septiembre,3170.1935118774445
+2018,Amazonía,Amazonía,10,Octubre,24303.71747797478
+2018,Amazonía,Amazonía,11,Noviembre,19544.82796217723
+2018,Amazonía,Amazonía,12,Diciembre,68496.30450951275
+2018,Andes,Andes,1,Enero,887.8698603663795
+2018,Andes,Andes,2,Febrero,3050.721385326622
+2018,Andes,Andes,3,Marzo,9857.803694826203
+2018,Andes,Andes,4,Abril,966.5523817887371
+2018,Andes,Andes,5,Mayo,111.57243222605982
+2018,Andes,Andes,6,Junio,62.03422134258198
+2018,Andes,Andes,7,Julio,348.77305918258315
+2018,Andes,Andes,8,Agosto,327.53256973099093
+2018,Andes,Andes,9,Septiembre,535.8802098575364
+2018,Andes,Andes,10,Octubre,23.270674212646476
+2018,Andes,Andes,11,Noviembre,136.86345203247078
+2018,Andes,Andes,12,Diciembre,751.652674605354
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),1,Enero,327176.2108805679
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),2,Febrero,440541.20057849836
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Marzo,444915.96703750617
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Abril,291083.09937032906
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),5,Mayo,63527.258883841394
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Junio,4330.655418226842
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),7,Julio,677.9912552734374
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),8,Agosto,1542.4953138427722
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Septiembre,1997.5077140075682
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),10,Octubre,4204.058430249022
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Noviembre,18765.1884876445
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Diciembre,267583.05407746974
+2018,Planicie deltaica,Planicie deltaica,1,Enero,15.914357464599608
+2018,Planicie deltaica,Planicie deltaica,2,Febrero,39.761483764768116
+2018,Planicie deltaica,Planicie deltaica,3,Marzo,403.88236065673664
+2018,Planicie deltaica,Planicie deltaica,4,Abril,860.9481221537994
+2018,Planicie deltaica,Planicie deltaica,5,Mayo,647.1604299407101
+2018,Planicie deltaica,Planicie deltaica,6,Junio,238.2137251233858
+2018,Planicie deltaica,Planicie deltaica,7,Julio,1.8687493387858076
+2018,Planicie deltaica,Planicie deltaica,8,Agosto,3.8751292785644527
+2018,Planicie deltaica,Planicie deltaica,9,Septiembre,2.1121907958984374
+2018,Planicie deltaica,Planicie deltaica,10,Octubre,2.112211456298828
+2018,Planicie deltaica,Planicie deltaica,11,Noviembre,3.2288191361012184
+2018,Planicie deltaica,Planicie deltaica,12,Diciembre,164.7718091308596
+2018,Lago de Maracaibo,Lago de Maracaibo,5,Mayo,0.01243197758693321
+2018,Lago de Maracaibo,Lago de Maracaibo,9,Septiembre,0.02479353343290441
+2018,Lago de Maracaibo,Lago de Maracaibo,12,Diciembre,0.07438403425628064
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,1,Enero,8848.81331396723
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,2,Febrero,33034.36184017679
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Marzo,64217.43265106894
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Abril,16054.453750786737
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Mayo,3385.0981760452623
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Junio,4178.028437213515
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,7,Julio,919.9639672094241
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,8,Agosto,3250.1367433745254
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Septiembre,1434.6057581810312
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,10,Octubre,53.51931722412109
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Noviembre,97.22186453139356
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Diciembre,3773.169576784364
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,1,Enero,242.3618685786466
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,2,Febrero,575.2318774893249
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Marzo,1462.8305219704057
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,4,Abril,468.76586718630296
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Mayo,204.5304488804717
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Junio,198.67625599676396
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,7,Julio,876.637215539265
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,8,Agosto,1185.5654279363648
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,9,Septiembre,398.519239510091
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,10,Octubre,310.8894218383789
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Noviembre,8.013583038330077
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Diciembre,126.6760616832299
+2019,Amazonía,Amazonía,1,Enero,108202.85090392164
+2019,Amazonía,Amazonía,2,Febrero,129969.28216311465
+2019,Amazonía,Amazonía,3,Marzo,229258.16434565975
+2019,Amazonía,Amazonía,4,Abril,143025.92769988577
+2019,Amazonía,Amazonía,5,Mayo,15459.761045416548
+2019,Amazonía,Amazonía,6,Junio,5270.3267072090375
+2019,Amazonía,Amazonía,7,Julio,555.1055363891601
+2019,Amazonía,Amazonía,8,Agosto,888.8770664001464
+2019,Amazonía,Amazonía,9,Septiembre,1881.7224571545382
+2019,Amazonía,Amazonía,10,Octubre,4148.209165848627
+2019,Amazonía,Amazonía,11,Noviembre,6450.263642737809
+2019,Amazonía,Amazonía,12,Diciembre,10962.102798034683
+2019,Andes,Andes,1,Enero,1083.1935553033325
+2019,Andes,Andes,2,Febrero,7060.86435631977
+2019,Andes,Andes,3,Marzo,3664.7158796084177
+2019,Andes,Andes,4,Abril,10776.49796433796
+2019,Andes,Andes,5,Mayo,3723.271688177418
+2019,Andes,Andes,6,Junio,200.82520087806853
+2019,Andes,Andes,7,Julio,575.1231686218263
+2019,Andes,Andes,8,Agosto,859.295937893066
+2019,Andes,Andes,9,Septiembre,505.916674898394
+2019,Andes,Andes,10,Octubre,256.91168688821244
+2019,Andes,Andes,11,Noviembre,97.9056607676069
+2019,Andes,Andes,12,Diciembre,177.0056859112908
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),1,Enero,418891.804287259
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),2,Febrero,490731.1266035998
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Marzo,165210.61008160264
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Abril,479256.46475299104
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),5,Mayo,220590.83015312394
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Junio,7494.888804676476
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),7,Julio,770.4721715026856
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),8,Agosto,1720.9603478698725
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Septiembre,1324.8262135633056
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),10,Octubre,9092.914948451033
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Noviembre,10299.66645995102
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Diciembre,71683.73529217504
+2019,Planicie deltaica,Planicie deltaica,1,Enero,384.83563469209514
+2019,Planicie deltaica,Planicie deltaica,2,Febrero,1337.6664069115138
+2019,Planicie deltaica,Planicie deltaica,3,Marzo,3716.9415674460756
+2019,Planicie deltaica,Planicie deltaica,4,Abril,7043.054909201271
+2019,Planicie deltaica,Planicie deltaica,5,Mayo,2555.5187007800555
+2019,Planicie deltaica,Planicie deltaica,6,Junio,1117.8005140673347
+2019,Planicie deltaica,Planicie deltaica,7,Julio,85.10690703227951
+2019,Planicie deltaica,Planicie deltaica,8,Agosto,191.9509362396124
+2019,Planicie deltaica,Planicie deltaica,9,Septiembre,12.405498038760914
+2019,Planicie deltaica,Planicie deltaica,10,Octubre,37.16924700317384
+2019,Planicie deltaica,Planicie deltaica,11,Noviembre,5.989450689697265
+2019,Planicie deltaica,Planicie deltaica,12,Diciembre,104.46710614013631
+2019,Lago de Maracaibo,Lago de Maracaibo,1,Enero,0.06577476552925858
+2019,Lago de Maracaibo,Lago de Maracaibo,2,Febrero,0.008609268727022059
+2019,Lago de Maracaibo,Lago de Maracaibo,4,Abril,0.003108245418772978
+2019,Lago de Maracaibo,Lago de Maracaibo,8,Agosto,0.02479353343290441
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,1,Enero,12533.152307738257
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,2,Febrero,45126.98290319632
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Marzo,65903.8886563582
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Abril,34164.43489760779
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Mayo,12137.4519159368
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Junio,1425.2097906031722
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,7,Julio,623.1503617277979
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,8,Agosto,3239.6679560320476
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Septiembre,1015.0270198114375
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,10,Octubre,193.95321430077644
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Noviembre,127.37287436765185
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Diciembre,1535.4016766670245
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,1,Enero,232.95824889330095
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,2,Febrero,1232.3703848195764
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Marzo,194.16298940673818
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,4,Abril,1744.3600987987788
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Mayo,694.4873361752022
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Junio,1439.2554037342697
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,7,Julio,1333.556105842931
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,8,Agosto,1119.8780908353672
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,9,Septiembre,814.8819796983177
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,10,Octubre,157.6414168436688
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Noviembre,184.33036661783805
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Diciembre,64.03807047229245
+2020,Amazonía,Amazonía,1,Enero,75343.5888328209
+2020,Amazonía,Amazonía,2,Febrero,166830.3709488463
+2020,Amazonía,Amazonía,3,Marzo,221482.31525677463
+2020,Amazonía,Amazonía,4,Abril,246417.9485421847
+2020,Amazonía,Amazonía,5,Mayo,75085.78630369273
+2020,Amazonía,Amazonía,6,Junio,15622.860854736311
+2020,Amazonía,Amazonía,7,Julio,1839.5592801574717
+2020,Amazonía,Amazonía,8,Agosto,498.3352269708132
+2020,Amazonía,Amazonía,9,Septiembre,4608.414769116215
+2020,Amazonía,Amazonía,10,Octubre,22666.68957136235
+2020,Amazonía,Amazonía,11,Noviembre,4416.415795751957
+2020,Amazonía,Amazonía,12,Diciembre,6755.3064505585635
+2020,Andes,Andes,1,Enero,1377.7310071422874
+2020,Andes,Andes,2,Febrero,3806.803009356303
+2020,Andes,Andes,3,Marzo,16094.51676914935
+2020,Andes,Andes,4,Abril,19787.07922516103
+2020,Andes,Andes,5,Mayo,7823.032797138271
+2020,Andes,Andes,6,Junio,1429.8247012964573
+2020,Andes,Andes,7,Julio,638.9074591613788
+2020,Andes,Andes,8,Agosto,143.13127122728528
+2020,Andes,Andes,9,Septiembre,121.77290748291006
+2020,Andes,Andes,10,Octubre,144.99561789617803
+2020,Andes,Andes,11,Noviembre,27.470404638336767
+2020,Andes,Andes,12,Diciembre,299.75651505222714
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),1,Enero,421836.9106988623
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),2,Febrero,349972.44025696814
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Marzo,823204.5011289489
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Abril,530074.912072225
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),5,Mayo,332373.06563710445
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Junio,33987.99687743573
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),7,Julio,1511.18785202637
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),8,Agosto,174.26679849853534
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Septiembre,558.5186278564456
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),10,Octubre,2119.522039642335
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Noviembre,351.7786593918985
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Diciembre,40663.4720058867
+2020,Planicie deltaica,Planicie deltaica,1,Enero,100.84766450281444
+2020,Planicie deltaica,Planicie deltaica,2,Febrero,196.9854660022927
+2020,Planicie deltaica,Planicie deltaica,3,Marzo,4093.800488005345
+2020,Planicie deltaica,Planicie deltaica,4,Abril,13693.750806894563
+2020,Planicie deltaica,Planicie deltaica,5,Mayo,6041.385617891919
+2020,Planicie deltaica,Planicie deltaica,6,Junio,601.4402673585436
+2020,Planicie deltaica,Planicie deltaica,7,Julio,66.51860928955097
+2020,Planicie deltaica,Planicie deltaica,8,Agosto,10.470727984619142
+2020,Planicie deltaica,Planicie deltaica,9,Septiembre,5.897403598249847
+2020,Planicie deltaica,Planicie deltaica,10,Octubre,694.5887966613764
+2020,Planicie deltaica,Planicie deltaica,11,Noviembre,0.792017431640625
+2020,Planicie deltaica,Planicie deltaica,12,Diciembre,36.40431800537101
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,1,Enero,12199.18970976456
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,2,Febrero,19076.54605148585
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Marzo,80758.49943798856
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Abril,53468.80173157706
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Mayo,37080.03894312118
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Junio,15589.609148877056
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,7,Julio,3682.5660183302016
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,8,Agosto,359.3650430971873
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Septiembre,445.39610768547567
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,10,Octubre,231.6843454973529
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Noviembre,20.421974517822257
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Diciembre,320.8805037719727
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,1,Enero,215.07428235703412
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,2,Febrero,967.3939554664283
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Marzo,2197.610139167597
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,4,Abril,785.3701642428291
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Mayo,1656.9299715583622
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Junio,1228.9818935183523
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,7,Julio,425.9608205223405
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,8,Agosto,32.92516325865504
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,9,Septiembre,163.92529889727433
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,10,Octubre,44.542788896340774
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Noviembre,11.330587070958758
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Diciembre,22.296210140237253
+2021,Amazonía,Amazonía,1,Enero,16216.455675322612
+2021,Amazonía,Amazonía,2,Febrero,83847.42475013391
+2021,Amazonía,Amazonía,3,Marzo,21319.063068670428
+2021,Amazonía,Amazonía,4,Abril,20142.556293402457
+2021,Amazonía,Amazonía,5,Mayo,1164.5143641838524
+2021,Amazonía,Amazonía,6,Junio,1308.6271171203628
+2021,Amazonía,Amazonía,7,Julio,1129.5062836364732
+2021,Amazonía,Amazonía,8,Agosto,1615.5958125981585
+2021,Amazonía,Amazonía,9,Septiembre,9094.82614894522
+2021,Amazonía,Amazonía,10,Octubre,17636.45053613877
+2021,Amazonía,Amazonía,11,Noviembre,16480.764998219125
+2021,Amazonía,Amazonía,12,Diciembre,12590.162819726555
+2021,Andes,Andes,1,Enero,1754.8434559587308
+2021,Andes,Andes,2,Febrero,1516.8769554234411
+2021,Andes,Andes,3,Marzo,3536.0994516297123
+2021,Andes,Andes,4,Abril,850.7622806185379
+2021,Andes,Andes,5,Mayo,552.1074528937845
+2021,Andes,Andes,6,Junio,6.864569531249999
+2021,Andes,Andes,7,Julio,54.79334208163391
+2021,Andes,Andes,8,Agosto,49.318102583390775
+2021,Andes,Andes,9,Septiembre,132.3306862043074
+2021,Andes,Andes,10,Octubre,34.51600588989257
+2021,Andes,Andes,11,Noviembre,51.467385058593756
+2021,Andes,Andes,12,Diciembre,770.3550064129761
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),1,Enero,142370.97961146914
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),2,Febrero,266853.06428625114
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Marzo,393195.4614872531
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Abril,170791.06888184635
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),5,Mayo,5006.793813475356
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Junio,313.77339708261525
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),7,Julio,94.51430329139856
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),8,Agosto,158.7078713989258
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Septiembre,1301.2395888562976
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),10,Octubre,6510.452354486669
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Noviembre,29588.63955455915
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Diciembre,70715.75944863532
+2021,Planicie deltaica,Planicie deltaica,1,Enero,14.770343436566526
+2021,Planicie deltaica,Planicie deltaica,2,Febrero,26.464749543433086
+2021,Planicie deltaica,Planicie deltaica,3,Marzo,87.92694866333028
+2021,Planicie deltaica,Planicie deltaica,4,Abril,732.6811199864021
+2021,Planicie deltaica,Planicie deltaica,5,Mayo,5.455774938964844
+2021,Planicie deltaica,Planicie deltaica,6,Junio,2.64042314453125
+2021,Planicie deltaica,Planicie deltaica,7,Julio,0.968495672607422
+2021,Planicie deltaica,Planicie deltaica,9,Septiembre,14.527236627197276
+2021,Planicie deltaica,Planicie deltaica,10,Octubre,110.79810159141388
+2021,Planicie deltaica,Planicie deltaica,11,Noviembre,6.771128570556639
+2021,Planicie deltaica,Planicie deltaica,12,Diciembre,14.683907855224597
+2021,Lago de Maracaibo,Lago de Maracaibo,1,Enero,0.0825166274844899
+2021,Lago de Maracaibo,Lago de Maracaibo,3,Marzo,0.12567367335899204
+2021,Lago de Maracaibo,Lago de Maracaibo,12,Diciembre,0.01446275282915901
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,1,Enero,1667.7354587563166
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,2,Febrero,9445.948554330922
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Marzo,21849.469211515974
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Abril,8624.77435290809
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Mayo,2006.0302668904853
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Junio,2017.3911839973478
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,7,Julio,676.402956362234
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,8,Agosto,899.0999411180203
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Septiembre,409.95657081734475
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,10,Octubre,1097.275491134393
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Noviembre,962.9218791785157
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Diciembre,4787.3486524009595
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,1,Enero,217.6960819213872
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,2,Febrero,508.94292660125154
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Marzo,2265.9393557326844
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,4,Abril,348.6983887560797
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Mayo,512.6121066283938
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Junio,585.6967244594882
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,7,Julio,396.80268852790306
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,8,Agosto,961.4073012121582
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,9,Septiembre,310.54852421264593
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,10,Octubre,49.24209663780062
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Noviembre,48.756079241847594
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Diciembre,203.64529174314015
+2022,Amazonía,Amazonía,1,Enero,181327.15417978982
+2022,Amazonía,Amazonía,2,Febrero,73558.28414150173
+2022,Amazonía,Amazonía,3,Marzo,20279.191793302747
+2022,Amazonía,Amazonía,4,Abril,50684.96707873872
+2022,Amazonía,Amazonía,5,Mayo,7715.867484172903
+2022,Amazonía,Amazonía,6,Junio,1628.9260579162597
+2022,Amazonía,Amazonía,7,Julio,1083.0936035888672
+2022,Amazonía,Amazonía,8,Agosto,4187.577407019037
+2022,Amazonía,Amazonía,9,Septiembre,10964.365646762131
+2022,Amazonía,Amazonía,10,Octubre,7067.851272815713
+2022,Amazonía,Amazonía,11,Noviembre,4889.73787662354
+2022,Amazonía,Amazonía,12,Diciembre,48974.78812231642
+2022,Andes,Andes,1,Enero,3513.5208236306316
+2022,Andes,Andes,2,Febrero,3507.6299824584703
+2022,Andes,Andes,3,Marzo,8472.777806380542
+2022,Andes,Andes,4,Abril,273.0725598565074
+2022,Andes,Andes,5,Mayo,147.515850091385
+2022,Andes,Andes,6,Junio,255.0644256905111
+2022,Andes,Andes,7,Julio,28.86503082105449
+2022,Andes,Andes,8,Agosto,40.66868818057791
+2022,Andes,Andes,9,Septiembre,29.9851650083295
+2022,Andes,Andes,10,Octubre,67.32667896496343
+2022,Andes,Andes,11,Noviembre,5.645764379882812
+2022,Andes,Andes,12,Diciembre,173.2995316053681
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),1,Enero,524216.4611602382
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),2,Febrero,344761.7761829254
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Marzo,558832.1291106895
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Abril,548537.8188665165
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),5,Mayo,111573.00413147292
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Junio,270.71500640119956
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),7,Julio,299.3640030273435
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),8,Agosto,957.0899140441894
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Septiembre,3703.404774816894
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),10,Octubre,2471.740529553222
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Noviembre,2830.1526351501457
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Diciembre,125685.71880726208
+2022,Planicie deltaica,Planicie deltaica,1,Enero,60.977522692560164
+2022,Planicie deltaica,Planicie deltaica,2,Febrero,412.10307207892765
+2022,Planicie deltaica,Planicie deltaica,3,Marzo,48.216217822265634
+2022,Planicie deltaica,Planicie deltaica,4,Abril,1015.6744801910529
+2022,Planicie deltaica,Planicie deltaica,5,Mayo,1674.8129583312766
+2022,Planicie deltaica,Planicie deltaica,6,Junio,5.45738744506836
+2022,Planicie deltaica,Planicie deltaica,7,Julio,1.3200909851074218
+2022,Planicie deltaica,Planicie deltaica,8,Agosto,1.4960997497558592
+2022,Planicie deltaica,Planicie deltaica,9,Septiembre,1.7598081665039063
+2022,Planicie deltaica,Planicie deltaica,10,Octubre,8.657516568747134
+2022,Planicie deltaica,Planicie deltaica,11,Noviembre,8.618114312744142
+2022,Planicie deltaica,Planicie deltaica,12,Diciembre,13.541059222412107
+2022,Lago de Maracaibo,Lago de Maracaibo,6,Junio,0.006543138188380822
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,1,Enero,24365.149628337305
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,2,Febrero,57559.617476789725
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Marzo,34635.27750558902
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Abril,16151.645096782675
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Mayo,4542.506606143528
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Junio,1287.7590604747807
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,7,Julio,252.20040342222913
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,8,Agosto,433.92532007015444
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Septiembre,295.3683574671607
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,10,Octubre,109.58799136991612
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Noviembre,22.902176440429688
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Diciembre,1342.8710269511153
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,1,Enero,620.8227583348885
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,2,Febrero,1802.9905662708245
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Marzo,1777.4597117069493
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,4,Abril,696.4679443858428
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Mayo,424.6503996613626
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Junio,1150.585697678342
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,7,Julio,309.9151973001878
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,8,Agosto,68.98340369035311
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,9,Septiembre,163.31546608759865
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,10,Octubre,39.38790725097645
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Noviembre,0.2636409729003906
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Diciembre,17.585125384521483
+2023,Amazonía,Amazonía,1,Enero,78430.83832991682
+2023,Amazonía,Amazonía,2,Febrero,103019.63208542397
+2023,Amazonía,Amazonía,3,Marzo,141389.27893721894
+2023,Amazonía,Amazonía,4,Abril,88440.05447470695
+2023,Amazonía,Amazonía,5,Mayo,20497.758573614487
+2023,Amazonía,Amazonía,6,Junio,769.4958737060554
+2023,Amazonía,Amazonía,7,Julio,1328.7605695495608
+2023,Amazonía,Amazonía,8,Agosto,4468.462423388672
+2023,Amazonía,Amazonía,9,Septiembre,41081.584729585345
+2023,Amazonía,Amazonía,10,Octubre,41306.250288742536
+2023,Amazonía,Amazonía,11,Noviembre,19002.802044347914
+2023,Amazonía,Amazonía,12,Diciembre,51086.00445114133
+2023,Andes,Andes,1,Enero,881.7153208522902
+2023,Andes,Andes,2,Febrero,4106.61419428488
+2023,Andes,Andes,3,Marzo,7094.7227066530895
+2023,Andes,Andes,4,Abril,129.2348221867819
+2023,Andes,Andes,5,Mayo,1019.9815648417626
+2023,Andes,Andes,6,Junio,277.5227022246478
+2023,Andes,Andes,7,Julio,123.06686499439917
+2023,Andes,Andes,8,Agosto,268.16013565317195
+2023,Andes,Andes,9,Septiembre,670.1571158593279
+2023,Andes,Andes,10,Octubre,496.74239353754973
+2023,Andes,Andes,11,Noviembre,66.23908009033204
+2023,Andes,Andes,12,Diciembre,380.0485350586656
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),1,Enero,425737.2867331187
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),2,Febrero,294114.00561858277
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Marzo,579801.1700132709
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Abril,498203.26331683714
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),5,Mayo,101348.6938212769
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Junio,1211.2806705444332
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),7,Julio,232.53095456542968
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),8,Agosto,2275.111178300371
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Septiembre,16401.660914579494
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),10,Octubre,14662.265072812132
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Noviembre,39639.26818251491
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Diciembre,109385.4578125455
+2023,Planicie deltaica,Planicie deltaica,1,Enero,70.18503933548291
+2023,Planicie deltaica,Planicie deltaica,2,Febrero,1005.3245692507074
+2023,Planicie deltaica,Planicie deltaica,3,Marzo,806.9702656303846
+2023,Planicie deltaica,Planicie deltaica,4,Abril,356.83401239298536
+2023,Planicie deltaica,Planicie deltaica,5,Mayo,1293.6357209712985
+2023,Planicie deltaica,Planicie deltaica,6,Junio,40.568718438936116
+2023,Planicie deltaica,Planicie deltaica,7,Julio,0.4398881164550781
+2023,Planicie deltaica,Planicie deltaica,8,Agosto,0.7038133483886719
+2023,Planicie deltaica,Planicie deltaica,9,Septiembre,5.555340787712546
+2023,Planicie deltaica,Planicie deltaica,10,Octubre,17.915367852543845
+2023,Planicie deltaica,Planicie deltaica,11,Noviembre,17.239924771872136
+2023,Planicie deltaica,Planicie deltaica,12,Diciembre,70.97570408669883
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,1,Enero,9158.838038413034
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,2,Febrero,21458.36804981227
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Marzo,63062.645835735835
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Abril,28580.519295778413
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Mayo,5543.62915001094
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Junio,2328.2437322581814
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,7,Julio,520.9377301441865
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,8,Agosto,2140.0982338890635
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Septiembre,1030.3397038349704
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,10,Octubre,1087.8872534835518
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Noviembre,412.6904044171261
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Diciembre,1860.3861246207427
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,1,Enero,706.3744160642858
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,2,Febrero,4059.110099967067
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Marzo,1710.043160322028
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,4,Abril,1097.7865446577227
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Mayo,1605.0204642001238
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Junio,1680.2800568398181
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,7,Julio,148.78285315511064
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,8,Agosto,1355.8406924987316
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,9,Septiembre,1769.279801859131
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,10,Octubre,1355.664708262294
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Noviembre,31.9829577300427
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Diciembre,139.22485754272452
+2024,Amazonía,Amazonía,1,Enero,249359.27313029591
+2024,Amazonía,Amazonía,2,Febrero,231543.48747784764
+2024,Amazonía,Amazonía,3,Marzo,117570.44700191195
+2024,Amazonía,Amazonía,4,Abril,276152.9623398929
+2024,Amazonía,Amazonía,5,Mayo,26943.820631866376
+2024,Amazonía,Amazonía,6,Junio,11437.998222851527
+2024,Amazonía,Amazonía,7,Julio,1128.898199304199
+2024,Amazonía,Amazonía,8,Agosto,3561.4100816684163
+2024,Amazonía,Amazonía,9,Septiembre,6004.903921380618
+2024,Amazonía,Amazonía,10,Octubre,18558.521186638245
+2024,Amazonía,Amazonía,11,Noviembre,27627.94347244943
+2024,Amazonía,Amazonía,12,Diciembre,32212.4108578409
+2024,Andes,Andes,1,Enero,3885.3932303168076
+2024,Andes,Andes,2,Febrero,4059.5638632391638
+2024,Andes,Andes,3,Marzo,9321.70825959014
+2024,Andes,Andes,4,Abril,7629.622324751473
+2024,Andes,Andes,5,Mayo,918.0641072506885
+2024,Andes,Andes,6,Junio,48.95680554292568
+2024,Andes,Andes,7,Julio,137.24695599070833
+2024,Andes,Andes,8,Agosto,355.4666264124495
+2024,Andes,Andes,9,Septiembre,316.77391418959655
+2024,Andes,Andes,10,Octubre,137.65923204956061
+2024,Andes,Andes,11,Noviembre,60.262882952234584
+2024,Andes,Andes,12,Diciembre,188.88929882723966
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),1,Enero,782000.8859010299
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),2,Febrero,461952.9892808238
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Marzo,679543.5039170007
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Abril,641959.5054255312
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),5,Mayo,64159.29735512867
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Junio,2472.1637455383043
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),7,Julio,272.18865990847337
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),8,Agosto,1636.4818865356451
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Septiembre,670.659606530762
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),10,Octubre,5763.705577577351
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Noviembre,20906.343563047423
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Diciembre,189309.38500057172
+2024,Planicie deltaica,Planicie deltaica,1,Enero,60.5610993612133
+2024,Planicie deltaica,Planicie deltaica,2,Febrero,1005.9906627314098
+2024,Planicie deltaica,Planicie deltaica,3,Marzo,3175.984929326527
+2024,Planicie deltaica,Planicie deltaica,4,Abril,8899.48996091394
+2024,Planicie deltaica,Planicie deltaica,5,Mayo,5717.355585830929
+2024,Planicie deltaica,Planicie deltaica,6,Junio,5864.344724058501
+2024,Planicie deltaica,Planicie deltaica,7,Julio,166.21849876708956
+2024,Planicie deltaica,Planicie deltaica,8,Agosto,10.993320501708984
+2024,Planicie deltaica,Planicie deltaica,9,Septiembre,3.1680052612304688
+2024,Planicie deltaica,Planicie deltaica,10,Octubre,25.24307132568359
+2024,Planicie deltaica,Planicie deltaica,11,Noviembre,2.7280535583496093
+2024,Planicie deltaica,Planicie deltaica,12,Diciembre,0.7917628601074218
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,1,Enero,22833.65768374643
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,2,Febrero,30534.117159445505
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Marzo,53644.12194599729
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Abril,77948.77811666
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Mayo,4904.898487407099
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Junio,1505.1258520102597
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,7,Julio,340.22681299615596
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,8,Agosto,1557.1739151083787
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Septiembre,574.7987322662234
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,10,Octubre,250.3445513317153
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Noviembre,433.4472093874467
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Diciembre,1320.2538464724796
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,1,Enero,581.6682829686781
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,2,Febrero,624.640026048082
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Marzo,1768.2563020576947
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,4,Abril,1609.2494202187454
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Mayo,128.97125541542206
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Junio,277.1607247738586
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,7,Julio,136.88982405646817
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,8,Agosto,923.3870976951443
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,9,Septiembre,518.8651262764254
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,10,Octubre,411.22205902508847
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Noviembre,28.207392661707264
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Diciembre,110.75490632891494
+2025,Amazonía,Amazonía,1,Enero,144117.42813217093
+2025,Amazonía,Amazonía,2,Febrero,46833.82232822863
+2025,Amazonía,Amazonía,3,Marzo,207736.02463678975
+2025,Amazonía,Amazonía,4,Abril,29331.231703008976
+2025,Amazonía,Amazonía,5,Mayo,3838.698058544943
+2025,Amazonía,Amazonía,6,Junio,393.46786833496094
+2025,Amazonía,Amazonía,7,Julio,779.8815046386712
+2025,Amazonía,Amazonía,8,Agosto,5243.138415863033
+2025,Amazonía,Amazonía,9,Septiembre,17524.48477545956
+2025,Amazonía,Amazonía,10,Octubre,38218.232490982606
+2025,Amazonía,Amazonía,11,Noviembre,17789.71467636461
+2025,Amazonía,Amazonía,12,Diciembre,25641.417840264912
+2025,Andes,Andes,1,Enero,1147.6948591348564
+2025,Andes,Andes,2,Febrero,2929.569426292749
+2025,Andes,Andes,3,Marzo,3823.57058758648
+2025,Andes,Andes,4,Abril,1981.237449416455
+2025,Andes,Andes,5,Mayo,32.593190759133726
+2025,Andes,Andes,6,Junio,16.082940399169917
+2025,Andes,Andes,7,Julio,276.61576268514074
+2025,Andes,Andes,8,Agosto,252.62913163950006
+2025,Andes,Andes,9,Septiembre,198.0530978623575
+2025,Andes,Andes,10,Octubre,33.2491248840332
+2025,Andes,Andes,11,Noviembre,18.859331201171873
+2025,Andes,Andes,12,Diciembre,383.9298714506021
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),1,Enero,479278.9925788765
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),2,Febrero,493406.75919946114
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Marzo,521566.8533284803
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Abril,132954.55008896248
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),5,Mayo,22663.65320534485
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Junio,571.0078588806147
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),7,Julio,129.9388338806153
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),8,Agosto,846.9229111892766
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Septiembre,2840.890095599369
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),10,Octubre,5119.460949686344
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Noviembre,22709.365492472072
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Diciembre,145477.63408416405
+2025,Planicie deltaica,Planicie deltaica,1,Enero,144.44522000476377
+2025,Planicie deltaica,Planicie deltaica,2,Febrero,271.9870592464913
+2025,Planicie deltaica,Planicie deltaica,3,Marzo,402.32109941688617
+2025,Planicie deltaica,Planicie deltaica,4,Abril,2123.699835170852
+2025,Planicie deltaica,Planicie deltaica,5,Mayo,688.4312864909608
+2025,Planicie deltaica,Planicie deltaica,6,Junio,5.540450103759765
+2025,Planicie deltaica,Planicie deltaica,7,Julio,5.716342803955079
+2025,Planicie deltaica,Planicie deltaica,8,Agosto,0.08797904052734375
+2025,Planicie deltaica,Planicie deltaica,9,Septiembre,0.7917561889648438
+2025,Planicie deltaica,Planicie deltaica,10,Octubre,32.404897709960984
+2025,Planicie deltaica,Planicie deltaica,11,Noviembre,35.873078295898566
+2025,Planicie deltaica,Planicie deltaica,12,Diciembre,6.0680577941894525
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,1,Enero,11130.2843293588
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,2,Febrero,45121.85138062721
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Marzo,52188.62145931629
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Abril,43040.83670749163
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Mayo,7886.047977288727
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Junio,270.80804745483414
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,7,Julio,1452.3094131241646
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,8,Agosto,2477.5632046125334
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Septiembre,1143.3215406048944
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,10,Octubre,1498.5193289137644
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Noviembre,1327.6438507140645
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Diciembre,6053.0167984781165
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,1,Enero,373.5751501791089
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,2,Febrero,1197.6733290359311
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Marzo,2417.121974048377
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,4,Abril,1569.873573156739
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Mayo,588.8860730892884
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Junio,100.53236019897464
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,7,Julio,460.41320219010885
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,8,Agosto,696.1378500286029
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,9,Septiembre,582.4607186808033
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,10,Octubre,957.719581124339
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Noviembre,285.79261966179325
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Diciembre,1038.5046546803906

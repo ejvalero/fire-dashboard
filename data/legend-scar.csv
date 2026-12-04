@@ -1,0 +1,9 @@
+﻿value,label,color,parent
+1,Menos de 10 ha,#E8D392,
+2,Entre 10 y 250 ha,#E0A731,
+3,Entre 250 y 500 ha,#E58B2F,
+4,Entre 500 y 5.000 ha,#D46B27,
+5,Entre 5.000 y 10.000 ha,#96352A,
+6,Entre 10.000 y 50.000 ha,#6D2422,
+7,Entre 50.000 y 100.000 ha,#4A231C,
+8,Más de 100.000 ha,#2B110C,

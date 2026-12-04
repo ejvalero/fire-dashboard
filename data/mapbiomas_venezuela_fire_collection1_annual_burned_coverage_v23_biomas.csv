@@ -1,0 +1,873 @@
+year,unit_id,unit_name,class,class_label,parent_class,parent_class_label,area_ha
+2015,Amazonía,Amazonía,3,Bosque,1,Formaciones boscosas,4144.524244628411
+2015,Amazonía,Amazonía,4,Sabana arbolada,1,Formaciones boscosas,11633.383897692844
+2015,Amazonía,Amazonía,5,Manglar,1,Formaciones boscosas,1.6797745788574219
+2015,Amazonía,Amazonía,6,Bosque inundable,1,Formaciones boscosas,663.5897368927359
+2015,Amazonía,Amazonía,9,Plantación forestal,14,Áreas agrícolas,2571.6415992187463
+2015,Amazonía,Amazonía,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,123592.63326975526
+2015,Amazonía,Amazonía,12,Sabana/Herbazal,10,Herbazales y arbustales,313470.37203947315
+2015,Amazonía,Amazonía,15,Uso pecuario/Tierras en descanso,14,Áreas agrícolas,34216.00652202148
+2015,Amazonía,Amazonía,18,Uso agrícola/Tierras en descanso,14,Áreas agrícolas,16842.08518763772
+2015,Amazonía,Amazonía,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,9.027668798828122
+2015,Amazonía,Amazonía,24,Uso urbano,22,Áreas sin vegetación,66.58979922396789
+2015,Amazonía,Amazonía,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,45.645494604922995
+2015,Amazonía,Amazonía,30,Uso minero,22,Áreas sin vegetación,347.04081001586894
+2015,Amazonía,Amazonía,33,"Río, lago u océano",26,Cuerpos de agua,460.89718057861387
+2015,Amazonía,Amazonía,66,Arbustal,10,Herbazales y arbustales,506.69030443725586
+2015,Amazonía,Amazonía,77,Herbazal/Arbustal tepuyano,10,Herbazales y arbustales,85.30579343261736
+2015,Amazonía,Amazonía,92,Roca expuesta,22,Áreas sin vegetación,138.37465154418948
+2015,Andes,Andes,3,Bosque,1,Formaciones boscosas,2021.2841963846593
+2015,Andes,Andes,4,Sabana arbolada,1,Formaciones boscosas,19.035108422851557
+2015,Andes,Andes,9,Plantación forestal,14,Áreas agrícolas,3.4465342956542973
+2015,Andes,Andes,12,Sabana/Herbazal,10,Herbazales y arbustales,916.3642066017546
+2015,Andes,Andes,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,4953.2054449900015
+2015,Andes,Andes,24,Uso urbano,22,Áreas sin vegetación,0.3537053955078125
+2015,Andes,Andes,30,Uso minero,22,Áreas sin vegetación,3.586710388614429
+2015,Andes,Andes,33,"Río, lago u océano",26,Cuerpos de agua,0.7940668518066406
+2015,Andes,Andes,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,0.5286351989746094
+2015,Andes,Andes,66,Arbustal,10,Herbazales y arbustales,349.05100811722076
+2015,Andes,Andes,68,Otras áreas naturales sin vegetación,22,Áreas sin vegetación,4.858674707031249
+2015,Andes,Andes,81,Herbazal/Arbustal andino,10,Herbazales y arbustales,1413.5750922376699
+2015,Andes,Andes,82,Herbazal/Arbustal andino inundable,10,Herbazales y arbustales,5.740438494873046
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Bosque,1,Formaciones boscosas,12783.229826496148
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Sabana arbolada,1,Formaciones boscosas,28320.370883043714
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Bosque inundable,1,Formaciones boscosas,2510.118957910159
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Plantación forestal,14,Áreas agrícolas,185.3959780273438
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,463382.3929508794
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Sabana/Herbazal,10,Herbazales y arbustales,300819.33469549165
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,593026.0942599522
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),23,"Playa, duna o banco de arena",22,Áreas sin vegetación,3339.6361234680166
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),24,Uso urbano,22,Áreas sin vegetación,0.6180710083007812
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,286.49283748468076
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),30,Uso minero,22,Áreas sin vegetación,0.3528496276855469
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),33,"Río, lago u océano",26,Cuerpos de agua,1758.3523816772445
+2015,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),66,Arbustal,10,Herbazales y arbustales,56.977787777745846
+2015,Planicie deltaica,Planicie deltaica,3,Bosque,1,Formaciones boscosas,742.8050250367401
+2015,Planicie deltaica,Planicie deltaica,5,Manglar,1,Formaciones boscosas,38.456838149844906
+2015,Planicie deltaica,Planicie deltaica,6,Bosque inundable,1,Formaciones boscosas,208.35267423411665
+2015,Planicie deltaica,Planicie deltaica,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,13685.920946792547
+2015,Planicie deltaica,Planicie deltaica,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,217.9116987912404
+2015,Planicie deltaica,Planicie deltaica,31,Acuicultura,26,Cuerpos de agua,16.102590154119795
+2015,Lago de Maracaibo,Lago de Maracaibo,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,0.021428835808249082
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Bosque,1,Formaciones boscosas,14262.226917659487
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Sabana arbolada,1,Formaciones boscosas,3.30457317684398
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Manglar,1,Formaciones boscosas,1.0550905456542967
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Bosque inundable,1,Formaciones boscosas,38.24529649607941
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Plantación forestal,14,Áreas agrícolas,0.17613685913085936
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,2110.7133895128954
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Sabana/Herbazal,10,Herbazales y arbustales,22694.9728610296
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,16654.984031685857
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,0.43989822387695315
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,24,Uso urbano,22,Áreas sin vegetación,19.62310043334961
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,5.720850622558594
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,30,Uso minero,22,Áreas sin vegetación,23.12054438670438
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,31,Acuicultura,26,Cuerpos de agua,41.34319208467372
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,33,"Río, lago u océano",26,Cuerpos de agua,22.641074981689457
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,1.8461390686035157
+2015,Bosque tropical del Caribe,Bosque tropical del Caribe,66,Arbustal,10,Herbazales y arbustales,1077.2068959555224
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Bosque,1,Formaciones boscosas,365.9407840128579
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Manglar,1,Formaciones boscosas,32.12162639770507
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Bosque inundable,1,Formaciones boscosas,0.08775963745117188
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,2829.685681543408
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Sabana/Herbazal,10,Herbazales y arbustales,4.300956255768421
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,2775.226832016603
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,59.73475824584965
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,24,Uso urbano,22,Áreas sin vegetación,1.0551280151367188
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,9.068017280488863
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,30,Uso minero,22,Áreas sin vegetación,2.1467351348757275
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,32,Planicie de marea hipersalina,10,Herbazales y arbustales,12.580551202392586
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,33,"Río, lago u océano",26,Cuerpos de agua,16.191735717438345
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,11.949855859662224
+2015,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,66,Arbustal,10,Herbazales y arbustales,342.58942219042024
+2016,Amazonía,Amazonía,3,Bosque,1,Formaciones boscosas,10669.086330711463
+2016,Amazonía,Amazonía,4,Sabana arbolada,1,Formaciones boscosas,16451.67111578662
+2016,Amazonía,Amazonía,5,Manglar,1,Formaciones boscosas,19.53435306803385
+2016,Amazonía,Amazonía,6,Bosque inundable,1,Formaciones boscosas,2844.0301143947404
+2016,Amazonía,Amazonía,9,Plantación forestal,14,Áreas agrícolas,1532.519688385011
+2016,Amazonía,Amazonía,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,170584.22635058462
+2016,Amazonía,Amazonía,12,Sabana/Herbazal,10,Herbazales y arbustales,372909.8060671936
+2016,Amazonía,Amazonía,15,Uso pecuario/Tierras en descanso,14,Áreas agrícolas,48285.47419925543
+2016,Amazonía,Amazonía,18,Uso agrícola/Tierras en descanso,14,Áreas agrícolas,18542.04317201792
+2016,Amazonía,Amazonía,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,15.767447705078121
+2016,Amazonía,Amazonía,24,Uso urbano,22,Áreas sin vegetación,52.94924292087929
+2016,Amazonía,Amazonía,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,60.073342828369164
+2016,Amazonía,Amazonía,30,Uso minero,22,Áreas sin vegetación,634.406590307616
+2016,Amazonía,Amazonía,33,"Río, lago u océano",26,Cuerpos de agua,2340.0628268798837
+2016,Amazonía,Amazonía,66,Arbustal,10,Herbazales y arbustales,1007.868526879883
+2016,Amazonía,Amazonía,77,Herbazal/Arbustal tepuyano,10,Herbazales y arbustales,547.593772814943
+2016,Amazonía,Amazonía,92,Roca expuesta,22,Áreas sin vegetación,180.90969050903323
+2016,Andes,Andes,3,Bosque,1,Formaciones boscosas,13118.411541551635
+2016,Andes,Andes,4,Sabana arbolada,1,Formaciones boscosas,208.1563986572266
+2016,Andes,Andes,9,Plantación forestal,14,Áreas agrícolas,0.5302308654785156
+2016,Andes,Andes,12,Sabana/Herbazal,10,Herbazales y arbustales,794.5028163544787
+2016,Andes,Andes,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,15166.557360331533
+2016,Andes,Andes,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,0.08830787963867187
+2016,Andes,Andes,30,Uso minero,22,Áreas sin vegetación,0.5278771362304687
+2016,Andes,Andes,33,"Río, lago u océano",26,Cuerpos de agua,0.7946237365722656
+2016,Andes,Andes,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,1.6738911315917966
+2016,Andes,Andes,66,Arbustal,10,Herbazales y arbustales,732.3859070508065
+2016,Andes,Andes,68,Otras áreas naturales sin vegetación,22,Áreas sin vegetación,7.945639648437499
+2016,Andes,Andes,81,Herbazal/Arbustal andino,10,Herbazales y arbustales,3603.868280420355
+2016,Andes,Andes,82,Herbazal/Arbustal andino inundable,10,Herbazales y arbustales,9.360357543945314
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Bosque,1,Formaciones boscosas,21718.524074152352
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Sabana arbolada,1,Formaciones boscosas,25615.227784774623
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Bosque inundable,1,Formaciones boscosas,1952.5452841186554
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Plantación forestal,14,Áreas agrícolas,796.1832151245115
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,568858.5849907391
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Sabana/Herbazal,10,Herbazales y arbustales,300258.3487290349
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,640842.8659281565
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),23,"Playa, duna o banco de arena",22,Áreas sin vegetación,5404.855288983153
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),24,Uso urbano,22,Áreas sin vegetación,1.3231857360839843
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,185.3883839867447
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),30,Uso minero,22,Áreas sin vegetación,0.4409972229003907
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),33,"Río, lago u océano",26,Cuerpos de agua,777.1474047973629
+2016,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),66,Arbustal,10,Herbazales y arbustales,627.3521545344811
+2016,Planicie deltaica,Planicie deltaica,3,Bosque,1,Formaciones boscosas,42.55459981892902
+2016,Planicie deltaica,Planicie deltaica,5,Manglar,1,Formaciones boscosas,30.898124870677314
+2016,Planicie deltaica,Planicie deltaica,6,Bosque inundable,1,Formaciones boscosas,150.57034172973607
+2016,Planicie deltaica,Planicie deltaica,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,5431.115470429865
+2016,Planicie deltaica,Planicie deltaica,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,34.03527693316291
+2016,Planicie deltaica,Planicie deltaica,33,"Río, lago u océano",26,Cuerpos de agua,0.0879124267578125
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Bosque,1,Formaciones boscosas,24117.64436461427
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Sabana arbolada,1,Formaciones boscosas,8.7307533242379
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Manglar,1,Formaciones boscosas,0.7913448669433594
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Bosque inundable,1,Formaciones boscosas,312.42760289917095
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Plantación forestal,14,Áreas agrícolas,0.880802764892578
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,2901.591486124021
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Sabana/Herbazal,10,Herbazales y arbustales,39247.0325080058
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,36681.59072303117
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,2.553515386962891
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,24,Uso urbano,22,Áreas sin vegetación,21.028798638916015
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,8.88586140553194
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,30,Uso minero,22,Áreas sin vegetación,59.95179749073701
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,31,Acuicultura,26,Cuerpos de agua,51.492184161376976
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,33,"Río, lago u océano",26,Cuerpos de agua,19.118681677246098
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,2.9880705993652343
+2016,Bosque tropical del Caribe,Bosque tropical del Caribe,66,Arbustal,10,Herbazales y arbustales,3450.625045360926
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Bosque,1,Formaciones boscosas,270.69390958079623
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Manglar,1,Formaciones boscosas,27.70145024452359
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,2616.0497092178957
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Sabana/Herbazal,10,Herbazales y arbustales,8.911887499856388
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,1278.6436566929192
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,37.47814705556832
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,24,Uso urbano,22,Áreas sin vegetación,0.9672702819824218
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,5.444292194896024
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,30,Uso minero,22,Áreas sin vegetación,15.648608636426754
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,32,Planicie de marea hipersalina,10,Herbazales y arbustales,2.458155236816406
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,33,"Río, lago u océano",26,Cuerpos de agua,19.89600747240253
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,14.018068277013445
+2016,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,66,Arbustal,10,Herbazales y arbustales,393.1415313033282
+2017,Amazonía,Amazonía,3,Bosque,1,Formaciones boscosas,2477.7421926025395
+2017,Amazonía,Amazonía,4,Sabana arbolada,1,Formaciones boscosas,7322.1240074707
+2017,Amazonía,Amazonía,5,Manglar,1,Formaciones boscosas,1.6790301635742189
+2017,Amazonía,Amazonía,6,Bosque inundable,1,Formaciones boscosas,248.8268760742188
+2017,Amazonía,Amazonía,9,Plantación forestal,14,Áreas agrícolas,927.543275903321
+2017,Amazonía,Amazonía,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,93021.913567463
+2017,Amazonía,Amazonía,12,Sabana/Herbazal,10,Herbazales y arbustales,265322.1412337767
+2017,Amazonía,Amazonía,15,Uso pecuario/Tierras en descanso,14,Áreas agrícolas,28418.67460797125
+2017,Amazonía,Amazonía,18,Uso agrícola/Tierras en descanso,14,Áreas agrícolas,7006.449924954784
+2017,Amazonía,Amazonía,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,22.071029907226556
+2017,Amazonía,Amazonía,24,Uso urbano,22,Áreas sin vegetación,8.250622869873048
+2017,Amazonía,Amazonía,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,34.42430629272461
+2017,Amazonía,Amazonía,30,Uso minero,22,Áreas sin vegetación,299.1259843261717
+2017,Amazonía,Amazonía,33,"Río, lago u océano",26,Cuerpos de agua,1378.9306613281265
+2017,Amazonía,Amazonía,66,Arbustal,10,Herbazales y arbustales,789.7028471252435
+2017,Amazonía,Amazonía,77,Herbazal/Arbustal tepuyano,10,Herbazales y arbustales,0.6226840759277343
+2017,Amazonía,Amazonía,92,Roca expuesta,22,Áreas sin vegetación,87.83157337646486
+2017,Andes,Andes,3,Bosque,1,Formaciones boscosas,747.0780562814749
+2017,Andes,Andes,4,Sabana arbolada,1,Formaciones boscosas,2.567466656494141
+2017,Andes,Andes,9,Plantación forestal,14,Áreas agrícolas,0.7953409118652344
+2017,Andes,Andes,12,Sabana/Herbazal,10,Herbazales y arbustales,394.61537120775415
+2017,Andes,Andes,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,3869.354562569558
+2017,Andes,Andes,24,Uso urbano,22,Áreas sin vegetación,0.08859109497070312
+2017,Andes,Andes,30,Uso minero,22,Áreas sin vegetación,0.35269842529296874
+2017,Andes,Andes,33,"Río, lago u océano",26,Cuerpos de agua,0.4407297729492187
+2017,Andes,Andes,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,1.4976906066894529
+2017,Andes,Andes,66,Arbustal,10,Herbazales y arbustales,371.5816011348473
+2017,Andes,Andes,68,Otras áreas naturales sin vegetación,22,Áreas sin vegetación,7.330922100830078
+2017,Andes,Andes,81,Herbazal/Arbustal andino,10,Herbazales y arbustales,935.4003604385924
+2017,Andes,Andes,82,Herbazal/Arbustal andino inundable,10,Herbazales y arbustales,8.830244451904296
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Bosque,1,Formaciones boscosas,6123.050218879947
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Sabana arbolada,1,Formaciones boscosas,13579.88932574493
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Bosque inundable,1,Formaciones boscosas,134.60606289672847
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Plantación forestal,14,Áreas agrícolas,96.86761063232417
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,321480.8858685878
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Sabana/Herbazal,10,Herbazales y arbustales,274999.3222826433
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,478643.8719410962
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),23,"Playa, duna o banco de arena",22,Áreas sin vegetación,1905.0522499145497
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),24,Uso urbano,22,Áreas sin vegetación,2.6476544982910153
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,178.71624511433916
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),30,Uso minero,22,Áreas sin vegetación,4.140237835693359
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),33,"Río, lago u océano",26,Cuerpos de agua,930.5992271484367
+2017,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),66,Arbustal,10,Herbazales y arbustales,344.88874776324104
+2017,Planicie deltaica,Planicie deltaica,3,Bosque,1,Formaciones boscosas,22.15992504976161
+2017,Planicie deltaica,Planicie deltaica,5,Manglar,1,Formaciones boscosas,18.417827011168242
+2017,Planicie deltaica,Planicie deltaica,6,Bosque inundable,1,Formaciones boscosas,13.13077152709961
+2017,Planicie deltaica,Planicie deltaica,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,1344.8128280946682
+2017,Planicie deltaica,Planicie deltaica,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,17.583369871395334
+2017,Planicie deltaica,Planicie deltaica,33,"Río, lago u océano",26,Cuerpos de agua,1.847825537109375
+2017,Lago de Maracaibo,Lago de Maracaibo,32,Planicie de marea hipersalina,10,Herbazales y arbustales,0.006543138188380822
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Bosque,1,Formaciones boscosas,7855.039477203481
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Sabana arbolada,1,Formaciones boscosas,0.22404474008597577
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Manglar,1,Formaciones boscosas,0.08792896118164062
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Bosque inundable,1,Formaciones boscosas,1.2316357788085939
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,102.32772275831036
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Sabana/Herbazal,10,Herbazales y arbustales,30370.025867180288
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,12917.472071276286
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,0.7929810424804687
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,24,Uso urbano,22,Áreas sin vegetación,14.510482750028721
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,7.265277053629555
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,30,Uso minero,22,Áreas sin vegetación,29.00469087524412
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,31,Acuicultura,26,Cuerpos de agua,2.6428763977050784
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,33,"Río, lago u océano",26,Cuerpos de agua,5.458518566894532
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,23.30159876055548
+2017,Bosque tropical del Caribe,Bosque tropical del Caribe,66,Arbustal,10,Herbazales y arbustales,714.5473812646476
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Bosque,1,Formaciones boscosas,170.53876945192832
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Manglar,1,Formaciones boscosas,1.3734814127125459
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,86.05199620971668
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Sabana/Herbazal,10,Herbazales y arbustales,7.838042689041433
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,1925.6971475621579
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,55.26683261309457
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,24,Uso urbano,22,Áreas sin vegetación,2.3837297442267924
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,9.145405853271487
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,30,Uso minero,22,Áreas sin vegetación,9.393573807396983
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,32,Planicie de marea hipersalina,10,Herbazales y arbustales,12.46599659256281
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,33,"Río, lago u océano",26,Cuerpos de agua,4.911082871380975
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,1106.3910998905164
+2017,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,66,Arbustal,10,Herbazales y arbustales,525.6637410429353
+2018,Amazonía,Amazonía,3,Bosque,1,Formaciones boscosas,6772.23117551399
+2018,Amazonía,Amazonía,4,Sabana arbolada,1,Formaciones boscosas,16409.53117608691
+2018,Amazonía,Amazonía,5,Manglar,1,Formaciones boscosas,42.3770527038575
+2018,Amazonía,Amazonía,6,Bosque inundable,1,Formaciones boscosas,1269.4145689209017
+2018,Amazonía,Amazonía,9,Plantación forestal,14,Áreas agrícolas,3130.59114787598
+2018,Amazonía,Amazonía,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,128790.46659494414
+2018,Amazonía,Amazonía,12,Sabana/Herbazal,10,Herbazales y arbustales,398750.0104834566
+2018,Amazonía,Amazonía,15,Uso pecuario/Tierras en descanso,14,Áreas agrícolas,56847.525177056865
+2018,Amazonía,Amazonía,18,Uso agrícola/Tierras en descanso,14,Áreas agrícolas,14171.415885958184
+2018,Amazonía,Amazonía,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,33.609299334716795
+2018,Amazonía,Amazonía,24,Uso urbano,22,Áreas sin vegetación,7.891731329345703
+2018,Amazonía,Amazonía,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,76.18086755981446
+2018,Amazonía,Amazonía,30,Uso minero,22,Áreas sin vegetación,283.7946209716799
+2018,Amazonía,Amazonía,33,"Río, lago u océano",26,Cuerpos de agua,1134.3602700256336
+2018,Amazonía,Amazonía,66,Arbustal,10,Herbazales y arbustales,845.7638592285164
+2018,Amazonía,Amazonía,77,Herbazal/Arbustal tepuyano,10,Herbazales y arbustales,65.89901175537094
+2018,Amazonía,Amazonía,92,Roca expuesta,22,Áreas sin vegetación,141.27413755493154
+2018,Andes,Andes,3,Bosque,1,Formaciones boscosas,2418.1422238596233
+2018,Andes,Andes,4,Sabana arbolada,1,Formaciones boscosas,597.6426879028323
+2018,Andes,Andes,12,Sabana/Herbazal,10,Herbazales y arbustales,1154.3965153321285
+2018,Andes,Andes,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,11332.311968043192
+2018,Andes,Andes,24,Uso urbano,22,Áreas sin vegetación,0.5315519592285156
+2018,Andes,Andes,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,0.08830787963867187
+2018,Andes,Andes,30,Uso minero,22,Áreas sin vegetación,0.1771405517578125
+2018,Andes,Andes,33,"Río, lago u océano",26,Cuerpos de agua,0.17650618896484377
+2018,Andes,Andes,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,0.7047953125
+2018,Andes,Andes,66,Arbustal,10,Herbazales y arbustales,246.9361641242292
+2018,Andes,Andes,68,Otras áreas naturales sin vegetación,22,Áreas sin vegetación,9.095256774902344
+2018,Andes,Andes,81,Herbazal/Arbustal andino,10,Herbazales y arbustales,1291.2809548129933
+2018,Andes,Andes,82,Herbazal/Arbustal andino inundable,10,Herbazales y arbustales,9.183752349853515
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Bosque,1,Formaciones boscosas,31620.683741412533
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Sabana arbolada,1,Formaciones boscosas,21882.837291940406
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Bosque inundable,1,Formaciones boscosas,1012.2426908935557
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Plantación forestal,14,Áreas agrícolas,1998.9246598083498
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,453048.24434526445
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Sabana/Herbazal,10,Herbazales y arbustales,372139.3655690532
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,977496.273780317
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),23,"Playa, duna o banco de arena",22,Áreas sin vegetación,2399.8122318298388
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),24,Uso urbano,22,Áreas sin vegetación,0.7940090881347658
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,280.66989603065605
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),30,Uso minero,22,Áreas sin vegetación,0.8810477416992188
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),33,"Río, lago u océano",26,Cuerpos de agua,3729.7873235107395
+2018,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),66,Arbustal,10,Herbazales y arbustales,747.9308137358543
+2018,Planicie deltaica,Planicie deltaica,3,Bosque,1,Formaciones boscosas,32.84177890431123
+2018,Planicie deltaica,Planicie deltaica,5,Manglar,1,Formaciones boscosas,16.547578394990808
+2018,Planicie deltaica,Planicie deltaica,6,Bosque inundable,1,Formaciones boscosas,6.162394732666016
+2018,Planicie deltaica,Planicie deltaica,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,2303.2307887421666
+2018,Planicie deltaica,Planicie deltaica,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,22.427242662904025
+2018,Planicie deltaica,Planicie deltaica,31,Acuicultura,26,Cuerpos de agua,0.35168537597656246
+2018,Planicie deltaica,Planicie deltaica,33,"Río, lago u océano",26,Cuerpos de agua,2.287919427490235
+2018,Lago de Maracaibo,Lago de Maracaibo,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,0.01243197758693321
+2018,Lago de Maracaibo,Lago de Maracaibo,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,0.07438403425628064
+2018,Lago de Maracaibo,Lago de Maracaibo,66,Arbustal,10,Herbazales y arbustales,0.02479353343290441
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Bosque,1,Formaciones boscosas,27292.89347273433
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Sabana arbolada,1,Formaciones boscosas,0.3851558106665518
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Manglar,1,Formaciones boscosas,1.8430237069163606
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Bosque inundable,1,Formaciones boscosas,37.04435236816407
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,456.7120884948969
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Sabana/Herbazal,10,Herbazales y arbustales,52542.38629610777
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,54017.09317801918
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,10.477553649902346
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,24,Uso urbano,22,Áreas sin vegetación,54.545289086914096
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,27.286076995849612
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,30,Uso minero,22,Áreas sin vegetación,32.354581988525425
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,31,Acuicultura,26,Cuerpos de agua,212.82345086059573
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,33,"Río, lago u océano",26,Cuerpos de agua,11.970061346435548
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,2.9003457824707035
+2018,Bosque tropical del Caribe,Bosque tropical del Caribe,66,Arbustal,10,Herbazales y arbustales,4549.6997747069845
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Bosque,1,Formaciones boscosas,512.9028319223441
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Manglar,1,Formaciones boscosas,27.293262365722658
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Bosque inundable,1,Formaciones boscosas,4.300143994140625
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,798.0462796875008
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Sabana/Herbazal,10,Herbazales y arbustales,6.443120154095818
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,3831.723441338509
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,21.361030029296874
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,24,Uso urbano,22,Áreas sin vegetación,3.0767774353027346
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,3.421210944082223
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,30,Uso minero,22,Áreas sin vegetación,0.35203415527343745
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,31,Acuicultura,26,Cuerpos de agua,0.8778182495117186
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,32,Planicie de marea hipersalina,10,Herbazales y arbustales,3.1617713928222653
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,33,"Río, lago u océano",26,Cuerpos de agua,52.738881996854886
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,399.25895324197154
+2018,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,66,Arbustal,10,Herbazales y arbustales,410.90418076260426
+2019,Amazonía,Amazonía,3,Bosque,1,Formaciones boscosas,9505.724520634165
+2019,Amazonía,Amazonía,4,Sabana arbolada,1,Formaciones boscosas,13461.372503009037
+2019,Amazonía,Amazonía,5,Manglar,1,Formaciones boscosas,10.870144256591795
+2019,Amazonía,Amazonía,6,Bosque inundable,1,Formaciones boscosas,1554.3010404935462
+2019,Amazonía,Amazonía,9,Plantación forestal,14,Áreas agrícolas,2927.4929272827135
+2019,Amazonía,Amazonía,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,137167.75360526048
+2019,Amazonía,Amazonía,12,Sabana/Herbazal,10,Herbazales y arbustales,392036.06959388725
+2019,Amazonía,Amazonía,15,Uso pecuario/Tierras en descanso,14,Áreas agrícolas,73216.3574123657
+2019,Amazonía,Amazonía,18,Uso agrícola/Tierras en descanso,14,Áreas agrícolas,23828.299990307725
+2019,Amazonía,Amazonía,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,2.214785900878906
+2019,Amazonía,Amazonía,24,Uso urbano,22,Áreas sin vegetación,37.920667666398586
+2019,Amazonía,Amazonía,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,130.9233652221679
+2019,Amazonía,Amazonía,30,Uso minero,22,Áreas sin vegetación,333.3845158325194
+2019,Amazonía,Amazonía,33,"Río, lago u océano",26,Cuerpos de agua,930.6188869572179
+2019,Amazonía,Amazonía,66,Arbustal,10,Herbazales y arbustales,986.8485413269033
+2019,Amazonía,Amazonía,77,Herbazal/Arbustal tepuyano,10,Herbazales y arbustales,513.3955767456065
+2019,Amazonía,Amazonía,92,Roca expuesta,22,Áreas sin vegetación,256.68474424438483
+2019,Andes,Andes,3,Bosque,1,Formaciones boscosas,6048.894498227827
+2019,Andes,Andes,4,Sabana arbolada,1,Formaciones boscosas,547.380778656006
+2019,Andes,Andes,9,Plantación forestal,14,Áreas agrícolas,0.5300640563964844
+2019,Andes,Andes,12,Sabana/Herbazal,10,Herbazales y arbustales,1858.375641246934
+2019,Andes,Andes,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,13963.835994791736
+2019,Andes,Andes,24,Uso urbano,22,Áreas sin vegetación,0.26577650756835935
+2019,Andes,Andes,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,0.08831188354492188
+2019,Andes,Andes,30,Uso minero,22,Áreas sin vegetación,0.088569482421875
+2019,Andes,Andes,33,"Río, lago u océano",26,Cuerpos de agua,0.5291260925292969
+2019,Andes,Andes,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,0.17615615234374998
+2019,Andes,Andes,66,Arbustal,10,Herbazales y arbustales,366.8993634479836
+2019,Andes,Andes,68,Otras áreas naturales sin vegetación,22,Áreas sin vegetación,9.888692071533207
+2019,Andes,Andes,81,Herbazal/Arbustal andino,10,Herbazales y arbustales,6164.670200081705
+2019,Andes,Andes,82,Herbazal/Arbustal andino inundable,10,Herbazales y arbustales,19.70505228881836
+2019,Andes,Andes,92,Roca expuesta,22,Áreas sin vegetación,0.35287418212890626
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Bosque,1,Formaciones boscosas,37409.94175018029
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Sabana arbolada,1,Formaciones boscosas,12675.51449839313
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Bosque inundable,1,Formaciones boscosas,321.8231760009764
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Plantación forestal,14,Áreas agrícolas,343.9169745117184
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,436680.20295631693
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Sabana/Herbazal,10,Herbazales y arbustales,201609.69181051763
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,1184603.75786571
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),23,"Playa, duna o banco de arena",22,Áreas sin vegetación,1564.3577026184078
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),24,Uso urbano,22,Áreas sin vegetación,0.7952327575683593
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,267.8914837882249
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),30,Uso minero,22,Áreas sin vegetación,1.3234978881835937
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),33,"Río, lago u océano",26,Cuerpos de agua,1059.9903997741699
+2019,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),66,Arbustal,10,Herbazales y arbustales,546.5490526629994
+2019,Planicie deltaica,Planicie deltaica,3,Bosque,1,Formaciones boscosas,121.07389694235378
+2019,Planicie deltaica,Planicie deltaica,5,Manglar,1,Formaciones boscosas,48.51307163552681
+2019,Planicie deltaica,Planicie deltaica,6,Bosque inundable,1,Formaciones boscosas,102.43627513334387
+2019,Planicie deltaica,Planicie deltaica,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,16066.941707488306
+2019,Planicie deltaica,Planicie deltaica,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,226.25288663471335
+2019,Planicie deltaica,Planicie deltaica,31,Acuicultura,26,Cuerpos de agua,26.89672069953472
+2019,Planicie deltaica,Planicie deltaica,33,"Río, lago u océano",26,Cuerpos de agua,0.7923196960449219
+2019,Lago de Maracaibo,Lago de Maracaibo,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,0.003108245418772978
+2019,Lago de Maracaibo,Lago de Maracaibo,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,0.07438403425628064
+2019,Lago de Maracaibo,Lago de Maracaibo,66,Arbustal,10,Herbazales y arbustales,0.02479353343290441
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Bosque,1,Formaciones boscosas,24348.54948213717
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Sabana arbolada,1,Formaciones boscosas,0.293098317081227
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Manglar,1,Formaciones boscosas,3.8113878432569313
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Bosque inundable,1,Formaciones boscosas,25.450465342873954
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Plantación forestal,14,Áreas agrícolas,1.3210387573242186
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,933.0568621100239
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Sabana/Herbazal,10,Herbazales y arbustales,49129.17989605732
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,98151.95944375411
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,3.083878649902343
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,24,Uso urbano,22,Áreas sin vegetación,57.03507147827147
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,35.8340584716797
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,30,Uso minero,22,Áreas sin vegetación,81.22627151489247
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,31,Acuicultura,26,Cuerpos de agua,73.85158297212509
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,33,"Río, lago u océano",26,Cuerpos de agua,10.388742816162111
+2019,Bosque tropical del Caribe,Bosque tropical del Caribe,66,Arbustal,10,Herbazales y arbustales,5172.148784243239
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Bosque,1,Formaciones boscosas,262.7976977880141
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Manglar,1,Formaciones boscosas,55.470744995117215
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Bosque inundable,1,Formaciones boscosas,0.9653114318847656
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,792.7982518066415
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Sabana/Herbazal,10,Herbazales y arbustales,6.942861217184628
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,5784.238182860477
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,56.227952164210954
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,24,Uso urbano,22,Áreas sin vegetación,3.6046754333496094
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,10.376521834166292
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,30,Uso minero,22,Áreas sin vegetación,2.009017359092563
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,32,Planicie de marea hipersalina,10,Herbazales y arbustales,16.4016251586914
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,33,"Río, lago u océano",26,Cuerpos de agua,56.1190676528512
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,1912.712279057487
+2019,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,66,Arbustal,10,Herbazales y arbustales,278.2608563927503
+2020,Amazonía,Amazonía,3,Bosque,1,Formaciones boscosas,20172.140617601908
+2020,Amazonía,Amazonía,4,Sabana arbolada,1,Formaciones boscosas,21025.02903182985
+2020,Amazonía,Amazonía,5,Manglar,1,Formaciones boscosas,1.680886962890625
+2020,Amazonía,Amazonía,6,Bosque inundable,1,Formaciones boscosas,2016.3643782916386
+2020,Amazonía,Amazonía,9,Plantación forestal,14,Áreas agrícolas,4189.857820745854
+2020,Amazonía,Amazonía,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,144615.85909029166
+2020,Amazonía,Amazonía,12,Sabana/Herbazal,10,Herbazales y arbustales,488456.8872053591
+2020,Amazonía,Amazonía,15,Uso pecuario/Tierras en descanso,14,Áreas agrícolas,120111.46228142081
+2020,Amazonía,Amazonía,18,Uso agrícola/Tierras en descanso,14,Áreas agrícolas,37088.7834887848
+2020,Amazonía,Amazonía,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,14.169943426513672
+2020,Amazonía,Amazonía,24,Uso urbano,22,Áreas sin vegetación,35.458935177073755
+2020,Amazonía,Amazonía,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,115.9191239135742
+2020,Amazonía,Amazonía,30,Uso minero,22,Áreas sin vegetación,381.2488844055175
+2020,Amazonía,Amazonía,33,"Río, lago u océano",26,Cuerpos de agua,1331.1307984863276
+2020,Amazonía,Amazonía,66,Arbustal,10,Herbazales y arbustales,1174.9382287475603
+2020,Amazonía,Amazonía,77,Herbazal/Arbustal tepuyano,10,Herbazales y arbustales,1257.9433285156251
+2020,Amazonía,Amazonía,92,Roca expuesta,22,Áreas sin vegetación,182.59914692382816
+2020,Andes,Andes,3,Bosque,1,Formaciones boscosas,14392.612938228169
+2020,Andes,Andes,4,Sabana arbolada,1,Formaciones boscosas,219.48434130859368
+2020,Andes,Andes,9,Plantación forestal,14,Áreas agrícolas,0.08834102783203125
+2020,Andes,Andes,12,Sabana/Herbazal,10,Herbazales y arbustales,2443.2343038377253
+2020,Andes,Andes,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,23001.289572711925
+2020,Andes,Andes,24,Uso urbano,22,Áreas sin vegetación,0.1767019287109375
+2020,Andes,Andes,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,0.2651675231933594
+2020,Andes,Andes,30,Uso minero,22,Áreas sin vegetación,0.7046191284179687
+2020,Andes,Andes,33,"Río, lago u océano",26,Cuerpos de agua,1.5944452620921417
+2020,Andes,Andes,66,Arbustal,10,Herbazales y arbustales,774.7012058651434
+2020,Andes,Andes,68,Otras áreas naturales sin vegetación,22,Áreas sin vegetación,17.30581895141601
+2020,Andes,Andes,81,Herbazal/Arbustal andino,10,Herbazales y arbustales,10774.6001679113
+2020,Andes,Andes,82,Herbazal/Arbustal andino inundable,10,Herbazales y arbustales,70.03486452636717
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Bosque,1,Formaciones boscosas,59758.785667275326
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Sabana arbolada,1,Formaciones boscosas,12186.551465432121
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Bosque inundable,1,Formaciones boscosas,560.2903125318102
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Plantación forestal,14,Áreas agrícolas,73.12322707519532
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,708019.3421294007
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Sabana/Herbazal,10,Herbazales y arbustales,218275.87870202045
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,1526052.5502747055
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),23,"Playa, duna o banco de arena",22,Áreas sin vegetación,8551.120830895992
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),24,Uso urbano,22,Áreas sin vegetación,2.5584705810546873
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,485.2905470514516
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),30,Uso minero,22,Áreas sin vegetación,7.315048193359372
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),33,"Río, lago u océano",26,Cuerpos de agua,2359.452189544032
+2020,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),66,Arbustal,10,Herbazales y arbustales,512.0156759036794
+2020,Planicie deltaica,Planicie deltaica,3,Bosque,1,Formaciones boscosas,835.0854485117715
+2020,Planicie deltaica,Planicie deltaica,5,Manglar,1,Formaciones boscosas,57.26588154296891
+2020,Planicie deltaica,Planicie deltaica,6,Bosque inundable,1,Formaciones boscosas,583.4396152269787
+2020,Planicie deltaica,Planicie deltaica,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,23841.49268126449
+2020,Planicie deltaica,Planicie deltaica,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,189.79482254597983
+2020,Planicie deltaica,Planicie deltaica,31,Acuicultura,26,Cuerpos de agua,27.793627722598842
+2020,Planicie deltaica,Planicie deltaica,33,"Río, lago u océano",26,Cuerpos de agua,8.010106835937503
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Bosque,1,Formaciones boscosas,38838.3998267051
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Sabana arbolada,1,Formaciones boscosas,0.5859047478170956
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Manglar,1,Formaciones boscosas,0.7033917297363281
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Bosque inundable,1,Formaciones boscosas,251.5215345336914
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,12233.156327848792
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Sabana/Herbazal,10,Herbazales y arbustales,63385.77335290809
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,100380.45015081219
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,0.7036368408203125
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,24,Uso urbano,22,Áreas sin vegetación,50.934553588867196
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,29.140751745605463
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,30,Uso minero,22,Áreas sin vegetación,33.398526574707034
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,31,Acuicultura,26,Cuerpos de agua,262.90517298301575
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,33,"Río, lago u océano",26,Cuerpos de agua,440.34945711669815
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,21.230310915240118
+2020,Bosque tropical del Caribe,Bosque tropical del Caribe,66,Arbustal,10,Herbazales y arbustales,7303.74611659734
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Bosque,1,Formaciones boscosas,549.2135145087032
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Manglar,1,Formaciones boscosas,3.5999968566894536
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Bosque inundable,1,Formaciones boscosas,0.2633899963378906
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,856.2741138459809
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Sabana/Herbazal,10,Herbazales y arbustales,10.721589088039021
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,5185.747385201287
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,78.33928001191987
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,24,Uso urbano,22,Áreas sin vegetación,4.659886169433594
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,27.17228038320507
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,30,Uso minero,22,Áreas sin vegetación,4.636173717902687
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,32,Planicie de marea hipersalina,10,Herbazales y arbustales,8.254875549316406
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,33,"Río, lago u océano",26,Cuerpos de agua,3.265013521273744
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,650.4388316690828
+2020,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,66,Arbustal,10,Herbazales y arbustales,381.58403067488143
+2021,Amazonía,Amazonía,3,Bosque,1,Formaciones boscosas,1127.2521272466204
+2021,Amazonía,Amazonía,4,Sabana arbolada,1,Formaciones boscosas,3481.340292370605
+2021,Amazonía,Amazonía,5,Manglar,1,Formaciones boscosas,0.2652797058105469
+2021,Amazonía,Amazonía,6,Bosque inundable,1,Formaciones boscosas,793.6401549377542
+2021,Amazonía,Amazonía,9,Plantación forestal,14,Áreas agrícolas,1143.2779664001466
+2021,Amazonía,Amazonía,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,62416.53940309582
+2021,Amazonía,Amazonía,12,Sabana/Herbazal,10,Herbazales y arbustales,114634.47155025677
+2021,Amazonía,Amazonía,15,Uso pecuario/Tierras en descanso,14,Áreas agrícolas,13978.946000500495
+2021,Amazonía,Amazonía,18,Uso agrícola/Tierras en descanso,14,Áreas agrícolas,4421.835533957995
+2021,Amazonía,Amazonía,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,127.45910397338861
+2021,Amazonía,Amazonía,24,Uso urbano,22,Áreas sin vegetación,18.50602079159007
+2021,Amazonía,Amazonía,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,15.357898803710938
+2021,Amazonía,Amazonía,30,Uso minero,22,Áreas sin vegetación,106.33446939697265
+2021,Amazonía,Amazonía,33,"Río, lago u océano",26,Cuerpos de agua,191.54139824412624
+2021,Amazonía,Amazonía,66,Arbustal,10,Herbazales y arbustales,100.31965454101567
+2021,Amazonía,Amazonía,77,Herbazal/Arbustal tepuyano,10,Herbazales y arbustales,2.4932844543457033
+2021,Amazonía,Amazonía,92,Roca expuesta,22,Áreas sin vegetación,76.9357477416992
+2021,Andes,Andes,3,Bosque,1,Formaciones boscosas,830.5838608840523
+2021,Andes,Andes,4,Sabana arbolada,1,Formaciones boscosas,125.81769677124036
+2021,Andes,Andes,9,Plantación forestal,14,Áreas agrícolas,2.827017071533203
+2021,Andes,Andes,12,Sabana/Herbazal,10,Herbazales y arbustales,450.7220509706025
+2021,Andes,Andes,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,2955.720775435454
+2021,Andes,Andes,24,Uso urbano,22,Áreas sin vegetación,0.265784619140625
+2021,Andes,Andes,30,Uso minero,22,Áreas sin vegetación,0.17634969482421875
+2021,Andes,Andes,33,"Río, lago u océano",26,Cuerpos de agua,1.7620833923339843
+2021,Andes,Andes,66,Arbustal,10,Herbazales y arbustales,210.0276426463886
+2021,Andes,Andes,68,Otras áreas naturales sin vegetación,22,Áreas sin vegetación,7.9483554138183585
+2021,Andes,Andes,81,Herbazal/Arbustal andino,10,Herbazales y arbustales,4674.520820673429
+2021,Andes,Andes,82,Herbazal/Arbustal andino inundable,10,Herbazales y arbustales,50.69154636230461
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Bosque,1,Formaciones boscosas,10771.354334464195
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Sabana arbolada,1,Formaciones boscosas,6208.860628393559
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Bosque inundable,1,Formaciones boscosas,156.10743873291014
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Plantación forestal,14,Áreas agrícolas,54.40612776489259
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,301321.40785887704
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Sabana/Herbazal,10,Herbazales y arbustales,187407.85370973154
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,576302.3051882039
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),23,"Playa, duna o banco de arena",22,Áreas sin vegetación,1819.8957894958492
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),24,Uso urbano,22,Áreas sin vegetación,0.26489078369140623
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,183.903715810523
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),30,Uso minero,22,Áreas sin vegetación,0.26469093017578127
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),33,"Río, lago u océano",26,Cuerpos de agua,2369.030949869888
+2021,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),66,Arbustal,10,Herbazales y arbustales,316.4750472351075
+2021,Planicie deltaica,Planicie deltaica,3,Bosque,1,Formaciones boscosas,1.1623126706590838
+2021,Planicie deltaica,Planicie deltaica,5,Manglar,1,Formaciones boscosas,5.19116990966797
+2021,Planicie deltaica,Planicie deltaica,6,Bosque inundable,1,Formaciones boscosas,0.26398048095703125
+2021,Planicie deltaica,Planicie deltaica,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,1005.3526640281506
+2021,Planicie deltaica,Planicie deltaica,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,5.454236546750537
+2021,Planicie deltaica,Planicie deltaica,33,"Río, lago u océano",26,Cuerpos de agua,0.26386639404296874
+2021,Lago de Maracaibo,Lago de Maracaibo,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,0.20819030084348195
+2021,Lago de Maracaibo,Lago de Maracaibo,33,"Río, lago u océano",26,Cuerpos de agua,0.01342969992244945
+2021,Lago de Maracaibo,Lago de Maracaibo,66,Arbustal,10,Herbazales y arbustales,0.0010330529067095588
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Bosque,1,Formaciones boscosas,6332.734788398166
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Manglar,1,Formaciones boscosas,0.17585724487304688
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Bosque inundable,1,Formaciones boscosas,0.4397001525878906
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,35.18531482991538
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Sabana/Herbazal,10,Herbazales y arbustales,20582.646282202746
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,25455.750356091587
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,0.611867928203508
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,24,Uso urbano,22,Áreas sin vegetación,16.48656508295994
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,12.691619070877376
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,30,Uso minero,22,Áreas sin vegetación,42.33080095214834
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,31,Acuicultura,26,Cuerpos de agua,1.8495013977050783
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,33,"Río, lago u océano",26,Cuerpos de agua,2.9915263305664066
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,5.949123036463121
+2021,Bosque tropical del Caribe,Bosque tropical del Caribe,66,Arbustal,10,Herbazales y arbustales,1954.5992246202165
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Bosque,1,Formaciones boscosas,125.06937833271107
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Manglar,1,Formaciones boscosas,3.0672176399500226
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,88.4531827973728
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Sabana/Herbazal,10,Herbazales y arbustales,8.312294027434701
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,3100.034875714614
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,10.868620081954656
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,24,Uso urbano,22,Áreas sin vegetación,1.6380247233551624
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,3.0810613300158933
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,30,Uso minero,22,Áreas sin vegetación,8.713912393942449
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,32,Planicie de marea hipersalina,10,Herbazales y arbustales,12.112020745849609
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,33,"Río, lago u océano",26,Cuerpos de agua,12.344542164330578
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,2483.5925780356115
+2021,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,66,Arbustal,10,Herbazales y arbustales,552.9234760802746
+2022,Amazonía,Amazonía,3,Bosque,1,Formaciones boscosas,1308.5690881957994
+2022,Amazonía,Amazonía,4,Sabana arbolada,1,Formaciones boscosas,7647.021153399086
+2022,Amazonía,Amazonía,5,Manglar,1,Formaciones boscosas,6.960713500976562
+2022,Amazonía,Amazonía,6,Bosque inundable,1,Formaciones boscosas,606.7450230163573
+2022,Amazonía,Amazonía,9,Plantación forestal,14,Áreas agrícolas,1749.0916589355486
+2022,Amazonía,Amazonía,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,118632.54058012708
+2022,Amazonía,Amazonía,12,Sabana/Herbazal,10,Herbazales y arbustales,240198.6804810177
+2022,Amazonía,Amazonía,15,Uso pecuario/Tierras en descanso,14,Áreas agrícolas,34830.05745429081
+2022,Amazonía,Amazonía,18,Uso agrícola/Tierras en descanso,14,Áreas agrícolas,6356.130559569878
+2022,Amazonía,Amazonía,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,44.713795074462865
+2022,Amazonía,Amazonía,24,Uso urbano,22,Áreas sin vegetación,7.184024804687502
+2022,Amazonía,Amazonía,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,41.4256060180664
+2022,Amazonía,Amazonía,30,Uso minero,22,Áreas sin vegetación,91.14910285644527
+2022,Amazonía,Amazonía,33,"Río, lago u océano",26,Cuerpos de agua,412.3578335632314
+2022,Amazonía,Amazonía,66,Arbustal,10,Herbazales y arbustales,422.3783146118163
+2022,Amazonía,Amazonía,92,Roca expuesta,22,Áreas sin vegetación,76.03495996704099
+2022,Andes,Andes,3,Bosque,1,Formaciones boscosas,1955.4169157406807
+2022,Andes,Andes,4,Sabana arbolada,1,Formaciones boscosas,34.70530349731445
+2022,Andes,Andes,9,Plantación forestal,14,Áreas agrícolas,0.2650280517578125
+2022,Andes,Andes,12,Sabana/Herbazal,10,Herbazales y arbustales,1473.4646941410588
+2022,Andes,Andes,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,11288.51297197583
+2022,Andes,Andes,24,Uso urbano,22,Áreas sin vegetación,0.08810406494140625
+2022,Andes,Andes,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,0.3531016174316406
+2022,Andes,Andes,33,"Río, lago u océano",26,Cuerpos de agua,3.1853991516113274
+2022,Andes,Andes,66,Arbustal,10,Herbazales y arbustales,455.95303286858007
+2022,Andes,Andes,68,Otras áreas naturales sin vegetación,22,Áreas sin vegetación,12.089185559082033
+2022,Andes,Andes,81,Herbazal/Arbustal andino,10,Herbazales y arbustales,1279.1846810871198
+2022,Andes,Andes,82,Herbazal/Arbustal andino inundable,10,Herbazales y arbustales,16.86530725097657
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Bosque,1,Formaciones boscosas,43055.798083696114
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Sabana arbolada,1,Formaciones boscosas,14126.896127144648
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Bosque inundable,1,Formaciones boscosas,128.95883258666998
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Plantación forestal,14,Áreas agrícolas,553.3103215637207
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,526460.8207482265
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Sabana/Herbazal,10,Herbazales y arbustales,262083.56085740615
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,1369022.7700715414
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),23,"Playa, duna o banco de arena",22,Áreas sin vegetación,2545.6502243530226
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),24,Uso urbano,22,Áreas sin vegetación,1.6787738525390625
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,547.6799833496085
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),30,Uso minero,22,Áreas sin vegetación,0.7941440551757812
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),33,"Río, lago u océano",26,Cuerpos de agua,5325.613330031092
+2022,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),66,Arbustal,10,Herbazales y arbustales,305.69034424943493
+2022,Planicie deltaica,Planicie deltaica,3,Bosque,1,Formaciones boscosas,58.64525073323557
+2022,Planicie deltaica,Planicie deltaica,5,Manglar,1,Formaciones boscosas,2.9642564022288607
+2022,Planicie deltaica,Planicie deltaica,6,Bosque inundable,1,Formaciones boscosas,34.60507923583985
+2022,Planicie deltaica,Planicie deltaica,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,3060.8391242116136
+2022,Planicie deltaica,Planicie deltaica,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,90.39311499985621
+2022,Planicie deltaica,Planicie deltaica,31,Acuicultura,26,Cuerpos de agua,4.923503381347656
+2022,Planicie deltaica,Planicie deltaica,33,"Río, lago u océano",26,Cuerpos de agua,0.2639986022949219
+2022,Lago de Maracaibo,Lago de Maracaibo,32,Planicie de marea hipersalina,10,Herbazales y arbustales,0.006543138188380822
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Bosque,1,Formaciones boscosas,15056.668321816962
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Sabana arbolada,1,Formaciones boscosas,0.7108489827234605
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Manglar,1,Formaciones boscosas,2.0494987113683365
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Bosque inundable,1,Formaciones boscosas,3.520136444091797
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Plantación forestal,14,Áreas agrícolas,0.26420336303710934
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,148.60827833472152
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Sabana/Herbazal,10,Herbazales y arbustales,65537.78586216597
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,49134.02049551578
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,0.08381289280311735
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,24,Uso urbano,22,Áreas sin vegetación,41.616776721191414
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,13.911481665039064
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,30,Uso minero,22,Áreas sin vegetación,78.1904787536621
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,31,Acuicultura,26,Cuerpos de agua,136.2897127929688
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,33,"Río, lago u océano",26,Cuerpos de agua,15.935892211914064
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,14.246009553007239
+2022,Bosque tropical del Caribe,Bosque tropical del Caribe,66,Arbustal,10,Herbazales y arbustales,3424.308289336637
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Bosque,1,Formaciones boscosas,277.11091449178025
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Manglar,1,Formaciones boscosas,0.7912927978515625
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,179.70989414062498
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Sabana/Herbazal,10,Herbazales y arbustales,8.61596641402899
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,3161.2851806217914
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,98.2907588331754
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,24,Uso urbano,22,Áreas sin vegetación,4.308870819091797
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,17.650790040905544
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,30,Uso minero,22,Áreas sin vegetación,7.582814967998431
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,32,Planicie de marea hipersalina,10,Herbazales y arbustales,57.58284726100543
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,33,"Río, lago u océano",26,Cuerpos de agua,4.88884913681928
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,2085.464754424639
+2022,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,66,Arbustal,10,Herbazales y arbustales,1145.1681490679089
+2023,Amazonía,Amazonía,3,Bosque,1,Formaciones boscosas,2698.5135535522422
+2023,Amazonía,Amazonía,4,Sabana arbolada,1,Formaciones boscosas,10734.099160522095
+2023,Amazonía,Amazonía,5,Manglar,1,Formaciones boscosas,4.4122047960947075
+2023,Amazonía,Amazonía,6,Bosque inundable,1,Formaciones boscosas,488.06860728149405
+2023,Amazonía,Amazonía,9,Plantación forestal,14,Áreas agrícolas,2812.0284640685977
+2023,Amazonía,Amazonía,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,121228.96707253595
+2023,Amazonía,Amazonía,12,Sabana/Herbazal,10,Herbazales y arbustales,370934.1753546619
+2023,Amazonía,Amazonía,15,Uso pecuario/Tierras en descanso,14,Áreas agrícolas,62064.33382090462
+2023,Amazonía,Amazonía,18,Uso agrícola/Tierras en descanso,14,Áreas agrícolas,18692.31622578504
+2023,Amazonía,Amazonía,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,86.66918747558593
+2023,Amazonía,Amazonía,24,Uso urbano,22,Áreas sin vegetación,64.58611476225012
+2023,Amazonía,Amazonía,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,69.08369595485313
+2023,Amazonía,Amazonía,30,Uso minero,22,Áreas sin vegetación,165.42070515747065
+2023,Amazonía,Amazonía,33,"Río, lago u océano",26,Cuerpos de agua,312.15664597167967
+2023,Amazonía,Amazonía,66,Arbustal,10,Herbazales y arbustales,861.5313866210934
+2023,Amazonía,Amazonía,77,Herbazal/Arbustal tepuyano,10,Herbazales y arbustales,180.07149523925779
+2023,Amazonía,Amazonía,92,Roca expuesta,22,Áreas sin vegetación,153.37745264282228
+2023,Andes,Andes,3,Bosque,1,Formaciones boscosas,1804.215263909312
+2023,Andes,Andes,4,Sabana arbolada,1,Formaciones boscosas,100.93388321533209
+2023,Andes,Andes,12,Sabana/Herbazal,10,Herbazales y arbustales,1519.086258736355
+2023,Andes,Andes,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,10094.49450317509
+2023,Andes,Andes,24,Uso urbano,22,Áreas sin vegetación,0.08859481811523437
+2023,Andes,Andes,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,0.04839713666130515
+2023,Andes,Andes,30,Uso minero,22,Áreas sin vegetación,0.35428367919921877
+2023,Andes,Andes,33,"Río, lago u océano",26,Cuerpos de agua,0.4418841064453125
+2023,Andes,Andes,66,Arbustal,10,Herbazales y arbustales,665.3276180512318
+2023,Andes,Andes,68,Otras áreas naturales sin vegetación,22,Áreas sin vegetación,24.192415454101564
+2023,Andes,Andes,81,Herbazal/Arbustal andino,10,Herbazales y arbustales,1303.5453149671143
+2023,Andes,Andes,82,Herbazal/Arbustal andino inundable,10,Herbazales y arbustales,10.596395538330075
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Bosque,1,Formaciones boscosas,29299.32493515916
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Sabana arbolada,1,Formaciones boscosas,14769.514136882553
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Bosque inundable,1,Formaciones boscosas,307.68846363525375
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Plantación forestal,14,Áreas agrícolas,179.08227738037112
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,480566.21427338273
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Sabana/Herbazal,10,Herbazales y arbustales,269100.627706505
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,1282304.974243428
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),23,"Playa, duna o banco de arena",22,Áreas sin vegetación,2721.0580053894064
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),24,Uso urbano,22,Áreas sin vegetación,7.326774938964843
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,452.50213126634765
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),30,Uso minero,22,Áreas sin vegetación,1.148648205566406
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),33,"Río, lago u océano",26,Cuerpos de agua,2840.751614160157
+2023,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),66,Arbustal,10,Herbazales y arbustales,483.22384052181485
+2023,Planicie deltaica,Planicie deltaica,3,Bosque,1,Formaciones boscosas,111.41513206346686
+2023,Planicie deltaica,Planicie deltaica,5,Manglar,1,Formaciones boscosas,1.6718978637695314
+2023,Planicie deltaica,Planicie deltaica,6,Bosque inundable,1,Formaciones boscosas,21.408176251220702
+2023,Planicie deltaica,Planicie deltaica,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,3323.608243655584
+2023,Planicie deltaica,Planicie deltaica,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,219.8043207707424
+2023,Planicie deltaica,Planicie deltaica,31,Acuicultura,26,Cuerpos de agua,8.176562969970705
+2023,Planicie deltaica,Planicie deltaica,33,"Río, lago u océano",26,Cuerpos de agua,0.26403140869140623
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Bosque,1,Formaciones boscosas,15276.722526548658
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Sabana arbolada,1,Formaciones boscosas,0.24246614267386643
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Manglar,1,Formaciones boscosas,0.087929931640625
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Bosque inundable,1,Formaciones boscosas,7.750200860595704
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,385.09381768944934
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Sabana/Herbazal,10,Herbazales y arbustales,70268.50182928688
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,49123.05826601822
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,11.367132751464862
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,24,Uso urbano,22,Áreas sin vegetación,42.94207246704104
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,44.9811899475098
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,30,Uso minero,22,Áreas sin vegetación,57.58974918823243
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,31,Acuicultura,26,Cuerpos de agua,8.353014282226564
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,33,"Río, lago u océano",26,Cuerpos de agua,14.406894569091797
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,17.85695528332279
+2023,Bosque tropical del Caribe,Bosque tropical del Caribe,66,Arbustal,10,Herbazales y arbustales,1925.6295074375766
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Bosque,1,Formaciones boscosas,223.91901709384092
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Manglar,1,Formaciones boscosas,10.002460175350414
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Bosque inundable,1,Formaciones boscosas,0.43898565063476563
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,684.1463932411104
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Sabana/Herbazal,10,Herbazales y arbustales,2.517027999602673
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,7688.4718845385505
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,89.75439051317409
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,24,Uso urbano,22,Áreas sin vegetación,7.297870434570312
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,24.925208747462875
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,30,Uso minero,22,Áreas sin vegetación,5.192114902487363
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,32,Planicie de marea hipersalina,10,Herbazales y arbustales,10.70802769775391
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,33,"Río, lago u océano",26,Cuerpos de agua,77.83691917159734
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,2660.0408776670415
+2023,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,66,Arbustal,10,Herbazales y arbustales,4177.363781718393
+2024,Amazonía,Amazonía,3,Bosque,1,Formaciones boscosas,22714.556024017304
+2024,Amazonía,Amazonía,4,Sabana arbolada,1,Formaciones boscosas,21999.62392364272
+2024,Amazonía,Amazonía,5,Manglar,1,Formaciones boscosas,47.27351049558154
+2024,Amazonía,Amazonía,6,Bosque inundable,1,Formaciones boscosas,5967.50947520141
+2024,Amazonía,Amazonía,9,Plantación forestal,14,Áreas agrícolas,4305.55997960816
+2024,Amazonía,Amazonía,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,221951.9152243641
+2024,Amazonía,Amazonía,12,Sabana/Herbazal,10,Herbazales y arbustales,522212.7910954368
+2024,Amazonía,Amazonía,15,Uso pecuario/Tierras en descanso,14,Áreas agrícolas,154417.97586038217
+2024,Amazonía,Amazonía,18,Uso agrícola/Tierras en descanso,14,Áreas agrícolas,44605.4017827348
+2024,Amazonía,Amazonía,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,133.06418803710935
+2024,Amazonía,Amazonía,24,Uso urbano,22,Áreas sin vegetación,50.031947598876954
+2024,Amazonía,Amazonía,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,122.43958906250003
+2024,Amazonía,Amazonía,30,Uso minero,22,Áreas sin vegetación,684.5529169433595
+2024,Amazonía,Amazonía,33,"Río, lago u océano",26,Cuerpos de agua,2148.0719863769527
+2024,Amazonía,Amazonía,66,Arbustal,10,Herbazales y arbustales,1072.4019337951663
+2024,Amazonía,Amazonía,77,Herbazal/Arbustal tepuyano,10,Herbazales y arbustales,240.4963484191892
+2024,Amazonía,Amazonía,92,Roca expuesta,22,Áreas sin vegetación,333.31297703247157
+2024,Andes,Andes,3,Bosque,1,Formaciones boscosas,4202.2275000101945
+2024,Andes,Andes,4,Sabana arbolada,1,Formaciones boscosas,246.58003875122023
+2024,Andes,Andes,9,Plantación forestal,14,Áreas agrícolas,2.2969545410156256
+2024,Andes,Andes,12,Sabana/Herbazal,10,Herbazales y arbustales,3602.95900804336
+2024,Andes,Andes,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,16480.901318600845
+2024,Andes,Andes,24,Uso urbano,22,Áreas sin vegetación,0.6185114074707031
+2024,Andes,Andes,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,0.17672376708984375
+2024,Andes,Andes,30,Uso minero,22,Áreas sin vegetación,0.08857100219726563
+2024,Andes,Andes,33,"Río, lago u océano",26,Cuerpos de agua,3.89176228242762
+2024,Andes,Andes,66,Arbustal,10,Herbazales y arbustales,633.6743219040578
+2024,Andes,Andes,68,Otras áreas naturales sin vegetación,22,Áreas sin vegetación,28.520942016601563
+2024,Andes,Andes,81,Herbazal/Arbustal andino,10,Herbazales y arbustales,1849.6806379588436
+2024,Andes,Andes,82,Herbazal/Arbustal andino inundable,10,Herbazales y arbustales,13.158490374755855
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Bosque,1,Formaciones boscosas,80701.9871954279
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Sabana arbolada,1,Formaciones boscosas,13552.548189232306
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Bosque inundable,1,Formaciones boscosas,3225.5393808605654
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Plantación forestal,14,Áreas agrícolas,1920.2850126586936
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,708655.9550800784
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Sabana/Herbazal,10,Herbazales y arbustales,269892.23144046945
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,1740812.4423257434
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),23,"Playa, duna o banco de arena",22,Áreas sin vegetación,21867.276154370087
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),24,Uso urbano,22,Áreas sin vegetación,4.766240423583985
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,504.3147254781083
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),30,Uso minero,22,Áreas sin vegetación,53.64609021606422
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),33,"Río, lago u océano",26,Cuerpos de agua,8177.815164310594
+2024,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),66,Arbustal,10,Herbazales y arbustales,1294.1477794087973
+2024,Planicie deltaica,Planicie deltaica,3,Bosque,1,Formaciones boscosas,219.26878771302435
+2024,Planicie deltaica,Planicie deltaica,5,Manglar,1,Formaciones boscosas,16.197509438404765
+2024,Planicie deltaica,Planicie deltaica,6,Bosque inundable,1,Formaciones boscosas,175.9086998294366
+2024,Planicie deltaica,Planicie deltaica,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,24038.43281369366
+2024,Planicie deltaica,Planicie deltaica,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,482.35809872817117
+2024,Planicie deltaica,Planicie deltaica,31,Acuicultura,26,Cuerpos de agua,0.35167724609375006
+2024,Planicie deltaica,Planicie deltaica,33,"Río, lago u océano",26,Cuerpos de agua,0.3520878356933594
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Bosque,1,Formaciones boscosas,26391.202681154995
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,4,Sabana arbolada,1,Formaciones boscosas,0.3429766947189032
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Manglar,1,Formaciones boscosas,5.790046395981732
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Bosque inundable,1,Formaciones boscosas,67.60053064213771
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Plantación forestal,14,Áreas agrícolas,0.08806685791015625
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,552.800071242008
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Sabana/Herbazal,10,Herbazales y arbustales,91559.62682767009
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,73613.98002665195
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,2.988271187480853
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,24,Uso urbano,22,Áreas sin vegetación,48.838312542724594
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,25.60791082763672
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,30,Uso minero,22,Áreas sin vegetación,112.83224010344863
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,31,Acuicultura,26,Cuerpos de agua,14.067140515136712
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,33,"Río, lago u océano",26,Cuerpos de agua,40.98874031544405
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,14.995776997142121
+2024,Bosque tropical del Caribe,Bosque tropical del Caribe,66,Arbustal,10,Herbazales y arbustales,3396.338800091601
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Bosque,1,Formaciones boscosas,341.0519449845619
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Manglar,1,Formaciones boscosas,3.336512915039062
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Bosque inundable,1,Formaciones boscosas,3.0701097717285153
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,672.5342989759012
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Sabana/Herbazal,10,Herbazales y arbustales,33.87092988144826
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,4550.391640774978
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,59.546882111385656
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,24,Uso urbano,22,Áreas sin vegetación,3.957468939208985
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,5.899422179242303
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,30,Uso minero,22,Áreas sin vegetación,16.65183230617143
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,32,Planicie de marea hipersalina,10,Herbazales y arbustales,26.5434173461914
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,33,"Río, lago u océano",26,Cuerpos de agua,47.76595862460263
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,1012.5112077430621
+2024,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,66,Arbustal,10,Herbazales y arbustales,344.19254596232065
+2025,Amazonía,Amazonía,3,Bosque,1,Formaciones boscosas,4074.1715349548335
+2025,Amazonía,Amazonía,4,Sabana arbolada,1,Formaciones boscosas,8166.268840423874
+2025,Amazonía,Amazonía,5,Manglar,1,Formaciones boscosas,2.032705706787109
+2025,Amazonía,Amazonía,6,Bosque inundable,1,Formaciones boscosas,1341.354106835363
+2025,Amazonía,Amazonía,9,Plantación forestal,14,Áreas agrícolas,3278.2322145812955
+2025,Amazonía,Amazonía,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,127761.82191372667
+2025,Amazonía,Amazonía,12,Sabana/Herbazal,10,Herbazales y arbustales,307285.38936605316
+2025,Amazonía,Amazonía,15,Uso pecuario/Tierras en descanso,14,Áreas agrícolas,69459.1168679077
+2025,Amazonía,Amazonía,18,Uso agrícola/Tierras en descanso,14,Áreas agrícolas,15613.581339727945
+2025,Amazonía,Amazonía,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,60.54680430982401
+2025,Amazonía,Amazonía,24,Uso urbano,22,Áreas sin vegetación,29.224670450463393
+2025,Amazonía,Amazonía,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,52.88582897338866
+2025,Amazonía,Amazonía,30,Uso minero,22,Áreas sin vegetación,155.1553732788085
+2025,Amazonía,Amazonía,33,"Río, lago u océano",26,Cuerpos de agua,147.65474088745123
+2025,Amazonía,Amazonía,66,Arbustal,10,Herbazales y arbustales,329.863840045166
+2025,Amazonía,Amazonía,77,Herbazal/Arbustal tepuyano,10,Herbazales y arbustales,10.011362854003908
+2025,Amazonía,Amazonía,92,Roca expuesta,22,Áreas sin vegetación,71.38799370117185
+2025,Andes,Andes,3,Bosque,1,Formaciones boscosas,2305.8127786041364
+2025,Andes,Andes,4,Sabana arbolada,1,Formaciones boscosas,15.14134595947266
+2025,Andes,Andes,12,Sabana/Herbazal,10,Herbazales y arbustales,516.8803231929287
+2025,Andes,Andes,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,6998.486992882355
+2025,Andes,Andes,30,Uso minero,22,Áreas sin vegetación,11.603103247070312
+2025,Andes,Andes,33,"Río, lago u océano",26,Cuerpos de agua,0.17652140502929686
+2025,Andes,Andes,66,Arbustal,10,Herbazales y arbustales,394.35000264145845
+2025,Andes,Andes,68,Otras áreas naturales sin vegetación,22,Áreas sin vegetación,4.767767211914063
+2025,Andes,Andes,81,Herbazal/Arbustal andino,10,Herbazales y arbustales,839.0218977463425
+2025,Andes,Andes,82,Herbazal/Arbustal andino inundable,10,Herbazales y arbustales,13.775420202636706
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),3,Bosque,1,Formaciones boscosas,22469.452445106417
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),4,Sabana arbolada,1,Formaciones boscosas,26460.32163082885
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),6,Bosque inundable,1,Formaciones boscosas,496.3705144226076
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),9,Plantación forestal,14,Áreas agrícolas,6090.093575964355
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,472689.294266071
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),12,Sabana/Herbazal,10,Herbazales y arbustales,253866.82280617993
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,1040382.6623761188
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),23,"Playa, duna o banco de arena",22,Áreas sin vegetación,2618.0427989990226
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),24,Uso urbano,22,Áreas sin vegetación,1.060290167236328
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,256.4799006339279
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),30,Uso minero,22,Áreas sin vegetación,0.5290334777832031
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),33,"Río, lago u océano",26,Cuerpos de agua,1312.442277239989
+2025,Sabanas de las llanuras del Orinoco (Orinoquía),Sabanas de las llanuras del Orinoco (Orinoquía),66,Arbustal,10,Herbazales y arbustales,941.737202273476
+2025,Planicie deltaica,Planicie deltaica,3,Bosque,1,Formaciones boscosas,117.208284363822
+2025,Planicie deltaica,Planicie deltaica,5,Manglar,1,Formaciones boscosas,0.5277150512695312
+2025,Planicie deltaica,Planicie deltaica,6,Bosque inundable,1,Formaciones boscosas,36.8346775258741
+2025,Planicie deltaica,Planicie deltaica,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,3505.6720718975507
+2025,Planicie deltaica,Planicie deltaica,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,55.716880610088225
+2025,Planicie deltaica,Planicie deltaica,31,Acuicultura,26,Cuerpos de agua,0.7912788208007813
+2025,Planicie deltaica,Planicie deltaica,33,"Río, lago u océano",26,Cuerpos de agua,0.6161539978027344
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,3,Bosque,1,Formaciones boscosas,33671.14879465841
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,5,Manglar,1,Formaciones boscosas,0.08791732177734375
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,6,Bosque inundable,1,Formaciones boscosas,83.37626993049167
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,9,Plantación forestal,14,Áreas agrícolas,1.0568300537109376
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,383.76226213726096
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,12,Sabana/Herbazal,10,Herbazales y arbustales,68043.27260456463
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,65213.264075209954
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,0.7885569540824142
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,24,Uso urbano,22,Áreas sin vegetación,53.638554058048015
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,37.67612197265625
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,30,Uso minero,22,Áreas sin vegetación,88.96074370674872
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,31,Acuicultura,26,Cuerpos de agua,8.704661425781246
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,33,"Río, lago u océano",26,Cuerpos de agua,24.608564999688845
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,17.064115521240232
+2025,Bosque tropical del Caribe,Bosque tropical del Caribe,66,Arbustal,10,Herbazales y arbustales,5965.789877372504
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,3,Bosque,1,Formaciones boscosas,603.5787951892328
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,5,Manglar,1,Formaciones boscosas,17.975152991632186
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,6,Bosque inundable,1,Formaciones boscosas,0.263159033203125
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,11,Herbazal/Arbustal inundable,10,Herbazales y arbustales,324.8771673889159
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,12,Sabana/Herbazal,10,Herbazales y arbustales,16.163185225997626
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,21,Uso agropecuario/Tierras en descanso,14,Áreas agrícolas,4420.036369973713
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,23,"Playa, duna o banco de arena",22,Áreas sin vegetación,103.00053390895468
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,24,Uso urbano,22,Áreas sin vegetación,4.780660887522979
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,25,Otras áreas antrópicas sin vegetación,22,Áreas sin vegetación,11.851305922923363
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,30,Uso minero,22,Áreas sin vegetación,26.99835504045073
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,32,Planicie de marea hipersalina,10,Herbazales y arbustales,16.67663595581054
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,33,"Río, lago u océano",26,Cuerpos de agua,3.4004016055836397
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,50,Herbazal/Arbustal xerófilo,10,Herbazales y arbustales,1729.0229323313238
+2025,Desierto y matorrales xerófilos,Desierto y matorrales xerófilos,66,Arbustal,10,Herbazales y arbustales,3001.526516716138
