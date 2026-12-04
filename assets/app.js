@@ -448,7 +448,8 @@ let requestId = 0;
 let lastRender = null;
 
 function buildTabs() {
-    $('tabs').innerHTML = VIEWS.map(v => `<a href="${hashFor(v.slug)}" data-view="${v.slug}"${v.slug === 'descargas' ? ' class="tab-end"' : ''}>${esc(v.tab)}</a>`).join('');
+    const tabIcon = v => v.slug === 'resumen' ? 'peak' : v.slug === 'descargas' ? 'files' : v.icon;
+    $('tabs').innerHTML = VIEWS.map(v => `<a href="${hashFor(v.slug)}" data-view="${v.slug}"${v.slug === 'descargas' ? ' class="tab-end"' : ''}>${icon(tabIcon(v))}<span>${esc(v.tab)}</span></a>`).join('');
 }
 function updateTabs() {
     for (const a of $('tabs').children) {
@@ -456,12 +457,26 @@ function updateTabs() {
         if (a.dataset.view === state.view) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     }
 }
-/** Narrow screens: the sections open from the hamburger button as a panel. */
+/** Below 1200 px the sidebar (sections + filters) slides in from the hamburger button. */
 function setMenu(open) {
     const head = document.querySelector('.masthead'), btn = $('menu-toggle');
     head.classList.toggle('open', open);
+    document.body.classList.toggle('menu-open', open);
     btn.setAttribute('aria-expanded', String(open));
     btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+}
+
+/** One-line summary of the active filters, shown above the content when the sidebar is collapsed. */
+function updateFilterSummary(sec) {
+    const picked = id => $(id)?.selectedOptions[0]?.text;
+    const parts = [picked('region'), state.unit ? unitLabel(state.unit) : 'Todos los territorios'];
+    if (sec && !sec.product.snapshot) parts.push(state.from === state.to ? String(state.from) : `${state.from}–${state.to}`);
+    if (sec && state.cls && $('class-filter')?.value === state.cls) parts.push(picked('class-filter'));
+    $('filter-summary-text').replaceChildren(...parts.filter(Boolean).flatMap((t, i) => {
+        const span = document.createElement('span'); span.className = 'fs-part'; span.textContent = t;
+        return i ? [' · ', span] : [span];
+    }));
+    $('filter-summary').setAttribute('aria-label', `Filtros: ${parts.filter(Boolean).join(', ')}. Editar filtros`);
 }
 
 async function route() {
@@ -471,11 +486,13 @@ async function route() {
     options($('region'), REGIONS.map(r => [r.key, r.label]), state.region);
     $('about').hidden = !['resumen', 'descargas'].includes(state.view);
     $('toolbar').hidden = state.view === 'descargas';
+    $('filter-summary').hidden = state.view === 'descargas';
     if (state.view === 'descargas') { if (built !== 'descargas') buildDownloads(); $('status').textContent = ''; lastRender = null; return; }
     const sec = sectionBySlug(state.view);
     closeDl();
     if (built !== state.view) { dlSets.clear(); sec ? buildSection(sec) : buildSummary(); built = state.view; }
     $('reset').hidden = !sec || ['from', 'to', 'cls', 'group', 'scale'].every(k => state[k] === DEFAULTS[k]);
+    updateFilterSummary(sec);
     $('status').textContent = '';
     $('view').classList.add('loading');
     let datasets;
@@ -498,6 +515,7 @@ async function route() {
     options($('unit'), [['', 'Todos los territorios'], ...units], state.unit);
     lastRender = sec ? () => renderSection(sec, datasets[0]) : () => renderSummary(datasets);
     lastRender();
+    updateFilterSummary(sec);
 }
 
 /* ----- Resumen ----- */
@@ -1237,7 +1255,9 @@ function init() {
     document.addEventListener('keydown', onDlKeys);
     $('menu-toggle').onclick = () => setMenu($('menu-toggle').getAttribute('aria-expanded') !== 'true');
     $('tabs').addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
-    document.addEventListener('click', e => { if (!e.target.closest('.masthead')) setMenu(false); });
+    $('filter-summary').onclick = () => setMenu(true);
+    matchMedia('(min-width: 1200px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+    document.addEventListener('click', e => { if (!e.target.closest('.masthead, .sidebar, .filter-summary')) setMenu(false); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('menu-toggle').getAttribute('aria-expanded') === 'true') { setMenu(false); $('menu-toggle').focus(); } });
     window.addEventListener('hashchange', () => { parseHash(); route(); });
     let frame = 0, width = 0;

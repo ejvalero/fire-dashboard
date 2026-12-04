@@ -18,37 +18,48 @@
 <script defer src="assets/app.js"></script>
 </head>
 <body>
-<div class="sticky">
-  <header class="masthead">
-    <div class="wrap masthead-inner">
-      <a class="brand" href="#resumen" aria-label="MapBiomas Fuego · Venezuela · Inicio">
-        <img class="brand-logo" src="assets/img/mapbiomas-fuego.webp" width="527" height="120" alt="MapBiomas Fuego">
-      </a>
-      <nav id="tabs" class="tabs" aria-label="Secciones"></nav>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Cambiar a modo oscuro">
-        <svg class="moon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 12.3A7 7 0 0 1 7.7 3.5a7 7 0 1 0 8.8 8.8z"/></svg>
-        <svg class="sun" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.8v2.1M10 16.1v2.1M1.8 10h2.1M16.1 10h2.1M4.2 4.2l1.5 1.5M14.3 14.3l1.5 1.5M4.2 15.8l1.5-1.5M14.3 5.7l1.5-1.5"/></svg>
-      </button>
-      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="tabs" aria-label="Abrir menú">
-        <svg viewBox="0 0 20 20" aria-hidden="true"><path class="l1" d="M3 6h14"/><path class="l2" d="M3 10h14"/><path class="l3" d="M3 14h14"/></svg>
-      </button>
-    </div>
-  </header>
+<aside class="sidebar" id="sidebar" aria-label="Navegación y filtros">
+  <div class="sb-top">
+    <a class="brand" href="#resumen" aria-label="MapBiomas Fuego · Venezuela · Inicio">
+      <img class="brand-logo" src="assets/img/mapbiomas-fuego.webp" width="527" height="120" alt="MapBiomas Fuego">
+    </a>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Cambiar a modo oscuro">
+      <svg class="moon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 12.3A7 7 0 0 1 7.7 3.5a7 7 0 1 0 8.8 8.8z"/></svg>
+      <svg class="sun" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.8v2.1M10 16.1v2.1M1.8 10h2.1M16.1 10h2.1M4.2 4.2l1.5 1.5M14.3 14.3l1.5 1.5M4.2 15.8l1.5-1.5M14.3 5.7l1.5-1.5"/></svg>
+    </button>
+  </div>
+  <div class="sb-label">Secciones</div>
+  <nav id="tabs" class="tabs" aria-label="Secciones"></nav>
   <div class="toolbar" id="toolbar">
-    <div class="wrap toolbar-inner">
+    <div class="sb-label sb-label-row"><span>Filtros</span><button id="reset" class="text-btn" hidden>Restablecer</button></div>
+    <div class="toolbar-inner">
       <div class="tgroup">
         <label class="field">División<select id="region"></select></label>
         <label class="field field-unit">Territorio<select id="unit"></select></label>
       </div>
       <div class="tgroup" id="section-filters"></div>
-      <div class="tactions">
-        <button id="reset" class="text-btn" hidden>Restablecer</button>
-      </div>
     </div>
   </div>
-</div>
+</aside>
+<div class="scrim" aria-hidden="true"></div>
+
+<div class="content">
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="#resumen" aria-label="MapBiomas Fuego · Venezuela · Inicio">
+      <img class="brand-logo" src="assets/img/mapbiomas-fuego.webp" width="527" height="120" alt="MapBiomas Fuego">
+    </a>
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Abrir menú">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path class="l1" d="M3 6h14"/><path class="l2" d="M3 10h14"/><path class="l3" d="M3 14h14"/></svg>
+    </button>
+  </div>
+</header>
 
 <main class="wrap">
+  <button id="filter-summary" class="filter-summary" type="button" aria-controls="sidebar" hidden>
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 6h8M15 6h1.5M3.5 14h2M9 14h7.5"/><circle cx="13.2" cy="6" r="1.8"/><circle cx="7.2" cy="14" r="1.8"/></svg>
+    <span class="fs-text" id="filter-summary-text"></span><span class="fs-edit">Editar</span>
+  </button>
   <div id="status" role="status"></div>
   <div id="view"></div>
 
@@ -62,6 +73,7 @@
 </main>
 
 <footer class="footer"><div class="wrap footer-inner"><span>MapBiomas Venezuela · Fuego · Colección 1</span><span>Explorador estadístico · <span class="period-text"></span></span></div></footer>
+</div>
 <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
 </body>
 </html>

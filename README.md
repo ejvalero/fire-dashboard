@@ -21,13 +21,13 @@ Abre http://localhost:8000. No abras index.html mediante file:// porque el naveg
 
 ## Estructura de la herramienta
 
-La interfaz se organiza en pestañas, una por pregunta, con la URL compartible (por ejemplo `#severidad?region=biomas&unidad=Amazonía%7CAmazonía`):
+La interfaz se organiza en secciones, una por pregunta, listadas en la barra lateral izquierda, con la URL compartible (por ejemplo `#severidad?region=biomas&unidad=Amazonía%7CAmazonía`):
 
 - **Resumen**: superficie quemada por año, ranking de territorios, un análisis general y una tarjeta por producto con su cifra clave.
 - **Cobertura**, **Estacionalidad**, **Severidad**, **Cicatrices** y **Última quema**: cada sección abre con su pregunta, su cifra destacada (la misma de la tarjeta del Resumen) y una frase que la complementa con los filtros vigentes. Debajo: gráfico principal con la lista de clases como leyenda y distribución, y un análisis de dos o tres párrafos calculado con el territorio y el período elegidos (incluye las advertencias de lectura propias de cada producto). El ranking de territorios está solo en el Resumen.
 - **Descargas**: los CSV originales de todos los productos y divisiones (estados, municipios, cuencas hidrográficas y biomas) y las leyendas.
 
-Todos los filtros están en la barra superior. La división territorial y el territorio elegidos se mantienen al cambiar de pestaña.
+La barra lateral reúne la marca, las secciones y todos los filtros, y queda fija a la izquierda desde 1200 px. En pantallas más angostas se abre como panel desde el botón de menú, y sobre el contenido aparece una línea con los filtros vigentes que abre ese mismo panel. La división territorial y el territorio elegidos se mantienen al cambiar de sección.
 
 Cada componente con datos tiene su propio botón de descarga con lo que muestra: los gráficos ofrecen sus datos en CSV o una imagen PNG (2×, con título, territorio, período, leyenda y fuente); la lista de clases y el ranking de territorios se descargan en CSV. Los archivos completos y las leyendas están en la pestaña **Descargas**.
 
@@ -71,4 +71,4 @@ La nueva división aparece en el selector, en los rankings y en la tabla de desc
 
 ## Agregar un producto
 
-Agrega el producto a `products` en `assets/catalog.js` (con `key`, `name`, `description`, `version`, `csvPrefix`, `legend`, `snapshot` y `legendSource`), su leyenda en `data/legend-<key>.csv`, los CSV en `data/` y ejecuta el script. Obtiene automáticamente una pestaña con una sección genérica (barras apiladas por año); para darle preguntas, métricas o un gráfico propios, agrega su entrada en `SECTION_UI` dentro de `assets/app.js`.
+Agrega el producto a `products` en `assets/catalog.js` (con `key`, `name`, `description`, `version`, `csvPrefix`, `legend`, `snapshot` y `legendSource`), su leyenda en `data/legend-<key>.csv`, los CSV en `data/` y ejecuta el script. Obtiene automáticamente una entrada en la barra lateral con una sección genérica (barras apiladas por año); para darle preguntas, métricas o un gráfico propios, agrega su entrada en `SECTION_UI` dentro de `assets/app.js`.
