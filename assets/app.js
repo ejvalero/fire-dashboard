@@ -491,7 +491,8 @@ async function route() {
     if (state.view === 'descargas') { if (built !== 'descargas') buildDownloads(); $('status').textContent = ''; lastRender = null; return; }
     const sec = sectionBySlug(state.view);
     closeDl();
-    if (built !== state.view) { dlSets.clear(); sec ? buildSection(sec) : buildSummary(); built = state.view; }
+    // A resize while the new view loads must not redraw the previous one into the new markup.
+    if (built !== state.view) { lastRender = null; dlSets.clear(); sec ? buildSection(sec) : buildSummary(); built = state.view; }
     $('reset').hidden = !sec || ['from', 'to', 'cls', 'group', 'scale'].every(k => state[k] === DEFAULTS[k]);
     updateFilterSummary(sec);
     $('status').textContent = '';
