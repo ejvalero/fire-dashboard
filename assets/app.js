@@ -240,7 +240,7 @@ const EMPTY_CHART = '<p class="empty chart-empty">No hay registros para esta sel
 function stackedChart(el, {series, values, totals, scale, isActive, label, height = 320}) {
     if (!totals.size) { el.innerHTML = EMPTY_CHART; return; }
     const W = chartWidth(el), H = height, left = 52, right = 4, top = 12, bottom = 30;
-    const plotW = W - left - right, plotH = H - top - bottom, step = plotW / YEARS.length, barW = Math.min(step * .5, 24);
+    const plotW = W - left - right, plotH = H - top - bottom, step = plotW / YEARS.length, barW = Math.min(step * .68, 46);
     const shown = y => series.reduce((a, s) => a + (values.get(y)?.get(s.id) || 0), 0);
     const toPct = (v, y) => totals.get(y) ? 100 * v / totals.get(y) : 0;
     const max = Math.max(...YEARS.map(y => scale === 'pct' ? toPct(shown(y), y) : shown(y)));
@@ -271,7 +271,7 @@ function stackedChart(el, {series, values, totals, scale, isActive, label, heigh
 /** Simple columns. items: [{key,label,value,color,active,tooltip}]. Labels the tallest column. */
 function columnChart(el, {items, label, height = 300, labelKeys = null, reference = null}) {
     const W = chartWidth(el), H = height, left = 52, right = 4, top = 22, bottom = 30;
-    const plotW = W - left - right, plotH = H - top - bottom, step = plotW / items.length, barW = Math.min(step * .5, 24);
+    const plotW = W - left - right, plotH = H - top - bottom, step = plotW / items.length, barW = Math.min(step * .68, 46);
     const maxV = Math.max(0, ...items.map(d => d.value || 0)), axis = niceScale(maxV), limit = axis.limit;
     if (!maxV) { el.innerHTML = EMPTY_CHART; return; }
     let svg = svgOpen(W, H, label) + yAxis(axis, {left, right, top, plotH, W, format: v => (axis.step < 1 ? fmt : compact).format(v)});
@@ -396,7 +396,7 @@ function answerSentence(sec, f, selected) {
             : `${W}, el intervalo con más superficie ${P} es ${b(lower(f.top.label))} (${pct(f.top.share)}); las cicatrices de menos de 250 ha suman el ${b(pct(f.small))}.`;
         case 'last': return sel
             ? `${W}, ${b(ha(selArea))} se quemaron por última vez en ${b(sel.label)}.`
-            : `${W}, el ${b(pct(f.old))} de la superficie con alguna quema lleva ${b('cinco años o más')} sin quemarse: su última quema fue en ${LAST - 5} o antes.`;
+            : `${W}, el ${b(pct(f.old))} de las áreas afectadas por el fuego lleva ${b('cinco años o más')} sin quemarse: su última quema fue en ${LAST - 5} o antes.`;
         default: return `${W}, se registraron ${b(ha(f.total))} ${P}.`;
     }
 }
@@ -560,7 +560,7 @@ function cardContent(sec, rows) {
             viz: miniBars(parts(p.legend).map(x => ({...x, color: DATA}))), vizLabel: 'Superficie por mes, de enero a diciembre'};
         case 'severity': return {fig: pct(f.high), detail: 'de la superficie quemada alcanzó severidad alta o superior', viz: segBar(parts(p.legend)), vizLabel: 'De muy baja a extrema'};
         case 'scar': return {fig: pct(f.high), detail: 'de la superficie quemada está en cicatrices de 5.000 ha o más', viz: segBar(parts(p.legend)), vizLabel: 'De menos de 10 ha a más de 100.000 ha'};
-        case 'last': return {fig: pct(f.recent), detail: `de la superficie con alguna quema se quemó por última vez en ${LAST - 1} o ${LAST}`, viz: miniBars(parts(p.legend)), vizLabel: `Por año de última quema, ${FIRST}–${LAST}`};
+        case 'last': return {fig: pct(f.recent), detail: `de las áreas afectadas por el fuego desde ${FIRST} tuvo su última quema en ${LAST - 1} o ${LAST}`, viz: miniBars(parts(p.legend)), vizLabel: `Por año de última quema, ${FIRST}–${LAST}`};
         default: return {fig: ha(f.total), detail: 'Superficie acumulada', viz: ''};
     }
 }
@@ -1126,10 +1126,10 @@ function analysisFor(sec, {periodRows, unitRows, regionRows}) {
             for (const [y, v] of byY) { acc += v; if (acc >= total / 2) { median = y; break; } }
             const p2 = `Dicho de otro modo, la mitad de esa superficie se quemó por última vez en ${strong(String(median))} o después.`
                 + ` En el otro extremo, el ${pct(f.old)} lleva al menos cinco años sin quemarse: su última quema fue en ${LAST - 5} o antes.`;
-            const metric = {fn: rows => shareOf(rows, r => r._c >= LAST - 1), tail: v => `el ${v} de la superficie con alguna quema registrada se quemó por última vez en ${LAST - 1} o ${LAST}`,
+            const metric = {fn: rows => shareOf(rows, r => r._c >= LAST - 1), tail: v => `el ${v} de las áreas afectadas por el fuego tuvo su última quema en ${LAST - 1} o ${LAST}`,
                 lead: 'Donde más abunda el fuego reciente'};
-            const keys = [haKey(total, `con alguna quema entre ${first} y ${LAST}`), keyFig(pct(recent), `se quemó por última vez en ${LAST - 1} o ${LAST}`, recent),
-                keyFig(pct(f.old), `lleva cinco años o más sin quemarse`, f.old), territoryKey(regionRows)];
+            const keys = [haKey(total, `con alguna quema entre ${first} y ${LAST}`), keyFig(pct(recent), `de esas áreas tuvo su última quema en ${LAST - 1} o ${LAST}`, recent),
+                keyFig(pct(f.old), `de esas áreas lleva cinco años o más sin quemarse`, f.old), territoryKey(regionRows)];
             return {keys, paras: [p1, p2, territoryText(regionRows, metric)].filter(Boolean),
                 note: `Cada lugar se cuenta una sola vez, según el último año en que se quemó hasta ${LAST}. Por eso estas hectáreas no se suman ni se comparan con las de las otras secciones, que cuentan cada año por separado.` + BASIN_NOTE()};
         }
@@ -1168,10 +1168,10 @@ function summaryAnalysis(datasets) {
     if (sc?.total) parts.push(`El ${pct(sc.high)} formó parte de grandes cicatrices, de 5.000 ha o más.`);
     if (la?.total) {
         const recent = la.recent;
-        parts.push(`${parts.length ? 'Y al' : 'Al'} cierre de ${LAST}, el ${strong(pct(recent))} de la superficie con alguna quema registrada${ap(recent)} se quemó por última vez en ${LAST - 1} o ${LAST}: es fuego reciente.`);
+        parts.push(`${parts.length ? 'Y al' : 'Al'} cierre de ${LAST}, el ${strong(pct(recent))} de las áreas afectadas por el fuego desde ${FIRST}${ap(recent)} tuvo su última quema en ${LAST - 1} o ${LAST}: es fuego reciente.`);
     }
     const keys = [haKey(max[1], `quemadas en ${max[0]}, el año de mayor quema`), ...annualKeys(rows, YEARS).slice(1), territoryKey(cov.rows)];
-    if (la?.total) keys.push(keyFig(pct(la.recent), `de la superficie con alguna quema se quemó por última vez en ${LAST - 1} o ${LAST}`, la.recent));
+    if (la?.total) keys.push(keyFig(pct(la.recent), `de las áreas afectadas por el fuego desde ${FIRST} tuvo su última quema en ${LAST - 1} o ${LAST}`, la.recent));
     const p3 = parts.length ? `Las demás secciones completan el cuadro${state.unit ? ` de ${esc(unitLabel(state.unit))}` : ''}. ${parts.join(' ')}` : '';
     // No note here: «Sobre los datos», at the end of this tab, already explains how to read the figures.
     return {keys, paras: [p1, p2, p3].filter(Boolean), note: BASIN_NOTE().trim()};
