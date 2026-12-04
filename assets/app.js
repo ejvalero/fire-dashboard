@@ -809,28 +809,74 @@ function buildDownloads() {
 
 /* ---------- Análisis escrito ----------
    Two or three paragraphs per tab, computed from the current filters (territory and period), so the
-   text always matches what the charts show. Each generator returns {paras: [html], note: text}. */
+   text always matches what the charts show. Each generator returns {paras: [html], note: text}.
+   Writing rules: one idea per sentence, rounded figures in prose (exact ones stay in charts, tooltips
+   and CSV), shares also told in words («casi 6 de cada 10 hectáreas»), and every concept explained
+   the first time it appears. */
 const REGION_FEM = new Set(['cuencas']);
 const strong = s => `<strong>${esc(s)}</strong>`;
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 const listJoin = xs => xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} y ${xs[xs.length - 1]}`;
 const span = ys => ys.length > 1 ? `${ys[0]}–${ys[ys.length - 1]}` : String(ys[0]);
 const shareOf = (rows, pred) => { const t = sum(rows); return t ? 100 * rows.reduce((a, r) => a + (pred(r) ? r._a : 0), 0) / t : 0; };
 const periodYears = () => YEARS.filter(y => y >= state.from && y <= state.to);
+const NUM_WORDS = ['cero', 'un', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez'];
+const numWord = n => NUM_WORDS[n] || String(n);
 /** First and last windows of up to three years, to compare the start and the end of a period. */
 function windows(years) {
     const k = Math.min(3, Math.floor(years.length / 2));
     return k ? [years.slice(0, k), years.slice(-k)] : null;
 }
+/** «los tres primeros años (2015–2017)»; short form «los tres primeros (2015–2017)» for the second mention. */
+const winName = (ys, last, short) => ys.length === 1 ? `${last ? 'el último año' : 'el primer año'} (${ys[0]})`
+    : `los ${numWord(ys.length)} ${last ? 'últimos' : 'primeros'}${short ? '' : ' años'} (${span(ys)})`;
 const inYears = (rows, ys) => rows.filter(r => ys.includes(r._y));
-function change(a, b, unit = 'pts') {
-    const d = b - a;
-    return {d, text: unit === 'pts' ? `${one.format(Math.abs(d))} puntos` : pct(Math.abs(d))};
-}
-const placeShort = () => state.unit ? unitLabel(state.unit) : state.region === 'cuencas' ? 'el conjunto de cuencas hidrográficas' : 'Venezuela';
+/** The whole being compared against, as a noun phrase: «Venezuela en su conjunto». */
+const wholeRef = () => state.region === 'cuencas' ? 'el conjunto de cuencas hidrográficas' : 'Venezuela en su conjunto';
+const singularOf = key => { const r = regionInfo(key); return r.singular || r.label.toLowerCase().split(' ').map(w => w.replace(/ones$/, 'ón').replace(/s$/, '')).join(' '); };
+const ORDINALS = ['', '', 'segundo', 'tercer', 'cuarto', 'quinto', 'sexto', 'séptimo', 'octavo', 'noveno', 'décimo'];
+const ordinal = (n, fem) => fem ? ORDINALS[n].replace(/o$|er$/, m => m === 'o' ? 'a' : 'era') : ORDINALS[n];
 
-/** Territorial paragraph: concentration among territories, or the selected one against the whole. */
+/** Rounded figure for prose: «2,6 millones de hectáreas», «894.000 hectáreas». */
+function haR(v) {
+    const short = new Intl.NumberFormat('es-VE', {maximumFractionDigits: 1});
+    if (v >= 1e6) { const m = short.format(v / 1e6); return `${m} ${m === '1' ? 'millón' : 'millones'} de hectáreas`; }
+    const k = v >= 1000 ? 10 ** (Math.floor(Math.log10(v)) - 2) : 1;
+    return `${whole.format(Math.round(v / k) * k)} hectáreas`;
+}
+/** A share told in words, to read next to the exact percentage: «casi 6 de cada 10 hectáreas», «la mitad». */
+function approx(p) {
+    const near = (x, tol) => Math.abs(p - x) <= tol;
+    if (p >= 97) return 'prácticamente toda';
+    if (p >= 90) return 'casi toda';
+    if (near(50, .5)) return 'la mitad';
+    if (p > 50 && p < 56) return 'algo más de la mitad';
+    if (p < 50 && p > 44) return 'casi la mitad';
+    if (near(100 / 3, 1.5)) return 'cerca de un tercio';
+    if (near(200 / 3, 1.5)) return 'cerca de dos tercios';
+    if (near(25, 1.5)) return 'cerca de una cuarta parte';
+    if (near(75, 1.5)) return 'cerca de tres cuartas partes';
+    if (p < 6) return '';
+    const n = Math.round(p / 10), d = p - 10 * n;
+    return `${Math.abs(d) <= 1 ? '' : d < 0 ? 'casi ' : 'más de '}${n === 1 ? 'una' : n} de cada 10 hectáreas`;
+}
+/** «, casi la mitad» to append after a percentage (empty when no plain phrase fits). */
+const aw = p => { const a = approx(p); return a ? `, ${a}` : ''; };
+/** The same, as an aside in mid-sentence: «el 58,8 % de la superficie —casi 6 de cada 10 hectáreas— tuvo…». */
+const ap = p => { const a = approx(p); return a ? ` —${a}\u2060—` : ''; };
+/** «3,0 veces … (el triple)»: the ratio, plus its everyday name when it is close to one. */
+function timesNick(r) {
+    const n = Math.round(r), names = {2: 'el doble', 3: 'el triple', 4: 'el cuádruple'};
+    return names[n] && Math.abs(r - n) <= .15 ? ` (${r < n - .05 ? 'casi ' : ''}${names[n]})` : '';
+}
+const cvOf = vals => { const m = vals.reduce((a, v) => a + v, 0) / vals.length; return m ? Math.sqrt(vals.reduce((a, v) => a + (v - m) ** 2, 0) / vals.length) / m : 0; };
+
+/** Territorial paragraph: concentration among territories, or the selected one against the whole.
+    `metric` is the product's own yardstick: {fn: rows => share, subj: 'las formaciones boscosas' (optional),
+    tail: v => clause with the share, lead: 'Donde más…'}. */
 function territoryText(regionRows, metric) {
     const region = regionInfo(state.region), fem = REGION_FEM.has(state.region), plural = region.label.toLowerCase();
+    const art = fem ? 'las' : 'los', one1 = singularOf(state.region);
     const all = sum(regionRows);
     const totals = [...grouped(regionRows, r => r._u)].sort((a, b) => b[1] - a[1]);
     if (!all || !totals.length) return '';
@@ -840,154 +886,201 @@ function territoryText(regionRows, metric) {
     if (state.unit) {
         const pos = totals.findIndex(([k]) => k === state.unit);
         if (pos < 0) return '';
-        let t = `${esc(unitLabel(state.unit))} reúne el ${strong(pct(100 * totals[pos][1] / all))} de la superficie de ${fem ? 'las' : 'los'} ${totals.length} ${plural} con registros y ocupa el puesto ${pos + 1}.`;
+        const name = esc(unitLabel(state.unit)), share = 100 * totals[pos][1] / all;
+        const shareTxt = share < .05 ? `menos del ${pct(.1)}` : `el ${strong(pct(share))}`;
+        let t = pos < 10
+            ? `${name} es ${fem ? 'la' : 'el'}${pos ? ' ' + ordinal(pos + 1, fem) : ''} ${one1} donde más se quemó entre ${art} ${totals.length} con registros`
+            : `Por superficie quemada, ${name} ocupa el puesto ${pos + 1} entre ${art} ${totals.length} ${plural} con registros`;
+        t += `: concentra ${shareTxt} de toda la superficie quemada${aw(share)}.`;
         if (metric) {
             const own = metric.fn(byUnit.get(state.unit) || []), d = own - overall;
-            t += ` Su proporción de ${metric.label} (${pct(own)}) es ${Math.abs(d) < 2 ? 'similar a' : d > 0 ? 'mayor que' : 'menor que'} la del conjunto (${pct(overall)}).`;
+            t += ` En ${name}, ${metric.subj ? metric.subj + ' ' : ''}${metric.tail(strong(pct(own)))}, ${Math.abs(d) < 2 ? 'casi lo mismo que' : d > 0 ? 'más que' : 'menos que'} en ${wholeRef()} (${pct(overall)}).`;
         }
         return t;
     }
     let t = '';
     if (totals.length > 3) {
-        const top = totals.slice(0, 3), share = 100 * top.reduce((a, [, v]) => a + v, 0) / all;
-        t = `Por territorio, ${fem ? 'las' : 'los'} tres ${plural} con más superficie —${listJoin(top.map(([k]) => esc(unitLabel(k))))}\u2060— concentran el ${strong(pct(share))} del total.`;
+        const top = totals.slice(0, 3), share = 100 * top.reduce((a, [, v]) => a + v, 0) / all, names = listJoin(top.map(([k]) => esc(unitLabel(k))));
+        t = share >= 50
+            ? `La quema se concentra en ${fem ? 'pocas' : 'pocos'} ${plural}: solo tres de ${art} ${totals.length} con registros —${names}⁠— reúnen el ${strong(pct(share))} de la superficie quemada${aw(share)}.`
+            : `La quema se reparte entre ${fem ? 'muchas' : 'muchos'} ${plural}: ${art} tres con más superficie —${names}⁠— reúnen solo el ${strong(pct(share))} del total.`;
     }
     if (metric) {
         const big = totals.filter(([, v]) => v / all >= .02).map(([k]) => [k, metric.fn(byUnit.get(k))]).sort((a, b) => b[1] - a[1]);
         if (big.length > 1 && big[0][1] - overall >= 2)
-            t += ` Entre ${fem ? 'las' : 'los'} ${plural} con al menos el 2 % de la superficie, la mayor proporción de ${metric.label} corresponde a ${esc(unitLabel(big[0][0]))} (${pct(big[0][1])}), frente al ${pct(overall)} del conjunto.`;
+            t += ` ${metric.lead} es ${esc(unitLabel(big[0][0]))}: allí ${metric.tail(pct(big[0][1]))}, frente al ${pct(overall)} en ${wholeRef()}. Para esta comparación solo se consideran ${art} ${plural} con al menos el 2 % de la superficie quemada; así se evita destacar casos con muy poca área.`;
     }
     return t.trim();
 }
 
-/** Paragraph on annual magnitude: average, range and change between the start and the end of the period. */
+/** Paragraph on annual magnitude: average, best and worst years, and the start of the period against its end. */
 function annualText(rows, years, W, P, allRows) {
     const byYear = grouped(rows, r => r._y), total = sum(rows);
     if (years.length < 2) {
         // A single year: compare it with the average of the whole series.
         const mean = sum(allRows) / YEARS.length, d = mean ? 100 * (total / mean - 1) : 0;
-        return `${W} se quemaron ${strong(ha(total))} ${P}` + (Math.abs(d) < 3 ? `, una cifra similar al promedio anual de ${FIRST}–${LAST} (${ha(mean)}).`
-            : `: un ${strong(pct(Math.abs(d)))} ${d > 0 ? 'por encima' : 'por debajo'} del promedio anual de ${FIRST}–${LAST} (${ha(mean)}).`);
+        return `${cap(P)} se quemaron ${lower(W)} ${strong(haR(total))}` + (Math.abs(d) < 3 ? `, una cifra parecida a la de un año promedio del período ${FIRST}–${LAST} (${haR(mean)}).`
+            : `: un ${strong(pct(Math.abs(d)))} ${d > 0 ? 'más' : 'menos'} que en un año promedio del período ${FIRST}–${LAST} (${haR(mean)}).`);
     }
-    const vals = years.map(y => [y, byYear.get(y) || 0]), mean = total / years.length;
+    const vals = years.map(y => [y, byYear.get(y) || 0]), mean = total / years.length, cv = cvOf(vals.map(([, v]) => v));
     const max = vals.reduce((a, b) => b[1] > a[1] ? b : a), min = vals.reduce((a, b) => b[1] < a[1] ? b : a);
-    let t = `${W} se quemaron en promedio ${strong(ha(mean))} por año ${P}. El año con más superficie fue ${strong(String(max[0]))} (${ha(max[1])}) y el de menos, ${min[0]} (${ha(min[1])})`;
-    t += min[1] > 0 && max[1] / min[1] >= 1.5 ? `: en el primero se quemó ${one.format(max[1] / min[1])} veces la superficie del segundo.` : '.';
+    let t = `${cap(P)}, ${lower(W)} se quemaron en promedio ${strong(haR(mean))} por año.`;
+    t += ` ${cv > .25 ? 'Pero hubo mucha diferencia entre un año y otro: el' : 'El'} año de mayor quema fue ${strong(String(max[0]))}, con ${haR(max[1])}, y el de menor, ${min[0]}, con ${haR(min[1])}`;
+    const r = min[1] > 0 ? max[1] / min[1] : 0;
+    t += r >= 1.5 ? `. Es decir, en ${max[0]} se quemó ${one.format(r)} veces la superficie de ${min[0]}${timesNick(r)}.` : '.';
     const w = windows(years);
     if (w && years.length >= 6) {
         const avg = ys => ys.reduce((a, y) => a + (byYear.get(y) || 0), 0) / ys.length, a = avg(w[0]), b = avg(w[1]);
         const d = a ? 100 * (b / a - 1) : 0;
-        t += Math.abs(d) < 3 ? ` El promedio de ${span(w[1])} fue similar al de ${span(w[0])}.`
-            : ` En ${span(w[1])} el promedio anual fue un ${strong(pct(Math.abs(d)))} ${d > 0 ? 'mayor' : 'menor'} que en ${span(w[0])}.`;
+        t += Math.abs(d) < 3
+            ? ` Si se compara el comienzo con el final del período, la quema se mantuvo en niveles parecidos: el promedio anual de ${winName(w[1], true)} fue similar al de ${winName(w[0], false, true)}.`
+            : ` Si se compara el comienzo con el final del período, la quema ${d > 0 ? 'aumentó' : 'disminuyó'}: en ${winName(w[1], true)} se quemó en promedio un ${strong(pct(Math.abs(d)))} ${d > 0 ? 'más' : 'menos'} por año que en ${winName(w[0], false, true)}.`
+              + (cv > .25 ? ' Como la serie sube y baja mucho, esta diferencia no indica por sí sola una tendencia sostenida.' : '');
     }
     return t;
 }
 
-const ANNUAL_NOTE = 'Las superficies de varios años se suman: una misma ubicación puede contar más de una vez.';
-const BASIN_NOTE = () => state.region === 'cuencas' && !state.unit ? ' La suma de cuencas no equivale a una superficie nacional única: conviene verificar su cobertura y solapamiento.' : '';
+const ANNUAL_NOTE = 'Al sumar varios años, un lugar que se quemó en más de un año se cuenta una vez por cada año en que se quemó.';
+const BASIN_NOTE = () => state.region === 'cuencas' && !state.unit ? ' Las cuencas pueden solaparse o no cubrir todo el país, así que su suma no debe leerse como el total de Venezuela.' : '';
 
 function analysisFor(sec, {periodRows, unitRows, regionRows}) {
     const p = sec.product, W = wherePhrase(), P = periodPhrase(p.snapshot), years = periodYears(), w = windows(years);
     const total = sum(periodRows);
     if (!total) return null;
     const f = figures(sec, periodRows);
+    const annualNote = years.length > 1 ? ANNUAL_NOTE : '';
     switch (p.key) {
         case 'coverage': {
             const groups = [...grouped(periodRows, r => r._p)].sort((a, b) => b[1] - a[1]).map(([id, v]) => ({...classInfo(sec, id), id, share: 100 * v / total, area: v}));
-            let p2 = groups.length > 1
-                ? `${strong(groups[0].label)} y ${strong(groups[1].label)} suman el ${strong(pct(groups[0].share + groups[1].share))} de la superficie quemada.`
-                : `Toda la superficie quemada corresponde a ${strong(groups[0].label)}.`;
-            if (w) {
+            let p2;
+            if (groups.length > 1) {
+                const [g0, g1] = groups, both = g0.share + g1.share;
+                const lead = both >= 90 ? 'Casi toda la superficie quemada corresponde a dos tipos de cobertura'
+                    : both >= 50 ? 'La mayor parte de la superficie quemada corresponde a dos tipos de cobertura' : 'Los dos tipos de cobertura con más superficie quemada son';
+                p2 = `${lead}${both >= 50 ? ':' : ''} ${strong(g0.label)} (${pct(g0.share)}) y ${strong(g1.label)} (${pct(g1.share)})`
+                    + (both >= 50 ? `, que juntos suman el ${pct(both)}.` : `; juntos suman solo el ${pct(both)}, así que la quema se reparte entre varias coberturas.`);
+            } else p2 = `Toda la superficie quemada corresponde a ${strong(groups[0].label)}.`;
+            if (w && groups.length > 1) {
                 const share = (rows, id) => shareOf(rows, r => r._p === id), r0 = inYears(periodRows, w[0]), r1 = inYears(periodRows, w[1]);
                 const moved = groups.map(g => ({...g, a: share(r0, g.id), b: share(r1, g.id)})).sort((x, y) => Math.abs(y.b - y.a) - Math.abs(x.b - x.a))[0];
                 p2 += Math.abs(moved.b - moved.a) >= 3
-                    ? ` La participación de ${strong(moved.label)} pasó del ${pct(moved.a)} en ${span(w[0])} al ${pct(moved.b)} en ${span(w[1])}.`
-                    : ` La composición fue estable: ningún grupo varió más de 3 puntos entre ${span(w[0])} y ${span(w[1])}.`;
+                    ? ` Esa mezcla cambió con el tiempo: el peso de ${strong(moved.label)} ${moved.b > moved.a ? 'subió' : 'bajó'} del ${pct(moved.a)} de la superficie quemada en ${winName(w[0])} al ${strong(pct(moved.b))} en ${winName(w[1], true, true)}.`
+                    : ` Esa mezcla se mantuvo estable: entre ${winName(w[0])} y ${winName(w[1], true, true)}, el peso de cada tipo de cobertura cambió menos de 3 puntos porcentuales.`;
             }
             const forest = groups.find(g => g.id === 1);
             if (forest) {
                 const fy = [...grouped(periodRows.filter(r => r._p === 1), r => r._y)].sort((a, b) => b[1] - a[1])[0];
-                p2 += ` Las formaciones boscosas aportan el ${pct(forest.share)} (${ha(forest.area)})${years.length > 1 && fy ? `, con su mayor superficie en ${fy[0]}` : ''}.`;
+                p2 += forest.share < 10
+                    ? ` Las formaciones boscosas son una parte pequeña de lo quemado, el ${pct(forest.share)}, aunque eso equivale a ${haR(forest.area)}${years.length > 1 ? ' sumando todo el período' : ''}.`
+                    : ` Las formaciones boscosas representan el ${pct(forest.share)} de la superficie quemada, unas ${haR(forest.area)}${years.length > 1 ? ' sumando todo el período' : ''}.`;
+                if (years.length > 1 && fy) p2 += ` El año en que más se quemaron fue ${fy[0]}.`;
             }
-            return {paras: [annualText(periodRows, years, W, P, unitRows), p2, territoryText(regionRows, {label: 'formaciones boscosas', fn: rows => shareOf(rows, r => r._p === 1)})],
-                note: ANNUAL_NOTE + (state.group === 'parent' ? ' Los grupos de cobertura suman sus clases detalladas.' : '') + BASIN_NOTE()};
+            const metric = {fn: rows => shareOf(rows, r => r._p === 1), subj: 'las formaciones boscosas', tail: v => `representan el ${v} de la superficie quemada`,
+                lead: 'Donde más pesan las formaciones boscosas'};
+            return {paras: [annualText(periodRows, years, W, P, unitRows), p2, territoryText(regionRows, metric)],
+                note: annualNote + (state.group === 'parent' ? ' Cada tipo de cobertura es la suma de sus clases detalladas.' : '') + BASIN_NOTE()};
         }
         case 'monthly': {
-            const s = (a, b) => shareOf(periodRows, r => r._c >= a && r._c <= b);
-            const p1 = `${W}, entre ${strong('enero y abril')} se registró el ${strong(pct(s(1, 4)))} de la superficie quemada ${P}; entre mayo y octubre, el ${pct(s(5, 10))}, y en noviembre y diciembre, el ${pct(s(11, 12))}.`;
+            const s = (a, b) => shareOf(periodRows, r => r._c >= a && r._c <= b), early = s(1, 4);
+            const how = early >= 70 ? 'tuvo una temporada muy marcada' : early >= 50 ? 'se concentró en la primera parte del año' : 'se repartió a lo largo del año';
+            const p1 = `${cap(P)}, la quema ${lower(W)} ${how}: de ${strong('enero a abril')} se quemó el ${strong(pct(early))} de la superficie${aw(early)}.`
+                + ` De mayo a octubre se quemó ${early >= 70 ? 'apenas ' : ''}el ${pct(s(5, 10))}, y en noviembre y diciembre, el ${pct(s(11, 12))}.`;
             let p2;
             const peakOf = rows => { const m = [...grouped(rows, r => r._c)].sort((a, b) => b[1] - a[1])[0]; return m && m[0]; };
+            const mName = m => lower(classInfo(sec, m).label);
             if (years.length > 1) {
                 const peaks = years.map(y => [y, peakOf(periodRows.filter(r => r._y === y))]).filter(([, m]) => m);
                 const counts = [...grouped(peaks.map(([y, m]) => ({_y: y, _c: m, _a: 1})), r => r._c)].sort((a, b) => b[1] - a[1]);
-                const dom = counts[0][0], exc = peaks.filter(([, m]) => m !== dom);
-                p2 = `El mes con más superficie fue ${strong(lower(classInfo(sec, dom).label))} en ${counts[0][1]} de los ${peaks.length} años`;
-                p2 += !exc.length ? ', sin excepciones.' : exc.length <= 4
-                    ? `; las excepciones fueron ${listJoin(exc.map(([y, m]) => `${y} (${lower(classInfo(sec, m).label)})`))}.`
-                    : ', aunque en los demás años el pico se adelantó o se retrasó: la temporada varía de un año a otro.';
+                const dom = counts[0][0], n = counts[0][1], exc = peaks.filter(([, m]) => m !== dom);
+                if (!exc.length) p2 = `${cap(mName(dom))} fue el mes de mayor quema en todos los años del período.`;
+                else if (n >= peaks.length / 2) {
+                    p2 = `${strong(cap(mName(dom)))} suele ser el mes de mayor quema: lo fue en ${n} de los ${peaks.length} años.`;
+                    const early = exc.every(([, m]) => m < dom), late = exc.every(([, m]) => m > dom);
+                    const lead = `${exc.length === 1 ? 'En el otro año' : `En los otros ${numWord(exc.length)} años`}, el pico ${early ? 'se adelantó' : late ? 'se retrasó' : 'se adelantó o se retrasó'}`;
+                    if (exc.length <= 4) {
+                        const byMonth = new Map();
+                        for (const [y, m] of exc) byMonth.set(m, [...(byMonth.get(m) || []), y]);
+                        const parts = [...byMonth].sort((a, b) => a[0] - b[0]).map(([m, ys]) => `en ${listJoin(ys.map(String))}, ${mName(m)}`);
+                        p2 += ` ${lead}: ${parts.length > 1 ? `${parts.slice(0, -1).join('; ')}; y ${parts[parts.length - 1]}` : parts[0]}.`;
+                    } else p2 += ` ${lead}, así que el momento de mayor quema cambia bastante de un año a otro.`;
+                } else p2 = `El mes de mayor quema cambia mucho de un año a otro: el que más se repite es ${strong(mName(dom))}, pero solo en ${n} de los ${peaks.length} años.`;
                 const cells = [...grouped(periodRows, r => `${r._y}-${r._c}`)].sort((a, b) => b[1] - a[1]);
                 const [cy, cm] = cells[0][0].split('-').map(Number);
-                p2 += ` El mes más extenso del período fue ${lower(classInfo(sec, cm).label)} de ${cy}, con ${strong(ha(cells[0][1]))}.`;
+                p2 += ` El mes con más superficie quemada de todo el período fue ${mName(cm)} de ${cy}: ${strong(haR(cells[0][1]))} en un solo mes.`;
             } else {
                 const m = peakOf(periodRows);
-                p2 = `En ${years[0]}, el mes con más superficie fue ${strong(lower(classInfo(sec, m).label))}, con ${ha(f.byClass.get(m))} (${pct(f.share(f.byClass.get(m)))}).`;
+                p2 = `En ${years[0]}, el mes de mayor quema fue ${strong(mName(m))}, con ${haR(f.byClass.get(m))}, el ${pct(f.share(f.byClass.get(m)))} de lo quemado ese año.`;
             }
-            return {paras: [p1, p2, territoryText(regionRows, {label: 'superficie quemada entre enero y abril', fn: rows => shareOf(rows, r => r._c <= 4)})],
-                note: ANNUAL_NOTE + BASIN_NOTE()};
+            const metric = {fn: rows => shareOf(rows, r => r._c <= 4), tail: v => `entre enero y abril se concentró el ${v} de la superficie quemada`,
+                lead: 'Donde más pesa la temporada de enero a abril'};
+            return {paras: [p1, p2, territoryText(regionRows, metric)], note: annualNote + BASIN_NOTE()};
         }
         case 'severity': {
             const high = f.high, mod = shareOf(periodRows, r => r._c === 3), low = shareOf(periodRows, r => r._c <= 2);
-            const p1 = `${W}, el ${strong(pct(high))} de la superficie quemada ${P} alcanzó severidad alta o superior; el ${pct(mod)} fue moderada y el ${pct(low)}, baja o muy baja. Las clases muy alta y extrema suman el ${pct(f.veryHigh)}.`;
+            const p1 = `La severidad indica con qué intensidad afectó el fuego a la vegetación. ${cap(P)}, el ${strong(pct(high))} de la superficie quemada ${lower(W)}${ap(high)} tuvo severidad alta o superior.`
+                + ` Otro ${pct(mod)} fue de severidad moderada, y ${low < 20 ? 'solo ' : ''}el ${pct(low)}, de severidad baja o muy baja.`
+                + ` Los casos más intensos —severidad muy alta o extrema— suman el ${pct(f.veryHigh)} de la superficie quemada.`;
             let p2 = '';
             if (years.length > 1) {
                 const hs = rows => shareOf(rows, r => r._c >= 4);
                 const byY = years.map(y => [y, hs(periodRows.filter(r => r._y === y))]).filter(([y]) => periodRows.some(r => r._y === y));
                 const max = byY.reduce((a, b) => b[1] > a[1] ? b : a), min = byY.reduce((a, b) => b[1] < a[1] ? b : a);
                 if (w) {
-                    const a = hs(inYears(periodRows, w[0])), b = hs(inYears(periodRows, w[1])), c = change(a, b);
-                    p2 = Math.abs(c.d) < 3
-                        ? `La proporción de severidad alta o superior se mantuvo estable: ${pct(a)} en ${span(w[0])} y ${pct(b)} en ${span(w[1])}.`
-                        : `La proporción de severidad alta o superior ${c.d > 0 ? 'aumentó' : 'disminuyó'} ${strong(c.text)}: pasó del ${pct(a)} en ${span(w[0])} al ${pct(b)} en ${span(w[1])}.`;
+                    const a = hs(inYears(periodRows, w[0])), b = hs(inYears(periodRows, w[1])), d = b - a;
+                    p2 = Math.abs(d) < 3
+                        ? `Con los años, esa proporción se mantuvo estable: fue del ${pct(a)} en ${winName(w[0])} y del ${pct(b)} en ${winName(w[1], true, true)}.`
+                        : `Con los años, las quemas se volvieron ${d > 0 ? 'más' : 'menos'} severas: la parte con severidad alta o superior ${d > 0 ? 'subió' : 'bajó'} del ${pct(a)} en ${winName(w[0])} al ${strong(pct(b))} en ${winName(w[1], true, true)}.`;
                 }
-                p2 += ` El año con la mayor proporción fue ${strong(String(max[0]))} (${pct(max[1])}) y el de menor, ${min[0]} (${pct(min[1])}).`;
+                p2 += ` El año con quemas más severas fue ${strong(String(max[0]))}, cuando el ${pct(max[1])} de lo quemado tuvo severidad alta o superior; el de quemas menos severas fue ${min[0]} (${pct(min[1])}).`;
             }
-            return {paras: [p1, p2.trim(), territoryText(regionRows, {label: 'severidad alta o superior', fn: rows => shareOf(rows, r => r._c >= 4)})].filter(Boolean),
-                note: 'Las proporciones se calculan sobre la superficie quemada del territorio y el período elegidos. ' + ANNUAL_NOTE + BASIN_NOTE()};
+            const metric = {fn: rows => shareOf(rows, r => r._c >= 4), tail: v => `el ${v} de la superficie quemada tuvo severidad alta o superior`,
+                lead: 'Donde más pesan las quemas de severidad alta'};
+            return {paras: [p1, p2.trim(), territoryText(regionRows, metric)].filter(Boolean),
+                note: 'Los porcentajes se refieren a la superficie quemada del territorio y el período elegidos, no a la superficie total del territorio. ' + annualNote + BASIN_NOTE()};
         }
         case 'scar': {
             const small = f.small, large = f.high, mid = Math.max(0, 100 - small - large);
-            let p1 = `${W}, el ${strong(pct(small))} de la superficie quemada ${P} corresponde a cicatrices de menos de 250 ha y el ${strong(pct(large))} a cicatrices de 5.000 ha o más; el ${pct(mid)} restante está en cicatrices intermedias.`;
-            p1 += small >= 2 * large ? ' Por superficie, predominan las quemas pequeñas y medianas.' : large > small ? ' Por superficie, pesan más los grandes incendios.' : '';
+            let p1 = `Una cicatriz es el área continua que deja una quema; su tamaño permite distinguir las quemas pequeñas de los grandes incendios.`
+                + ` ${cap(P)}, el ${strong(pct(small))} de la superficie quemada ${lower(W)}${ap(small)} estaba en cicatrices pequeñas, de menos de 250 ha.`
+                + ` En el otro extremo, el ${strong(pct(large))} formó parte de grandes cicatrices, de 5.000 ha o más, y el ${pct(mid)} restante, de cicatrices de tamaño intermedio.`;
+            p1 += small >= 2 * large ? ' Es decir, en superficie pesan más las quemas pequeñas y medianas que los grandes incendios.'
+                : large > small ? ' Es decir, en superficie pesan más los grandes incendios que las quemas pequeñas.' : '';
             let p2 = '';
             if (years.length > 2) {
                 const ls = rows => shareOf(rows, r => r._c >= 5), totals = grouped(periodRows, r => r._y);
                 const byY = years.filter(y => totals.has(y)).map(y => [y, ls(periodRows.filter(r => r._y === y)), totals.get(y)]);
                 const max = byY.reduce((a, b) => b[1] > a[1] ? b : a), min = byY.reduce((a, b) => b[1] < a[1] ? b : a);
-                p2 = `La proporción de cicatrices de 5.000 ha o más varió entre el ${pct(min[1])} (${min[0]}) y el ${strong(pct(max[1]))} (${max[0]}).`;
+                p2 = `El peso de las grandes cicatrices cambia de un año a otro: fue mínimo en ${min[0]}, con el ${pct(min[1])} de la superficie quemada, y máximo en ${strong(String(max[0]))}, con el ${strong(pct(max[1]))}.`;
                 const n = byY.length, mx = byY.reduce((a, b) => a + b[2], 0) / n, my = byY.reduce((a, b) => a + b[1], 0) / n;
                 const cov = byY.reduce((a, b) => a + (b[2] - mx) * (b[1] - my), 0);
                 const sx = Math.sqrt(byY.reduce((a, b) => a + (b[2] - mx) ** 2, 0)), sy = Math.sqrt(byY.reduce((a, b) => a + (b[1] - my) ** 2, 0));
                 const r = sx && sy ? cov / (sx * sy) : 0;
                 if (r >= .5) {
                     const top = [...byY].sort((a, b) => b[2] - a[2]).slice(0, 2);
-                    p2 += ` Suele ser mayor en los años con más superficie quemada, como ${listJoin(top.map(([y, s]) => `${y} (${pct(s)})`))}: en esos años los grandes incendios pesan más.`;
+                    p2 += ` Además, suele ser mayor en los años en que más se quema, como ${listJoin(top.map(([y, s]) => `${y} (${pct(s)})`))}: cuando la quema es extensa, una parte mayor ocurre en grandes incendios.`;
                 }
             }
-            return {paras: [p1, p2, territoryText(regionRows, {label: 'cicatrices de 5.000 ha o más', fn: rows => shareOf(rows, r => r._c >= 5)})].filter(Boolean),
-                note: 'La superficie por intervalo no equivale al número de cicatrices. ' + ANNUAL_NOTE + BASIN_NOTE()};
+            const metric = {fn: rows => shareOf(rows, r => r._c >= 5), tail: v => `el ${v} de la superficie quemada formó parte de cicatrices de 5.000 ha o más`,
+                lead: 'Donde más pesan los grandes incendios'};
+            return {paras: [p1, p2, territoryText(regionRows, metric)].filter(Boolean),
+                note: 'Los porcentajes miden superficie, no cantidad de cicatrices: unas pocas cicatrices grandes pueden sumar más hectáreas que muchas pequeñas. ' + annualNote + BASIN_NOTE()};
         }
         case 'last': {
-            const recent = shareOf(periodRows, r => r._c >= LAST - 1);
-            const p1 = `${W}, ${strong(ha(total))} tienen registro de quema al cierre de ${LAST}. De esa superficie, el ${strong(pct(recent))} se quemó por última vez en ${LAST - 1} o ${LAST}: son áreas con fuego reciente.`;
+            const recent = shareOf(periodRows, r => r._c >= LAST - 1), first = Math.min(...f.byClass.keys());
+            const p1 = `Esta sección muestra, para cada lugar que se quemó al menos una vez entre ${first} y ${LAST}, el último año en que se quemó. ${W}, esa superficie suma ${strong(haR(total))}.`
+                + ` De ella, el ${strong(pct(recent))}${ap(recent)} se quemó por última vez en ${LAST - 1} o ${LAST}: son áreas con fuego reciente.`;
             const byY = [...f.byClass].sort((a, b) => a[0] - b[0]);
             let acc = 0, median = byY.length ? byY[byY.length - 1][0] : LAST;
             for (const [y, v] of byY) { acc += v; if (acc >= total / 2) { median = y; break; } }
-            const p2 = `La mitad de la superficie con registro se quemó por última vez en ${strong(String(median))} o después, y el ${pct(f.old)} no registra quemas desde ${LAST - 5} o antes.`;
-            return {paras: [p1, p2, territoryText(regionRows, {label: `última quema en ${LAST - 1} o ${LAST}`, fn: rows => shareOf(rows, r => r._c >= LAST - 1)})].filter(Boolean),
-                note: `Es una sola clasificación al cierre de ${LAST}: cada ubicación cuenta una vez, por lo que no se compara con las series anuales.` + BASIN_NOTE()};
+            const p2 = `Dicho de otro modo, la mitad de esa superficie se quemó por última vez en ${strong(String(median))} o después.`
+                + ` En el otro extremo, el ${pct(f.old)} lleva al menos cinco años sin quemarse: su última quema fue en ${LAST - 5} o antes.`;
+            const metric = {fn: rows => shareOf(rows, r => r._c >= LAST - 1), tail: v => `el ${v} de la superficie con alguna quema registrada se quemó por última vez en ${LAST - 1} o ${LAST}`,
+                lead: 'Donde más abunda el fuego reciente'};
+            return {paras: [p1, p2, territoryText(regionRows, metric)].filter(Boolean),
+                note: `Cada lugar se cuenta una sola vez, según el último año en que se quemó hasta ${LAST}. Por eso estas hectáreas no se suman ni se comparan con las de las otras secciones, que cuentan cada año por separado.` + BASIN_NOTE()};
         }
         default:
-            return {paras: [annualText(periodRows, years, W, P, unitRows), territoryText(regionRows, null)].filter(Boolean), note: ANNUAL_NOTE};
+            return {paras: [annualText(periodRows, years, W, P, unitRows), territoryText(regionRows, null)].filter(Boolean), note: annualNote};
     }
 }
 
@@ -1003,29 +1096,28 @@ function summaryAnalysis(datasets) {
     const byYear = grouped(rows, r => r._y), vals = YEARS.map(y => [y, byYear.get(y) || 0]);
     const min = vals.reduce((a, b) => b[1] < a[1] ? b : a), max = vals.reduce((a, b) => b[1] > a[1] ? b : a);
     const w = windows(YEARS), avg = ys => ys.reduce((a, y) => a + (byYear.get(y) || 0), 0) / ys.length;
-    let p1 = `La superficie quemada anual osciló entre ${ha(min[1])} en ${min[0]} y ${strong(ha(max[1]))} en ${max[0]}.`;
+    let p1 = `${W}, la superficie quemada cada año varió entre ${haR(min[1])} en ${min[0]} y ${strong(haR(max[1]))} en ${max[0]}.`;
     if (w) {
-        const a = avg(w[0]), b = avg(w[1]), d = a ? 100 * (b / a - 1) : 0;
-        p1 += Math.abs(d) < 3 ? ` El promedio de ${span(w[1])} fue similar al de ${span(w[0])}.`
-            : ` En ${span(w[1])} se quemó en promedio un ${strong(pct(Math.abs(d)))} ${d > 0 ? 'más' : 'menos'} por año que en ${span(w[0])}.`;
+        const a = avg(w[0]), b = avg(w[1]), d = a ? 100 * (b / a - 1) : 0, cv = cvOf(vals.map(([, v]) => v));
+        p1 += Math.abs(d) < 3 ? ` Si se compara el comienzo con el final del período, la quema se mantuvo en niveles parecidos.`
+            : ` Si se compara el comienzo con el final del período, la quema ${d > 0 ? 'aumentó' : 'disminuyó'}: en ${winName(w[1], true)} se quemó en promedio un ${strong(pct(Math.abs(d)))} ${d > 0 ? 'más' : 'menos'} por año que en ${winName(w[0], false, true)}.`;
         // Coefficient of variation: flag strong year-to-year swings.
-        const m = vals.reduce((a, [, v]) => a + v, 0) / vals.length, sd = Math.sqrt(vals.reduce((a, [, v]) => a + (v - m) ** 2, 0) / vals.length);
-        if (m && sd / m > .25) p1 += ' La serie no es lineal: alterna años de mucho fuego con otros de mucho menos, por lo que conviene leer la tendencia con cautela.';
+        if (cv > .25) p1 += ` Pero la serie sube y baja mucho: alterna años de mucho fuego con otros de mucho menos${Math.abs(d) >= 3 ? ', así que esa diferencia no indica por sí sola una tendencia sostenida' : ''}.`;
     }
     const p2 = territoryText(cov.rows, null);
     const parts = [];
     const fig = key => { const i = idx(key); const ds = i >= 0 && datasets[i]; return ds ? figures(SECTIONS[i], ds.rows.filter(unitFilter)) : null; };
     const mo = fig('monthly'), se = fig('severity'), sc = fig('scar'), la = fig('last');
-    if (mo?.total) parts.push(`la temporada se concentra entre ${lower(mo.season.months[0])} y ${lower(mo.season.months[2])} (${pct(mo.season.share)} de la superficie)`);
-    if (se?.total) parts.push(`el ${pct(se.high)} alcanzó severidad alta o superior`);
-    if (sc?.total) parts.push(`el ${pct(sc.high)} corresponde a cicatrices de 5.000 ha o más`);
-    let p3 = parts.length ? `${W}, ${listJoin(parts)}.` : '';
+    if (mo?.total) parts.push(`${mo.season.share >= 50 ? 'La quema tiene una temporada corta' : 'La temporada principal de quema dura unos tres meses'}: entre ${lower(mo.season.months[0])} y ${lower(mo.season.months[2])} se quema el ${pct(mo.season.share)} de la superficie${aw(mo.season.share)}.`);
+    if (se?.total) parts.push(`El ${pct(se.high)} de la superficie quemada${ap(se.high)} tuvo severidad alta o superior.`);
+    if (sc?.total) parts.push(`El ${pct(sc.high)} formó parte de grandes cicatrices, de 5.000 ha o más.`);
     if (la?.total) {
-        const lr = datasets[idx('last')].rows.filter(unitFilter);
-        p3 += ` Al cierre de ${LAST}, el ${strong(pct(shareOf(lr, r => r._c >= LAST - 1)))} de la superficie con registro se había quemado en los dos últimos años.`;
+        const lr = datasets[idx('last')].rows.filter(unitFilter), recent = shareOf(lr, r => r._c >= LAST - 1);
+        parts.push(`${parts.length ? 'Y al' : 'Al'} cierre de ${LAST}, el ${strong(pct(recent))} de la superficie con alguna quema registrada${ap(recent)} se quemó por última vez en ${LAST - 1} o ${LAST}: es fuego reciente.`);
     }
+    const p3 = parts.length ? `Las demás secciones completan el cuadro${state.unit ? ` de ${esc(unitLabel(state.unit))}` : ''}. ${parts.join(' ')}` : '';
     // No note here: «Sobre los datos», at the end of this tab, already explains how to read the figures.
-    return {paras: [p1, p2, p3.trim()].filter(Boolean), note: BASIN_NOTE().trim()};
+    return {paras: [p1, p2, p3].filter(Boolean), note: BASIN_NOTE().trim()};
 }
 
 function analysisHtml(a) {
