@@ -1377,7 +1377,7 @@ async function exportChart(spec, btn) {
         ctx.strokeStyle = color('--line'); ctx.lineWidth = 1;
         ctx.beginPath(); ctx.moveTo(pad, sourceTop - 2.5); ctx.lineTo(width - pad, sourceTop - 2.5); ctx.stroke();
         ctx.fillStyle = color('--axis'); ctx.font = '400 11px Inter';
-        ctx.fillText(`Fuente: MapBiomas Venezuela · Fuego · Colección 1 (${FIRST}–${LAST})`, pad, sourceTop + 14);
+        ctx.fillText(`Fuente: MapBiomas Venezuela · Fuego · Colección 1 (${FIRST}–${LAST}) · CC BY 4.0`, pad, sourceTop + 14);
 
         const blob = await new Promise(res => canvas.toBlob(res, 'image/png'));
         const name = ['fuego', spec.name, state.region, state.unit && slugify(unitLabel(state.unit))].filter(Boolean).join('_');
@@ -1403,6 +1403,10 @@ function init() {
     };
     darkQuery.addEventListener('change', e => { if (!savedTheme()) applyTheme(e.matches ? 'dark' : 'light'); });
     document.querySelectorAll('.period-text').forEach(el => { el.textContent = `${FIRST}–${LAST}`; });
+    // Cita recomendada por MapBiomas: fecha de consulta y enlace de esta página.
+    const citeDate = document.getElementById('cite-date'), citeUrl = document.getElementById('cite-url');
+    if (citeDate) citeDate.textContent = new Intl.DateTimeFormat('es-VE', {day: 'numeric', month: 'long', year: 'numeric'}).format(new Date());
+    if (citeUrl) citeUrl.textContent = location.origin + location.pathname;
     buildTabs();
     $('region').onchange = () => update({region: $('region').value, unit: ''});
     $('unit').onchange = () => update({unit: $('unit').value});

@@ -345,6 +345,7 @@ td b { font-weight: 600; }
 .about { margin: 72px 0 56px; padding-top: 32px; border-top: 1px solid var(--line); }
 .about-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; }
 .about p { font-size: 13px; color: var(--muted); line-height: 1.65; }
+.about .about-license { margin-top: 20px; }
 .footer { background: var(--char); color: var(--on-char); margin-top: 56px; }
 .about + .footer, main:has(.about:not([hidden])) + .footer { margin-top: 0; }
 .footer-inner { display: flex; justify-content: space-between; gap: 16px; padding-top: 22px; padding-bottom: 22px; font-size: 12px; }

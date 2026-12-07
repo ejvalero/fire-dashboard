@@ -2,6 +2,14 @@
 
 Dashboard estático en español para la Colección 1 (2015–2025). Incluye los 20 CSV originales (5 productos × estados, municipios, cuencas hidrográficas y biomas), las cuatro leyendas suministradas y una paleta propuesta para el último año quemado. No requiere npm, dependencias, API, base de datos ni credenciales.
 
+## Licencia y cita de los datos
+
+Los datos de MapBiomas son públicos, abiertos y gratuitos bajo licencia [Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), citando la fuente con el formato de los [términos de uso de MapBiomas Venezuela](https://venezuela.mapbiomas.org/terminos-de-uso/):
+
+> MapBiomas – Colección 1 de la Serie anual de Mapas de Áreas Quemadas de Venezuela, consultada el [fecha] a través del enlace: [enlace]
+
+La sección «Sobre los datos» muestra esta cita con la fecha del día y la dirección de la página; el pie y las imágenes PNG descargadas indican la licencia.
+
 ## Abrir localmente
 
 Desde esta carpeta:
